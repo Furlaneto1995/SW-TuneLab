@@ -925,7 +925,7 @@ body{font-family:"Trebuchet MS",Arial,sans-serif;display:grid;place-items:center
 }
 
 .contents-body .sw-rune-hotspot{position:absolute;width:48px;height:48px;border:0;background:transparent;z-index:20;cursor:pointer;padding:0;pointer-events:auto!important;border-radius:50%}.contents-body .sw-rune-hotspot:hover{background:rgba(255,210,90,.10);box-shadow:0 0 0 2px rgba(255,210,90,.6),0 0 14px rgba(255,210,90,.35)}
-.contents-body .sw-rune-hotspot[data-slot="1"]{left:50%;top:56px;transform:translate(-50%,-50%)}.contents-body .sw-rune-hotspot[data-slot="2"]{left:148px;top:83px;transform:translate(-50%,-50%)}.contents-body .sw-rune-hotspot[data-slot="3"]{left:148px;top:185px;transform:translate(-50%,-50%)}.contents-body .sw-rune-hotspot[data-slot="4"]{left:50%;top:167px;transform:translate(-50%,-50%)}.contents-body .sw-rune-hotspot[data-slot="5"]{left:52px;top:185px;transform:translate(-50%,-50%)}.contents-body .sw-rune-hotspot[data-slot="6"]{left:52px;top:83px;transform:translate(-50%,-50%)}
+.contents-body .sw-rune-hotspot[data-slot="1"]{left:50%;top:56px;transform:translate(-50%,-50%)}.contents-body .sw-rune-hotspot[data-slot="2"]{left:148px;top:83px;transform:translate(-50%,-50%)}.contents-body .sw-rune-hotspot[data-slot="3"]{left:148px;top:140px;transform:translate(-50%,-50%)}.contents-body .sw-rune-hotspot[data-slot="4"]{left:50%;top:167px;transform:translate(-50%,-50%)}.contents-body .sw-rune-hotspot[data-slot="5"]{left:52px;top:140px;transform:translate(-50%,-50%)}.contents-body .sw-rune-hotspot[data-slot="6"]{left:52px;top:83px;transform:translate(-50%,-50%)}
  .contents-body .sw-rune-symbol-img {
   width: 45px;
   height: auto;
@@ -1160,6 +1160,59 @@ body{font-family:"Trebuchet MS",Arial,sans-serif;display:grid;place-items:center
 .panel .ctr-embed .ctr-list{flex:1;min-height:0;overflow-y:auto}
 .panel .ctr-embed .ctr-right{flex:1;min-width:0;overflow-y:auto}
 .panel .ctr-foot-embed{flex:none;padding:6px 2px 2px;font-size:11px;color:#8f754f;border-top:1px solid #4a3218}
+/* ===== v9 ===== */
+.gstar{display:inline-block;width:1em;height:.97em;vertical-align:-.1em;background:url(https://swarfarm.com/static/herders/images/stars/star-unawakened.png) center/contain no-repeat}
+.gstar.pink,.awakened .gstar{background-image:url(data:image/png;base64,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)}
+.second-awakened .gstar{background-image:url(https://swarfarm.com/static/herders/images/stars/star-awakened2.png)}
+#monsterStars,#rtaStars{letter-spacing:0;white-space:nowrap}
+/* O botão ao lado já mostra "Todos" ou a escolha: a caixa só repetia isso. */
+.property-rows .check-label,.filter-row.collection .check-label{pointer-events:none!important}
+.property-rows .check-label input,.property-rows .check-label .box,.filter-row.collection .check-label input,.filter-row.collection .check-label .box{display:none!important}
+.gear-sim{position:absolute;left:48px;top:283px;width:712px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;font-size:12px;font-weight:800;color:#f5c85c}
+.section-title.desired{top:337px!important}
+.main-panel>.results{top:372px!important;height:216px!important}
+.gear-sim label{display:flex;flex-direction:column;gap:2px;min-width:0}
+.gear-sim select{width:100%!important;min-width:0!important;height:28px}
+.grind-quality{display:none;flex-direction:column;gap:3px;margin:0 0 6px 30px;font-size:12px;font-weight:800;color:#ffe6a6}
+.detail-check-row:has(#grindMax:checked)+.grind-quality{display:flex}
+.grind-quality select{height:30px}
+/* ===== v11 ===== */
+.artifact,#rtaUnitLockBtn{display:none!important}
+.metrics-dialog{top:10px!important;height:auto!important;max-height:649px}
+.metrics-dialog .metric-row{height:52px!important;min-height:0!important;margin:0!important;padding-top:0!important;padding-bottom:0!important}
+.metrics-dialog .metrics-footer{margin-top:6px!important}
+.metrics-dialog .no-base-check{margin:6px 0 0!important}
+.detail-dialog{top:12px!important;height:auto!important;max-height:645px;padding-top:12px!important;padding-bottom:10px!important}
+.detail-dialog .detail-check-row{height:28px!important;margin:0!important;font-size:14px!important}
+.detail-dialog .detail-divider{margin:5px 0!important}
+.detail-dialog .detail-subtitle{margin:0 0 3px!important;font-size:13px!important}
+.detail-dialog .filter-explanation{margin:2px 0!important}
+.detail-dialog .monster-trigger{height:30px!important;margin:0!important}
+.detail-dialog .depth-detail-block{margin:4px 0!important;padding:6px 10px!important}
+.detail-dialog .depth-select{height:28px!important}
+.detail-dialog .account-block{margin-top:4px!important;padding-top:4px!important}
+.detail-dialog .account-actions{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:4px!important;margin:3px 0!important}
+.detail-dialog .account-actions button{height:28px!important;min-height:0!important;font-size:10px!important;padding:0 3px!important}
+.detail-dialog .account-status{height:auto!important;min-height:22px;font-size:10px}
+.detail-dialog .detail-ok{margin-top:5px!important;height:32px!important;min-height:0!important}
+.sw-teams{flex:none;max-height:55%;overflow-y:auto;margin-bottom:8px;display:flex;flex-direction:column;gap:6px}
+.sw-row,.sw-team{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sw-note{color:#e8d5a8;font-size:12px;font-weight:800}
+.sw-grid{display:flex;flex-wrap:wrap;gap:6px}
+.sw-portrait{position:relative;width:46px;height:46px;flex:none;padding:0;border:2px solid #6b4a2a;border-radius:6px;background:#2a1c10;overflow:visible;cursor:pointer}
+.sw-portrait img{width:100%;height:100%;object-fit:cover;border-radius:4px;display:block}
+.sw-portrait .sw-level{position:absolute;right:2px;bottom:0;color:#fff;font-size:10px;font-weight:900;text-shadow:0 0 3px #000,0 0 3px #000}
+.sw-portrait.checked{border-color:#ffd84d}
+.sw-portrait.checked::after{content:"✔";position:absolute;left:-2px;top:-8px;color:#ffe600;font-size:28px;font-weight:900;text-shadow:0 0 3px #000,0 2px 2px #000}
+.sw-add{height:30px;padding:0 14px;font-size:13px}
+.sw-picker{position:absolute;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.7)}
+.sw-picker-box{width:min(620px,94%);height:min(480px,92%);display:flex;flex-direction:column;gap:8px;padding:12px;background:#24180e;border:2px solid #a8772c;border-radius:10px}
+.sw-picker-title{color:#ffd978;font-size:14px}
+.sw-picker-search{height:30px;padding:0 8px;background:#140e09;color:#fff0bd;border:1px solid #6b4a2a;border-radius:5px}
+.sw-picker-grid{flex:1;overflow-y:auto;display:flex;flex-wrap:wrap;align-content:flex-start;gap:8px;padding:8px 4px}
+.sw-picker-actions{display:flex;justify-content:flex-end;gap:8px}
+.sw-picker-actions button{height:32px;padding:0 16px}
+.sw-picker-actions button:disabled{opacity:.5}
 </style></style>
 <style id="mobileCss">
 /* ===== v7.22 mobile ===== */
@@ -1179,6 +1232,33 @@ body{touch-action:manipulation}
 .mobile-layout .capacity-config{grid-template-columns:1fr!important;gap:8px!important}
 .mobile-layout .capacity-config section{height:150px!important;overflow:auto!important}
 .mobile-layout .capacity-results{height:200px!important;min-height:0!important;max-height:200px!important;overflow:auto!important}
+/* ===== v12 ===== */
+.detail-dialog .monster-trigger{display:flex!important;justify-content:center!important;align-items:center;position:relative;margin-left:auto!important;margin-right:auto!important}
+.detail-dialog .monster-trigger span{text-align:center}
+.detail-dialog .monster-trigger .search-icon{position:absolute;right:10px}
+.contents-body .dlist{flex:0 0 auto!important;width:auto!important;max-width:none!important}
+.contents-body .deckrow{display:flex!important;align-items:center;gap:8px}
+.contents-body .deckbox{flex:none!important;min-width:0!important;box-sizing:border-box;justify-content:flex-start!important}
+#stage #multiArtifact{display:none!important}
+.sw-deck-actions{display:flex;gap:4px;flex:none}
+.sw-deck-actions button{height:28px;padding:0 10px;font-size:11px;min-height:0;width:auto}
+/* ===== v13 ===== */
+#monsterGrid .monster-card .monster-selection-check{display:none!important}
+#monsterGrid .monster-card.excluded::after,#monsterGrid .monster-card.multi-selected::after,#monsterGrid .monster-card.selected::after,.sw-portrait.checked::after{content:""!important;position:absolute!important;left:-3px!important;top:-4px!important;right:auto!important;bottom:auto!important;width:82%!important;height:68%!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:none!important;z-index:30;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 54'%3E%3Cpath d='M4 25 L18 16 L27 28 C36 15 47 6 61 2 C48 17 38 33 30 51 Z' fill='%23ffe51f' stroke='%23553300' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E") left top/contain no-repeat!important}
+.main-panel .topbar .sw-back{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:34px;border:2px solid #9d6b27;border-radius:7px;background:linear-gradient(#5b3c1e,#25160d);color:#ffe7ae;font:900 26px/26px Georgia,serif;cursor:pointer;z-index:5}
+.main-panel .topbar .sw-back[hidden]{display:none}
+/* ===== v14 ===== */
+.contents-body .sw-empty{visibility:hidden;pointer-events:none}
+.contents-body .ddwrap{z-index:50}
+.sw-teams{position:relative;z-index:0;isolation:isolate}
+.sw-grid{max-height:132px;overflow-y:auto;padding-top:5px}
+.contents-body *,.sw-picker *{scrollbar-width:thin!important;scrollbar-color:#6b4a2a #140e09!important}
+/* ===== v15 ===== */
+.sw-deck-actions button:disabled{opacity:.45;cursor:not-allowed}
+.contents-body .panelwrap .dlist{max-width:100%!important}
+.sw-share-box{width:96%!important;height:94%!important}
+.sw-share-view{flex:1;overflow:auto;background:#0d0906;border:1px solid #5c3d1d;border-radius:6px}
+.sw-share-view img{display:block;width:100%;height:auto}
 </style>
 </head>
 <body>
@@ -1189,7 +1269,7 @@ body{touch-action:manipulation}
 <aside class="left-panel" aria-label="Informações do monstro">
   <button class="portrait-button" id="portraitButton" type="button" aria-label="Selecionar monstro"><img class="portrait" id="portraitImage" src="data:image/png;base64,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" alt="Retrato do monstro"><span class="portrait-change">Trocar</span></button>
   <div class="multi-monster-strip hidden" id="multiMonsterStrip" aria-label="Monstros selecionados"></div><div class="artifact multi-artifact hidden" id="multiArtifact">Efeito do Artefato</div>
-  <section class="monster-summary"><div class="monster-name"><span class="element-orb" id="activeElementIcon"></span><span id="monsterNameLabel">Lv.1 Nove Caudas</span></div><div class="stars" id="monsterStars" aria-label="quatro estrelas">★★★★</div><div class="artifact">Efeito do Artefato</div></section>
+  <section class="monster-summary"><div class="monster-name"><span class="element-orb" id="activeElementIcon"></span><span id="monsterNameLabel">Lv.1 Nove Caudas</span></div><div class="stars" id="monsterStars" aria-label="estrelas"></div><div class="artifact">Efeito do Artefato</div></section>
   <section class="stats" aria-label="Atributos">
     <div class="stat"><span>HP</span><span class="value">3465</span></div><div class="stat"><span>ATQ</span><span class="value">275</span></div><div class="stat"><span>DEF</span><span class="value">214</span></div><div class="stat"><span>VEL</span><span class="value">101</span></div><div class="gap"></div>
     <div class="stat"><span>Taxa Crít.</span><span class="value">15%</span></div><div class="stat"><span>Dano Crít.</span><span class="value">50%</span></div><div class="stat"><span>RES</span><span class="value">15%</span></div><div class="stat"><span>Precisão</span><span class="value">0%</span></div>
@@ -1210,7 +1290,7 @@ body{touch-action:manipulation}
     <div class="filter-row"><label class="check-label"><input class="slot-check" data-slot="Runa 2" type="checkbox"><span class="box"></span><span>Runa 2</span></label><button class="custom-trigger property-trigger" data-slot-index="0" type="button"><span>Todos</span></button></div>
     <div class="filter-row"><label class="check-label"><input class="slot-check" data-slot="Runa 4" type="checkbox"><span class="box"></span><span>Runa 4</span></label><button class="custom-trigger property-trigger" data-slot-index="1" type="button"><span>Todos</span></button></div>
     <div class="filter-row"><label class="check-label"><input class="slot-check" data-slot="Runa 6" type="checkbox"><span class="box"></span><span>Runa 6</span></label><button class="custom-trigger property-trigger" data-slot-index="2" type="button"><span>Todos</span></button></div>
-  </section>
+  </section><section class="gear-sim" aria-label="Simulação de artefatos e relíquia"><label>Artefato de atributo<select id="gearArt1" class="skin-select"></select></label><label>Artefato de tipo<select id="gearArt2" class="skin-select"></select></label><label>Relíquia<select id="gearRelic" class="skin-select"></select></label><label>Nível da relíquia<select id="gearLevel" class="skin-select"></select></label></section>
   <div class="section-title desired">Valor Desejado</div>
   <section class="results" id="results" aria-live="polite"><div class="result-content"><div class="result-toolbar"><button class="result-status target-status-button" id="resultStatus" type="button" title="Clique para configurar o valor desejado">Configure a busca e pressione “Início”.</button><label class="simultaneous-field hidden" id="simultaneousRunField"><input id="simultaneousRunToggle" type="checkbox"><span class="simultaneous-box"></span><strong>Runar simultaneamente</strong></label><button class="turn-order-field hidden" id="turnOrderButton" type="button"><span>⇅</span><strong>Turn Order</strong><small>Desativado</small></button></div><button class="result-empty target-prompt" id="resultEmpty" type="button">Configure a busca e pressione “Início”.</button><div class="optimizer-progress" id="optimizerProgress"><span id="optimizerProgressBar"></span></div></div></section>
   <button class="details-button" id="detailsBtn" type="button" aria-haspopup="dialog"><span class="gear" aria-hidden="true">⚙</span><span class="details-text">Opções Detalhadas</span></button>
@@ -1226,8 +1306,8 @@ body{touch-action:manipulation}
 <section class="modal-layer" id="propertyModal" role="dialog" aria-modal="true" aria-labelledby="propertyTitle"><div class="dialog property-dialog unified-property-dialog"><header class="dialog-header" id="propertyTitle">Configurações da Propriedade Principal</header><button class="dialog-close" data-close="propertyModal" type="button" aria-label="Fechar">×</button><div class="property-slot-tabs" id="propertySlotTabs"><button class="property-slot-card" data-property-slot="2" type="button"><strong>Propriedade Principal 2</strong><span id="propertySummary2">Todos</span></button><button class="property-slot-card" data-property-slot="4" type="button"><strong>Propriedade Principal 4</strong><span id="propertySummary4">Todos</span></button><button class="property-slot-card" data-property-slot="6" type="button"><strong>Propriedade Principal 6</strong><span id="propertySummary6">Todos</span></button></div><div class="property-unified-grid" id="propertyOptions"></div><footer class="picker-footer property-unified-footer"><span class="picker-info" id="propertyInfo">Configure os três slots e confirme uma única vez.</span><button class="mini-game-btn" id="resetPropertiesBtn" type="button">Resetar</button><button class="gold-btn" id="savePropertiesBtn" type="button">OK</button></footer></div></section>
 <!-- Detailed options: estimates, account tools and equipped-rune exclusions. -->
 <section class="modal-layer" id="detailModal" role="dialog" aria-modal="true" aria-label="Opções detalhadas"><div class="dialog detail-dialog"><div class="detail-body">
-  <label class="detail-check-row"><input id="includeEquippedRunes" type="checkbox" checked><span class="big-check"></span><span>Incluir runas equipadas</span></label><label class="detail-check-row"><input id="includeAppliedLockedRunes" type="checkbox"><span class="big-check"></span><span>Incluir runas bloqueadas</span></label><label class="detail-check-row"><input id="rsvIgnoreRta" type="checkbox"><span class="big-check"></span><span>Ignorar cadeados de conteúdo 🎮</span></label>
-  <label class="detail-check-row"><input id="grindMax" type="checkbox"><span class="big-check"></span><span>Grindstone MÁX (Estimada)</span></label><label class="detail-check-row"><input id="mainMax" type="checkbox" checked><span class="big-check"></span><span>Propriedade Principal MÁX (Estimada)</span></label>
+  <label class="detail-check-row"><input id="includeEquippedRunes" type="checkbox" checked><span class="big-check"></span><span>Incluir runas equipadas</span></label>
+  <label class="detail-check-row"><input id="grindMax" type="checkbox"><span class="big-check"></span><span>Grindstone MÁX (Estimada)</span></label><label class="grind-quality">Grind simulado<select id="grindQuality" class="skin-select"><option value="legend">Legend (máximo)</option><option value="hero">Hero (máximo)</option></select></label><label class="detail-check-row"><input id="mainMax" type="checkbox" checked><span class="big-check"></span><span>Propriedade Principal MÁX (Estimada)</span></label><div class="detail-divider detail-mid"></div><h3 class="detail-subtitle">Filtrar Monstros</h3><button class="monster-trigger" id="excludeMonstersTrigger" type="button"><span id="excludeMonstersValue">Nenhum monstro excluído</span><i class="search-icon"></i></button><p class="filter-explanation">As runas equipadas nos monstros escolhidos não entrarão na busca.</p>
   <div class="detail-divider"></div>
   <div class="depth-detail-block" style="margin:10px 0 8px; padding:10px 12px; background:linear-gradient(#3a2516,#1e120a); border:1px solid #6b4a2a; border-radius:8px;">
     <h3 class="detail-subtitle" style="margin:0 0 8px; font-size:13px;">⚙ Profundidade da Busca</h3>
@@ -1239,8 +1319,8 @@ body{touch-action:manipulation}
     </select>
   </div>
 
-  <div class="account-block"><h3 class="detail-subtitle">Dados da Conta</h3><div class="account-actions"><button class="mini-game-btn" id="importJsonBtn" type="button">Importar JSON</button><button class="mini-game-btn" id="historyBtn" type="button" title="Snapshots salvos da conta (histórico automático)">💾 Histórico</button><button class="mini-game-btn" id="contentsBtn" type="button" title="Conteúdos do jogo (RTA/Arena/Cerco/Raid/presets) e cadeados de runas">🎮 Conteúdos</button><button class="mini-game-btn" id="catalogBtn" type="button">Catálogo</button><button class="mini-game-btn" id="clearDataBtn" type="button">Limpar dados</button><button class="mini-game-btn" id="openSummonBtn" type="button" title="Abrir o simulador de evocação">🔮 Evocação</button><button class="mini-game-btn" id="openAddmgBtn" type="button" title="Otimizar artefatos para dano adicional">⚔️ Dano Adicional</button></div><div class="account-status" id="accountStatus">Nenhum JSON importado.</div></div>
-  <div class="detail-divider detail-mid"></div><h3 class="detail-subtitle">Filtrar Monstros</h3><button class="monster-trigger" id="excludeMonstersTrigger" type="button"><span id="excludeMonstersValue">Nenhum monstro excluído</span><i class="search-icon"></i></button><p class="filter-explanation">As runas equipadas nos monstros escolhidos não entrarão na busca.</p><div class="detail-divider" style="margin-top:8px"></div><button class="gold-btn detail-ok" id="detailOk" type="button">OK</button>
+  <div class="account-block"><h3 class="detail-subtitle">Dados da Conta</h3><div class="account-actions"><button class="mini-game-btn" id="importJsonBtn" type="button">Importar JSON</button><button class="mini-game-btn" id="historyBtn" type="button" title="Snapshots salvos da conta (histórico automático)">💾 Histórico</button><button class="mini-game-btn" id="contentsBtn" type="button" title="Conteúdos do jogo (RTA/Arena/Siege/Raid/presets) e cadeados de runas">🎮 Conteúdos</button><button class="mini-game-btn" id="catalogBtn" type="button">Catálogo</button><button class="mini-game-btn" id="clearDataBtn" type="button">Limpar dados</button><button class="mini-game-btn" id="openSummonBtn" type="button" title="Abrir o simulador de evocação">🔮 Evocação</button><button class="mini-game-btn" id="openAddmgBtn" type="button" title="Otimizar artefatos para dano adicional">⚔️ Dano Adicional</button></div><div class="account-status" id="accountStatus">Nenhum JSON importado.</div></div>
+  <div class="detail-divider" style="margin-top:8px"></div><button class="gold-btn detail-ok" id="detailOk" type="button">OK</button>
 </div></div></section>
 <input class="hidden" id="fileInput" type="file" accept=".json,application/json">
 <!-- Numeric goals and optimizer mode. -->
@@ -1378,10 +1458,38 @@ function unitSecondAwakened(unit){const id=Number(unit?.unit_master_id||0),stage
 function rankLabel(r){const names=['Comum','Mágica','Rara','Heroica','Lendária'],c=Number(r.class||0),cls=c>10?c-10:c,rk=Number(r.rank||1),rankVal=rk>10?rk-10:rk;return `${cls}★ · ${c>10?'Antiga ':''}${names[Math.max(0,Math.min(4,rankVal-1))]}`}
 function statText(pair){if(!pair||!pair[0])return '—';const id=Number(pair[0]),pct=[2,4,6,9,10,11,12].includes(id),base=Number(pair[1]||0),grind=Number(pair[3]||0);return `${STAT_NAMES[id]||id} +${base+grind}${pct?'%':''}${grind?` (${base}+${grind})`:''}`}
 function normalize(data){const locks=new Set((data.rune_lock_list||[]).map(x=>String(x.rune_id))),out=[];(data.runes||[]).forEach(r=>out.push({...r,location:'inventory',unitId:null,locked:locks.has(String(r.rune_id))}));(data.unit_list||[]).forEach(u=>(u.runes||[]).forEach(r=>out.push({...r,location:'equipped',unitId:r.occupied_id||u.unit_id,unitMasterId:u.unit_master_id,locked:locks.has(String(r.rune_id))})));const unique=new Map();out.forEach(r=>{if(!unique.has(String(r.rune_id)))unique.set(String(r.rune_id),r)});return [...unique.values()]}
+// ===== v8: simulação de artefatos e relíquia =====
+const GEAR_STAT={100:'hp',101:'atk',102:'def'},GEAR_NAME={hp:'HP',atk:'ATQ',def:'DEF'},ARTIFACT_MAX={hp:1500,atk:100,def:100},gearSimByMonster=new Map();
+// Estrelas do jogo (a cor vem do CSS: amarela, rosa ou laranja).
+function gameStars(count,pink){return `<i class="gstar${pink?' pink':''}"></i>`.repeat(count)}
+// +3% no nível 0, +1 por nível até 17% no +14 e 20% no +15.
+function relicPercent(level){return level>=15?20:3+level}
+function gearSim(unit){return gearSimByMonster.get(Number(unit?.unit_id))||{art1:'equipped',art2:'equipped',relic:'equipped',level:15}}
+function gearList(value){return Array.isArray(value)?value:Object.values(value||{})}
+function equippedArtifact(unit,type){const found=gearList(unit?.artifacts).find(item=>Number(item?.type)===type),stat=GEAR_STAT[Number(found?.pri_effect?.[0])];return stat?{stat,value:Number(found.pri_effect[1]||0)}:null}
+function equippedRelic(unit){const total={hp:0,atk:0,def:0};gearList(unit?.relics).forEach(item=>{const stat=GEAR_STAT[Number(item?.pri_effect?.[0])];if(stat)total[stat]+=Number(item.pri_effect[1]||0)});return total}
+// Artefatos somam valor fixo; a relíquia soma percentual do status base.
+function gearBonus(unit){const sim=gearSim(unit),flat={hp:0,atk:0,def:0};let pct={hp:0,atk:0,def:0};[sim.art1,sim.art2].forEach((choice,index)=>{if(choice==='equipped'){const art=equippedArtifact(unit,index+1);if(art)flat[art.stat]+=art.value}else if(ARTIFACT_MAX[choice])flat[choice]+=ARTIFACT_MAX[choice]});if(sim.relic==='equipped')pct=equippedRelic(unit);else if(GEAR_NAME[sim.relic])pct[sim.relic]=relicPercent(Number(sim.level));return{flat,pct}}
+// Quanto os artefatos e a relíquia somam em HP, ATQ e DEF (usado na busca simultânea).
+function gearTotals(unit){const gear=gearBonus(unit),base=baseStats(unit),out={};['hp','atk','def'].forEach(key=>out[key]=gear.flat[key]+Math.floor(base[key]*gear.pct[key]/100));return out}
+function minusGear(values,unit){const totals=gearTotals(unit),out={};Object.entries(values||{}).forEach(([key,value])=>{if(Number(value)>0){const left=Number(value)-(totals[key]||0);if(left>0)out[key]=left}});return out}
+// Máximo menor ou igual ao que o equipamento já soma é impossível: vira um limite que nada atende.
+function maxMinusGear(values,unit){const totals=gearTotals(unit),out={};Object.entries(values||{}).forEach(([key,value])=>{if(Number(value)>0)out[key]=Math.max(Number(value)-(totals[key]||0),0.001)});return out}
+function refreshGearControls(unit){const art1=$('gearArt1');if(!art1||!unit)return;const sim=gearSim(unit),fill=(select,options,value)=>{select.replaceChildren(...options.map(([id,label])=>new Option(label,id)));select.value=String(value)};[art1,$('gearArt2')].forEach((select,index)=>{const art=equippedArtifact(unit,index+1);fill(select,[['equipped',`Equipado (${art?`${GEAR_NAME[art.stat]} +${art.value}`:'nenhum'})`],['none','Nenhum'],...Object.entries(ARTIFACT_MAX).map(([stat,value])=>[stat,`${GEAR_NAME[stat]} +${value}`])],index?sim.art2:sim.art1)});const relic=Object.entries(equippedRelic(unit)).filter(([,value])=>value).map(([stat,value])=>`${GEAR_NAME[stat]} ${value}%`).join(', ');fill($('gearRelic'),[['equipped',`Equipada (${relic||'nenhuma'})`],['none','Nenhuma'],...Object.entries(GEAR_NAME).map(([stat,name])=>[stat,`${name} %`])],sim.relic);fill($('gearLevel'),Array.from({length:16},(_,level)=>[level,`+${level} (${relicPercent(level)}%)`]),sim.level);$('gearLevel').disabled=!GEAR_NAME[sim.relic]}
+function onGearChange(){const unit=currentUnit();if(!unit){notify('Selecione um monstro primeiro');return}gearSimByMonster.set(Number(unit.unit_id),{art1:$('gearArt1').value,art2:$('gearArt2').value,relic:$('gearRelic').value,level:Number($('gearLevel').value)});const applied=appliedBuildsByMonster.get(Number(unit.unit_id));if(applied?.runes)applied.stats=buildStats(applied.runes,unit,applied.wildcardFor);buildHistory=[];clearBuilds('Equipamento simulado atualizado. Pressione “Início”.')}
+['gearArt1','gearArt2','gearRelic','gearLevel'].forEach(id=>$(id)?.addEventListener('change',onGearChange));
+// ===== v10: grind simulado (índice 0: runa normal; 1: runa antiga) =====
+const GRIND_TOP={hero:[{1:450,2:7,3:22,4:7,5:22,6:7,8:4},{1:510,2:9,3:26,4:9,5:26,6:9,8:5}],legend:[{1:550,2:10,3:30,4:10,5:30,6:10,8:5},{1:610,2:12,3:34,4:12,5:34,6:12,8:6}]};
+function grindTop(stat,runeClass){const table=GRIND_TOP[$('grindQuality')?.value==='hero'?'hero':'legend'];return table[Number(runeClass)>10?1:0][stat]||0}
+// Substatus com o grind simulado já aplicado, para a busca simultânea.
+function simulatedSubs(rune){const subs=rune.sec_eff||[];if(!$('grindMax').checked)return subs;return subs.map(pair=>{const top=grindTop(Number(pair?.[0]),rune.class);return top?[pair[0],pair[1],pair[2]||0,Math.max(Number(pair[3]||0),top)]:pair})}
+function onGrindChange(){buildHistory=[];const unit=currentUnit();if(!unit)return;const applied=appliedBuildsByMonster.get(Number(unit.unit_id));if(applied?.runes)applied.stats=buildStats(applied.runes,unit,applied.wildcardFor);clearBuilds('Simulação de grind atualizada. Pressione “Início”.')}
+['grindMax','grindQuality'].forEach(id=>$(id)?.addEventListener('change',onGrindChange));
+$('searchDepth')?.addEventListener('change',updateDepthTooltip);updateDepthTooltip();
 function baseStats(unit){return{hp:Number(unit?.con||0)*15,atk:Number(unit?.atk||0),def:Number(unit?.def||0),spd:Number(unit?.spd||0),cr:Number(unit?.critical_rate||0),cd:Number(unit?.critical_damage||0),res:Number(unit?.resist||0),acc:Number(unit?.accuracy||0)}}
-function pairValue(pair,kind){let value=Number(pair?.[1]||0)+Number(pair?.[3]||0),id=Number(pair?.[0]||0);if(kind==='main'&&$('mainMax').checked&&MAX_MAIN[id])value=Math.max(value,MAX_MAIN[id]);if(kind==='sub'&&$('grindMax').checked&&MAX_GRIND[id])value=Number(pair?.[1]||0)+Math.max(Number(pair?.[3]||0),MAX_GRIND[id]);return value}
-function addPair(raw,pair,kind){if(!pair||!pair[0])return;const v=pairValue(pair,kind);switch(Number(pair[0])){case 1:raw.flat.hp+=v;break;case 2:raw.pct.hp+=v;break;case 3:raw.flat.atk+=v;break;case 4:raw.pct.atk+=v;break;case 5:raw.flat.def+=v;break;case 6:raw.pct.def+=v;break;case 8:raw.spd+=v;break;case 9:raw.cr+=v;break;case 10:raw.cd+=v;break;case 11:raw.res+=v;break;case 12:raw.acc+=v}}
-function buildStats(runes,unit,wildcardFor=0){const base=baseStats(unit),raw={flat:{hp:0,atk:0,def:0},pct:{hp:0,atk:0,def:0},spd:0,cr:0,cd:0,res:0,acc:0},counts={};runes.forEach(rune=>{addPair(raw,rune.pri_eff,'main');addPair(raw,rune.prefix_eff,'prefix');(rune.sec_eff||[]).forEach(pair=>addPair(raw,pair,'sub'));counts[rune.set_id]=(counts[rune.set_id]||0)+1});const effective={...counts};if(wildcardFor)effective[wildcardFor]=(effective[wildcardFor]||0)+1;Object.entries(effective).forEach(([id,count])=>{const info=SET_INFO[id];if(!info||info.wildcard)return;const sets=Math.floor(count/info.pieces);if(!sets)return;raw.pct.hp+=(info.hpPct||0)*sets;raw.pct.atk+=(info.atkPct||0)*sets;raw.pct.def+=(info.defPct||0)*sets;raw.spd+=base.spd*(info.spdPct||0)*sets/100;raw.cr+=(info.cr||0)*sets;raw.cd+=(info.cd||0)*sets;raw.res+=(info.res||0)*sets;raw.acc+=(info.acc||0)*sets});const calculated={hp:base.hp*(1+raw.pct.hp/100)+raw.flat.hp,atk:base.atk*(1+raw.pct.atk/100)+raw.flat.atk,def:base.def*(1+raw.pct.def/100)+raw.flat.def,spd:base.spd+raw.spd,cr:base.cr+raw.cr,cd:base.cd+raw.cd,res:base.res+raw.res,acc:base.acc+raw.acc},final={};Object.keys(calculated).forEach(key=>final[key]=Math.ceil(Number(calculated[key]||0)-1e-9));final.base=base;final.additional=Object.fromEntries(Object.keys(base).map(key=>[key,final[key]-base[key]]));final.counts=counts;final.wildcardFor=wildcardFor;return final}
+function pairValue(pair,kind,stars=6){let value=Number(pair?.[1]||0)+Number(pair?.[3]||0),id=Number(pair?.[0]||0);if(kind==='main'&&$('mainMax').checked&&stars>=5){const table=stars===5?{1:2088,2:51,3:135,4:51,5:135,6:51,8:39,9:47,10:65,11:51,12:51}:MAX_MAIN;if(table[id])value=Math.max(value,table[id])}if(kind==='sub'&&$('grindMax').checked){const top=grindTop(id,stars);if(top)value=Number(pair?.[1]||0)+Math.max(Number(pair?.[3]||0),top)}return value}
+function addPair(raw,pair,kind,stars){if(!pair||!pair[0])return;const v=pairValue(pair,kind,stars);switch(Number(pair[0])){case 1:raw.flat.hp+=v;break;case 2:raw.pct.hp+=v;break;case 3:raw.flat.atk+=v;break;case 4:raw.pct.atk+=v;break;case 5:raw.flat.def+=v;break;case 6:raw.pct.def+=v;break;case 8:raw.spd+=v;break;case 9:raw.cr+=v;break;case 10:raw.cd+=v;break;case 11:raw.res+=v;break;case 12:raw.acc+=v}}
+function buildStats(runes,unit,wildcardFor=0){const base=baseStats(unit),raw={flat:{hp:0,atk:0,def:0},pct:{hp:0,atk:0,def:0},spd:0,cr:0,cd:0,res:0,acc:0},counts={};runes.forEach(rune=>{addPair(raw,rune.pri_eff,'main',Number(rune.class||6)%10);addPair(raw,rune.prefix_eff,'prefix');(rune.sec_eff||[]).forEach(pair=>addPair(raw,pair,'sub',Number(rune.class)));counts[rune.set_id]=(counts[rune.set_id]||0)+1});const effective={...counts};if(wildcardFor)effective[wildcardFor]=(effective[wildcardFor]||0)+1;Object.entries(effective).forEach(([id,count])=>{const info=SET_INFO[id];if(!info||info.wildcard)return;const sets=Math.floor(count/info.pieces);if(!sets)return;raw.pct.hp+=(info.hpPct||0)*sets;raw.pct.atk+=(info.atkPct||0)*sets;raw.pct.def+=(info.defPct||0)*sets;raw.spd+=base.spd*(info.spdPct||0)*sets/100;raw.cr+=(info.cr||0)*sets;raw.cd+=(info.cd||0)*sets;raw.res+=(info.res||0)*sets;raw.acc+=(info.acc||0)*sets});const gear=gearBonus(unit),calculated={hp:base.hp*(1+(raw.pct.hp+gear.pct.hp)/100)+raw.flat.hp+gear.flat.hp,atk:base.atk*(1+(raw.pct.atk+gear.pct.atk)/100)+raw.flat.atk+gear.flat.atk,def:base.def*(1+(raw.pct.def+gear.pct.def)/100)+raw.flat.def+gear.flat.def,spd:base.spd+raw.spd,cr:base.cr+raw.cr,cd:base.cd+raw.cd,res:base.res+raw.res,acc:base.acc+raw.acc},final={};Object.keys(calculated).forEach(key=>final[key]=Math.ceil(Number(calculated[key]||0)-1e-9));final.base=base;final.additional=Object.fromEntries(Object.keys(base).map(key=>[key,final[key]-base[key]]));final.counts=counts;final.wildcardFor=wildcardFor;return final}
 function measuredStats(stats){return metricMode==='hybrid'?{...stats,hp:stats.additional.hp,atk:stats.additional.atk,def:stats.additional.def,spd:stats.additional.spd}:stats}
 function qualityFor(stats){const measured=measuredStats(stats),keys=[...new Set([...Object.keys(targets),...Object.keys(maxTargets)])];if(!keys.length)return{met:0,ratio:1,complete:true,total:0};let met=0,ratio=0;keys.forEach(k=>{const v=Number(measured[k]||0),min=Number(targets[k]||0),max=Number(maxTargets[k]||0),minRatio=min?Math.min(v/min,1):1,maxRatio=max?(v<=max?1:Math.min(max/Math.max(v,1),1)):1;ratio+=(minRatio+maxRatio)/2;if((!min||v>=min)&&(!max||v<=max))met++});return{met,ratio:ratio/keys.length,complete:met===keys.length,total:keys.length}}
 function genericScore(stats){const fw=typeof focusWeights!=='undefined'?focusWeights:{},getF=k=>1+(Number(fw[k]||0)/50);return stats.spd*28*getF('spd')+stats.cr*8*getF('cr')+stats.cd*5*getF('cd')+stats.acc*3*getF('acc')+stats.res*3*getF('res')+stats.atk*0.7*getF('atk')+stats.def*0.55*getF('def')+stats.hp*0.055*getF('hp')}
@@ -1412,7 +1520,7 @@ function renderCollectionMonsterTabs(){}
 function cloneTargetConfig(config){return{targets:{...(config?.targets||{})},maxTargets:{...(config?.maxTargets||{})},focusWeights:{...(config?.focusWeights||{})},metricMode:config?.metricMode||'hybrid'}}
 function saveTargetsForMonster(){if(!selectedMonsterId)return;targetsByMonster.set(Number(selectedMonsterId),cloneTargetConfig({targets,maxTargets,focusWeights,metricMode}))}
 function loadTargetsForMonster(id){const config=cloneTargetConfig(targetsByMonster.get(Number(id)));targets=config.targets;maxTargets=config.maxTargets;focusWeights=config.focusWeights||{};metricMode=config.metricMode;const count=new Set([...Object.keys(targets),...Object.keys(maxTargets)]).size;if($('resultStatus'))$('resultStatus').textContent=count?`${count} valor(es) desejado(s) · clique para editar`:'Configure a busca e pressione “Início”.'}
-function updateSimultaneousVisibility(){const visible=multiMonsterMode&&selectedMonsterIds.length>1;$('simultaneousRunField').classList.toggle('hidden',!visible);if(!visible)$('simultaneousRunToggle').checked=false;updateTurnOrderVisibility()}
+function updateSimultaneousVisibility(){swUpdateExcludeLabel();swUpdateCloseButton();const visible=multiMonsterMode&&selectedMonsterIds.length>1;$('simultaneousRunField').classList.toggle('hidden',!visible);if(!visible)$('simultaneousRunToggle').checked=false;updateTurnOrderVisibility()}
 function reservedRuneIdsForOthers(unitId){const ids=new Set();if($('includeAppliedLockedRunes')?.checked)return ids;for(const [id,build] of appliedBuildsByMonster){if(Number(id)===Number(unitId)||appliedLockByMonster.get(Number(id))===false)continue;(build?.runes||[]).forEach(rune=>ids.add(String(rune.rune_id)))}return ids}
 function beforeRunesForUnit(unit){if(!unit)return[];const applied=appliedBuildsByMonster.get(Number(unit.unit_id));if(applied)return applied.runes;const reserved=reservedRuneIdsForOthers(unit.unit_id);return (unit.runes||[]).filter(rune=>!reserved.has(String(rune.rune_id)))}
 function targetPromptHTML(message=''){
@@ -1474,7 +1582,7 @@ $('historyBtn').addEventListener('click',()=>{openModal('historyModal');renderHi
 $('saveSnapshotBtn').addEventListener('click',async()=>{if(!currentData){notify('Nenhuma conta carregada para salvar.');return}const id=await saveAccountSnapshot(currentData,'salvo manual');notify(id?'Snapshot salvo no histórico.':'Não foi possível salvar (armazenamento indisponível).');renderHistoryList();refreshHistoryEstimate()});
 $('historyList').addEventListener('click',async event=>{const loadBtn=event.target.closest('[data-hist-load]'),dlBtn=event.target.closest('[data-hist-dl]'),delBtn=event.target.closest('[data-hist-del]');if(loadBtn){const id=Number(loadBtn.dataset.histLoad),data=await getAccountSnapshotData(id);if(!data){notify('Snapshot não encontrado.');return}try{loadData(data);lastLoadedSnapshotId=id;const metas=await listAccountSnapshots(),meta=metas.find(m=>m.id===id);$('accountStatus').textContent+=` · histórico de ${snapshotWhenText(meta?meta.when:Date.now())}`;closeModal('historyModal');notify('Snapshot carregado')}catch(error){notify('Snapshot inválido: '+(error.message||''))}return}if(dlBtn){const data=await getAccountSnapshotData(Number(dlBtn.dataset.histDl));if(data)downloadAccountSnapshot(data);return}if(delBtn){const id=Number(delBtn.dataset.histDel);await deleteAccountSnapshot(id);if(lastLoadedSnapshotId===id)lastLoadedSnapshotId=null;renderHistoryList();refreshHistoryEstimate()}});
 /* ===== v9 — Conteúdos do jogo & Reserva de Runas (cadeados) ===== */
-const DECK_TYPE_LABELS={1:'Arena · Ataque',2:'GvG · Ataque',3:'Raid / Assalto ao Portal',4:'Subjugação · Água',5:'Labirinto',6:'Torre da Ascensão',7:'Subjugação · Fogo',8:'Subjugação · Vento',9:'Labirinto · Resgate',10:'Labirinto · Explosão',11:'Labirinto · Chefe',15:'Torre de Luz',17:'Torre Celestial',19:'Besta/Rift',20:'Raid',21:'Conteúdo especial',22:'Cerco · Ataque',23:'Templo do Caos',24:'Cairos',25:'Dimensão',26:'Labirinto · Limite',27:'Assalto da Dimensão',999:'Conta · Todos os monstros'};
+const DECK_TYPE_LABELS={1:'Arena · Ataque',2:'GvG · Ataque',3:'Raid / Assalto ao Portal',4:'Subjugação · Água',5:'Labirinto',6:'Torre da Ascensão',7:'Subjugação · Fogo',8:'Subjugação · Vento',9:'Labirinto · Resgate',10:'Labirinto · Explosão',11:'Labirinto · Chefe',15:'Torre de Luz',17:'Torre Celestial',19:'Besta/Rift',20:'Raid',21:'Conteúdo especial',22:'Siege · Ataque',23:'Templo do Caos',24:'Cairos',25:'Dimensão',26:'Labirinto · Limite',27:'Assalto da Dimensão',999:'Conta · Todos os monstros'};
 let contentDecks=[],contentReservedRunes=new Set(),contentRuneLockInfo=new Map(),manualLockedUnits=new Set(),lockedDeckKeys=new Set(),deckLocksWizard='';
 function deckTypeLabel(t,list){const n=DECK_TYPE_LABELS[Number(t)]||`Tipo ${t}`;return `${n} (${(list||[]).length} decks)`}
 function deckLocksKey(){return `sw-tunelab-decklocks-${deckLocksWizard||'anon'}`}
@@ -1498,8 +1606,8 @@ function buildContentDecks(data){contentDecks=[];const D=data||currentData;if(!D
   addDeck('arena-esp','🌐 Arena Especial · Defesa','pvp',D.server_arena_defense_deck_info);
   addDeck('arena-temp','🧪 Arena · Defesa temporária','pvp',D.temporary_defense_deck);
   const gu=Array.isArray(D.guildsiege_defense_deck_unit_list)?D.guildsiege_defense_deck_unit_list:[],ge=D.guildsiege_defense_deck_equip_list||{};
-  gu.forEach((dk,i)=>{const eq=ge[String(dk.deck_id)]||{};add(`siege-def-${dk.deck_id||i+1}`,`⚔️ Cerco · Defesa #${i+1}`,'pvp',dk.unit_id_list||[],runeIdsFromEquip(eq.equip),{leader:Number(dk.leader_unit_id)||0})});
-  if(Array.isArray(D.guildsiege_defense_unit_list)&&D.guildsiege_defense_unit_list.length){add('siege-def-units','⚔️ Cerco · Unidades de defesa','pvp',D.guildsiege_defense_unit_list,[],{dynamicRunes:true})}
+  gu.forEach((dk,i)=>{const eq=ge[String(dk.deck_id)]||{};add(`siege-def-${dk.deck_id||i+1}`,`⚔️ Siege · Defesa #${i+1}`,'pvp',dk.unit_id_list||[],runeIdsFromEquip(eq.equip),{leader:Number(dk.leader_unit_id)||0})});
+  if(Array.isArray(D.guildsiege_defense_unit_list)&&D.guildsiege_defense_unit_list.length){add('siege-def-units','⚔️ Siege · Unidades de defesa','pvp',D.guildsiege_defense_unit_list,[],{dynamicRunes:true})}
   const rd=D.raid_deck;if(rd&&Array.isArray(rd.unit_id_list)){const ids=cleanIds(rd.unit_id_list);if(ids.length)add('raid-r5','🐉 Raid R5 · time atual','pvp',ids,ids.flatMap(currentRuneIdsOf),{dynamicRunes:true})}
   // Todos os presets do JSON, sem filtrar tipos. O que o jogo exportar aparece aqui.
   const dl=Array.isArray(D.deck_list)?D.deck_list:[];
@@ -1511,11 +1619,11 @@ function buildContentDecks(data){contentDecks=[];const D=data||currentData;if(!D
   const allUnitIds=(D.unit_list||[]).map(u=>Number(u.unit_id)).filter(Boolean);
   if(allUnitIds.length)add('account-all','👥 Conta · Todos os monstros importados','preset',allUnitIds,allUnitIds.flatMap(currentRuneIdsOf),{deckType:999,seq:1,dynamicRunes:true});
 }
-function deckLocksLoad(){deckLocksWizard=String(currentData?.wizard_info?.wizard_id||currentData?.wizard_id||'');let st=null;try{st=JSON.parse(localStorage.getItem(deckLocksKey())||'null')}catch(e){}
+function deckLocksLoadOld(){deckLocksWizard=String(currentData?.wizard_info?.wizard_id||currentData?.wizard_id||'');let st=null;try{st=JSON.parse(localStorage.getItem(deckLocksKey())||'null')}catch(e){}
   if(st&&Array.isArray(st.decks)&&Array.isArray(st.units)){lockedDeckKeys=new Set(st.decks.map(String));manualLockedUnits=new Set(st.units.map(Number))}
   else{lockedDeckKeys=new Set(contentDecks.filter(d=>d.section==='pvp'&&d.key!=='rta').map(d=>d.key));manualLockedUnits=new Set();if(deckLocksWizard)deckLocksPersist();if(lockedDeckKeys.size)setTimeout(()=>notify(`🎮 Conteúdos: ${lockedDeckKeys.size} decks PvP travados p/ proteger runas — ajuste em “🎮 Conteúdos”.`),900)}}
 function deckLocksPersist(){try{localStorage.setItem(deckLocksKey(),JSON.stringify({decks:[...lockedDeckKeys],units:[...manualLockedUnits]}))}catch(e){}}
-function recomputeContentReserves(){contentReservedRunes=new Set();contentRuneLockInfo=new Map();
+function recomputeContentReservesOld(){contentReservedRunes=new Set();contentRuneLockInfo=new Map();
   const put=(id,label)=>{id=String(id);if(!id||id==='0')return;contentReservedRunes.add(id);if(!contentRuneLockInfo.has(id))contentRuneLockInfo.set(id,new Set());contentRuneLockInfo.get(id).add(label)};
   for(const d of contentDecks){if(!lockedDeckKeys.has(d.key))continue;let ids=d.runeIds;if(d.dynamicRunes&&d.unitIds.length)ids=[...new Set(d.unitIds.flatMap(equippedRuneIdsOf))];ids.forEach(id=>put(id,d.label))}
   for(const uid of manualLockedUnits){const ids=[...equippedRuneIdsOf(uid)];(currentData?.world_arena_rune_equip_list||[]).forEach(x=>{if(Number(x.occupied_id)===Number(uid))ids.push(String(x.rune_id))});[...new Set(ids)].forEach(id=>put(id,`🔒 ${unitNameById(uid)} (manual)`))}}
@@ -1555,6 +1663,353 @@ function initContentsUI(){const btn=$('contentsBtn');if(btn)btn.addEventListener
       const gt=ev.target.closest&&ev.target.closest('[data-group-toggle]');if(gt){const t=gt.dataset.groupToggle,body=list.querySelector(`[data-group-body="${t}"]`);if(body){body.classList.toggle('hidden');const hidden=body.classList.contains('hidden'),arrow=gt.querySelector('.dg-arrow');if(arrow)arrow.textContent=hidden?'▸':'▾'}}})}
   const lp=$('lockPvpBtn');if(lp)lp.addEventListener('click',()=>{contentDecks.filter(d=>d.section==='pvp').forEach(d=>lockedDeckKeys.add(d.key));deckLocksPersist();recomputeContentReserves();refreshReservedUI();renderContentsModal()});
   const ua=$('unlockAllDecksBtn');if(ua)ua.addEventListener('click',()=>{lockedDeckKeys.clear();manualLockedUnits.clear();deckLocksPersist();recomputeContentReserves();refreshReservedUI();renderContentsModal()})}
+// ===== v11: exclusão pelos monstros das defesas de cerco e times criados pelo usuário =====
+const swMemory=new Map();
+function swStoreKey(kind){return `sw-tunelab-${kind}-${currentData?.wizard_info?.wizard_id||'anon'}`}
+function swRead(kind,fallback){const key=swStoreKey(kind);if(swMemory.has(key))return swMemory.get(key);let value=null;try{value=JSON.parse(localStorage.getItem(key))}catch(e){}return value??fallback}
+function swWrite(kind,value){const key=swStoreKey(kind);swMemory.set(key,value);try{localStorage.setItem(key,JSON.stringify(value))}catch(e){notify('Não foi possível salvar neste navegador')}}
+function swUnit(id){return(currentData?.unit_list||[]).find(unit=>Number(unit.unit_id)===Number(id))}
+const SIEGE_DEFENSE=/Siege.*Defesa/i;
+const SW_KIND_NAME={'siege-def':'Siege · Defesas','gvg-def':'GvG · Defesas','gvg-atk':'GvG · Ataque'};
+// Conteúdos em que "excluir monstros" mostra só os monstros dos próprios decks.
+function swKind(tile,label){
+  if(tile!=='guild')return null;
+  if(SIEGE_DEFENSE.test(label))return 'siege-def';
+  if(/GvG.*Defesa/i.test(label))return 'gvg-def';
+  if(/GvG.*Ataque/i.test(label))return 'gvg-atk';
+  return null;
+}
+function swTeams(){
+  // Times salvos antes da troca de nome continuam valendo.
+  const out={};for(const[key,teams]of Object.entries(swRead('times',{}))){const name=key.replace(/Cerco/g,'Siege');out[name]=[...(out[name]||[]),...teams]}
+  return out;
+}
+var swContext;
+// O contexto vale enquanto os monstros selecionados forem os do deck escolhido.
+function swActiveContext(){
+  if(!swContext||!selectedMonsterIds.length)return null;
+  return selectedMonsterIds.every(id=>swContext.ids.includes(Number(id)))?swContext:null;
+}
+function swGameDecks(kind){
+  if(kind==='siege-def')return currentData?.guildsiege_defense_deck_unit_list||[];
+  if(kind==='gvg-atk')return(currentData?.deck_list||[]).filter(deck=>Number(deck.deck_type)===2);
+  return[];
+}
+// Monstros dos decks prontos, dos times criados e do deck que está sendo runado.
+function swKindUnitIds(kind){
+  const fromGame=swGameDecks(kind).flatMap(deck=>deck.unit_id_list||[]);
+  const mine=Object.entries(swTeams()).filter(([key])=>{const[tile,...label]=key.split('|');return swKind(tile,label.join('|'))===kind}).flatMap(([,teams])=>teams.flat());
+  const context=swActiveContext(),running=context?.kind===kind?context.ids:[];
+  return[...new Set([...fromGame,...mine,...running].map(Number))].filter(id=>id&&swUnit(id));
+}
+const swExcludedKey=kind=>kind==='siege-def'?'excluidos':`excluidos-${kind}`;
+function swExcludedIds(kind){const available=new Set(swKindUnitIds(kind));return swRead(swExcludedKey(kind),[]).map(Number).filter(id=>available.has(id))}
+// Runas que o monstro usa naquele deck; sem registro, as equipadas nele.
+function swDeckRuneIds(kind,unitId){
+  const equip=kind==='siege-def'?Object.values(currentData?.guildsiege_defense_deck_equip_list||{}).flatMap(deck=>deck?.equip||[]):swGameDecks(kind).flatMap(deck=>deck.equip||[]);
+  const ids=equip.filter(item=>Number(item.unit_id)===Number(unitId)).flatMap(item=>item.rune_id_list||[]).map(String).filter(id=>id!=='0');
+  // Inclui a build aplicada no app: é o que o monstro está usando aqui.
+  return[...new Set([...(ids.length?ids:equippedRuneIdsOf(unitId)),...swAppliedRuneIds(unitId)])];
+}
+function swAppliedRuneIds(unitId){return(appliedBuildsByMonster.get(Number(unitId))?.runes||[]).map(rune=>String(rune.rune_id))}
+// Build aplicada com o cadeado fechado: as runas não saem dela.
+function swIsLocked(unitId){return appliedBuildsByMonster.has(Number(unitId))&&appliedLockByMonster.get(Number(unitId))!==false}
+// Na busca simultânea, quem já está travado fica como está e só os demais são procurados.
+function swPrepareRun(){
+  if(!$('simultaneousRunToggle').checked||selectedMonsterIds.length<2)return true;
+  const locked=selectedMonsterIds.filter(swIsLocked),free=selectedMonsterIds.filter(id=>!swIsLocked(id));
+  if(!locked.length)return true;
+  if(!free.length){notify('Todos os monstros selecionados estão com a build travada. Abra o cadeado para refazer.');return false}
+  if(!free.includes(Number(selectedMonsterId))){selectMonster(free[0],false,true);renderMultiMonsterStrip()}
+  setTimeout(()=>notify(`Mantidos com a build travada: ${locked.map(unitNameById).join(', ')}`),50);
+  return true;
+}
+function deckLocksLoad(){deckLocksWizard=String(currentData?.wizard_info?.wizard_id||currentData?.wizard_id||'')}
+function recomputeContentReserves(){
+  contentReservedRunes=new Set();contentRuneLockInfo=new Map();
+  if(!currentData)return;
+  // Monstro excluído com build aplicada no app: essas runas também ficam fora.
+  for(const unitId of excludedMonsterIds)for(const id of swAppliedRuneIds(unitId))contentReservedRunes.add(id);
+  // As exclusões marcadas nas grades valem para todas as buscas.
+  for(const kind of Object.keys(SW_KIND_NAME))for(const unitId of swExcludedIds(kind))for(const id of swDeckRuneIds(kind,unitId)){
+    contentReservedRunes.add(id);
+    if(!contentRuneLockInfo.has(id))contentRuneLockInfo.set(id,new Set());
+    contentRuneLockInfo.get(id).add(`${SW_KIND_NAME[kind]}: ${unitNameById(unitId)}`);
+  }
+}
+function swUpdateExcludeLabel(){
+  const label=$('excludeMonstersValue');if(!label)return;
+  const context=swActiveContext(),count=context?swExcludedIds(context.kind).length:excludedMonsterIds.size;
+  label.textContent=count?`${count} monstro(s) excluído(s)`:'Nenhum monstro excluído';
+}
+// Ligações com a janela "Excluir Runas Equipadas".
+function swPickerAllows(unit){const context=monsterPickerMode==='exclude'&&swActiveContext();return!context||swKindUnitIds(context.kind).includes(Number(unit.unit_id))}
+// Os monstros do deck que está sendo runado vêm primeiro, na ordem do deck.
+function swPickerOrder(units){
+  const context=monsterPickerMode==='exclude'&&swReturnActive();if(!context)return units;
+  const position=unit=>{const at=context.ids.indexOf(Number(unit.unit_id));return at<0?context.ids.length:at};
+  return[...units].sort((a,b)=>position(a)-position(b));
+}
+// Botão "fechar" que volta para o conteúdo de onde o deck veio.
+var swReturn;
+function swReturnActive(){return swReturn&&selectedMonsterIds.length&&selectedMonsterIds.every(id=>swReturn.ids.includes(Number(id)))?swReturn:null}
+function swUpdateCloseButton(){
+  let button=document.getElementById('swBackBtn');
+  if(!button){
+    const bar=document.querySelector('.main-panel .topbar');if(!bar)return;
+    button=swButton('sw-back','×',swGoBack);button.id='swBackBtn';button.title='Fechar e voltar para Conteúdos';button.setAttribute('aria-label',button.title);
+    bar.append(button);
+  }
+  button.hidden=!swReturnActive();
+}
+function swGoBack(){
+  const back=swReturnActive();if(!back)return;
+  swReturn=null;swContext=null;
+  const previous=back.previous;
+  if(previous.selected){
+    selectedMonsterIds=[...previous.ids];multiMonsterMode=previous.multi;
+    selectMonster(previous.selected,false,true);renderMultiMonsterStrip();
+  }else{clearBuilds();swUpdateCloseButton()}
+  sel=back.tile;grpSel[back.tile]=back.group;
+  recomputeContentReserves();swUpdateExcludeLabel();
+  renderRail();renderPanel();openModal('contentsModal');
+}
+function swPickerSelection(){const context=swActiveContext();return new Set(context?swExcludedIds(context.kind):excludedMonsterIds)}
+function swSaveContextExclusion(){
+  const context=swActiveContext();if(!context)return false;
+  swWrite(swExcludedKey(context.kind),[...tempExcludedMonsterIds]);
+  recomputeContentReserves();swUpdateExcludeLabel();closeModal('monsterModal');clearBuilds();notify('Filtro de monstros atualizado');
+  return true;
+}
+function swOptimizeDeck(tile,label,unitIds,mine){
+  const ids=[...new Set(unitIds.map(Number))].filter(swUnit);
+  if(!ids.length){notify('Este deck não tem monstros nesta conta');return}
+  const kind=swKind(tile,label);
+  closeModal('contentsModal');closeModal('detailModal');
+  // Guarda a tela atual para o botão fechar; otimizar outro deck mantém a original.
+  const previous=swReturnActive()?.previous||{ids:[...selectedMonsterIds],selected:selectedMonsterId,multi:multiMonsterMode};
+  swReturn={tile,label,group:grpSel[tile]||0,ids,previous,mine};
+  const restored=mine?swRestoreDeckBuilds(mine.entry,ids):0;
+  turnOrderConfig.order=[...ids];
+  selectedMonsterIds=[...ids];multiMonsterMode=true;swContext=kind?{kind,ids}:null;
+  selectMonster(ids[0],false,true);renderMultiMonsterStrip();
+  const together=$('simultaneousRunToggle');
+  if(ids.length>1){together.checked=true;together.dispatchEvent(new Event('change'))}
+  recomputeContentReserves();swUpdateExcludeLabel();
+  notify(restored?`${ids.length} monstro(s) selecionados · ${restored} com as runas gravadas no deck (travadas)`:`${ids.length} monstro(s) do deck selecionados`);
+}
+// Chamada ao montar os decks: os times criados entram no fim de cada lista.
+window.swInjectTeams=function(addGroup,addTeam){
+  addGroup('guild','🛡️ Siege · Defesas');addGroup('guild','🛡️ GvG · Defesas');
+  for(const[key,teams]of Object.entries(swTeams())){
+    const[tile,...rest]=key.split('|'),label=rest.join('|');
+    teams.forEach((team,index)=>{
+      const entry=swEntry(key,team),saved=swRead('montagens',{})[entry]||{};
+      const equip=Object.entries(saved).map(([unitId,build])=>({unit_id:Number(unitId),rune_id_list:build.runes}));
+      addTeam(tile,label,team,{key,index,entry},equip);
+    });
+  }
+};
+// Máximo de monstros por time em cada conteúdo (o mínimo é sempre 1).
+function swTeamLimit(tile,label){
+  const name=label.toLowerCase();
+  if(tile==='arena')return 4;
+  if(tile==='guild')return /siege|gvg/.test(name)?3:/limite|cooldown/.test(name)?4:5;
+  if(tile==='pom')return /raid|portal/.test(name)?6:5;
+  if(tile==='dim')return /assalto|santu/.test(name)?5:6;
+  return 5;
+}
+function swNode(tag,className,text){const node=document.createElement(tag);if(className)node.className=className;if(text!==undefined)node.textContent=text;return node}
+function swButton(className,text,onClick){const button=swNode('button',className,text);button.type='button';button.addEventListener('click',event=>{event.stopPropagation();onClick(event)});return button}
+function swPortrait(unit,onClick){
+  const button=swButton('sw-portrait','',onClick||(()=>{}));
+  button.innerHTML=monsterImageHTML(unit);
+  button.title=`${monsterName(unit.unit_master_id)} · nível ${unit.unit_level||1}`;
+  button.setAttribute('aria-label',button.title);
+  button.append(swNode('span','sw-level',String(unit.unit_level||1)));
+  return button;
+}
+function swOpenTeamPicker(tile,label,done){
+  const limit=swTeamLimit(tile,label),chosen=new Set(),layer=swNode('div','sw-picker'),box=swNode('div','sw-picker-box');
+  const title=swNode('b','sw-picker-title'),search=swNode('input','sw-picker-search'),grid=swNode('div','sw-picker-grid'),actions=swNode('div','sw-picker-actions');
+  search.type='search';search.placeholder='Buscar pelo nome…';
+  const save=swButton('gold-btn','Salvar time',()=>{
+    const teams=swTeams(),key=`${tile}|${label}`;
+    swWrite('times',{...teams,[key]:[...(teams[key]||[]),[...chosen]]});
+    layer.remove();done();
+  });
+  // (o time novo aparece no fim da lista de decks)
+  const refresh=()=>{
+    title.textContent=`Adicionar time · ${label} (${chosen.size}/${limit}, mínimo 1)`;
+    save.disabled=!chosen.size;
+    const query=search.value.trim().toLowerCase();
+    const units=(currentData?.unit_list||[]).filter(unit=>monsterName(unit.unit_master_id).toLowerCase().includes(query))
+      .sort((a,b)=>chosen.has(Number(b.unit_id))-chosen.has(Number(a.unit_id))||Number(b.class)-Number(a.class)||Number(b.unit_level)-Number(a.unit_level)||monsterName(a.unit_master_id).localeCompare(monsterName(b.unit_master_id))).slice(0,150);
+    grid.replaceChildren(...units.map(unit=>{
+      const id=Number(unit.unit_id),portrait=swPortrait(unit,()=>{
+        if(chosen.has(id))chosen.delete(id);else if(chosen.size<limit)chosen.add(id);else{notify(`Máximo de ${limit} monstros neste conteúdo`);return}
+        const top=grid.scrollTop;refresh();grid.scrollTop=top;
+      });
+      portrait.classList.toggle('checked',chosen.has(id));
+      return portrait;
+    }));
+  };
+  search.addEventListener('input',refresh);
+  actions.append(swButton('mini-game-btn','Cancelar',()=>layer.remove()),save);
+  box.append(title,search,grid,actions);layer.append(box);
+  document.querySelector('#contentsModal .contents-dialog').append(layer);
+  refresh();
+}
+
+window.swDecoratePanel=function(tile,group,panel){
+  document.querySelectorAll('#contentsModal .sw-picker').forEach(node=>node.remove());
+  panel.querySelector('.sw-teams')?.remove();
+  if(!currentData||tile==='account'||panel.querySelector('.ctr-embed'))return;
+  const grid=Boolean(group.decks[0]?.grid),label=grid?'Meus times':group.label,kind=swKind(tile,label);
+  const redraw=()=>{recomputeContentReserves();refreshReservedUI();swUpdateExcludeLabel();window.swRebuildContents()};
+  const section=swNode('div','sw-teams');
+  if(kind){
+    const ids=swKindUnitIds(kind),excluded=new Set(swExcludedIds(kind)),head=swNode('div','sw-row');
+    head.append(swNode('span','sw-note',`Runas equipadas nos monstros selecionados são excluídas da busca. (${excluded.size}/${ids.length})`),
+      swButton('mini-game-btn','Reset',()=>{swWrite(swExcludedKey(kind),[]);redraw()}));
+    const portraits=swNode('div','sw-grid');
+    portraits.append(...ids.map(id=>{
+      const portrait=swPortrait(swUnit(id),()=>{if(excluded.has(id))excluded.delete(id);else excluded.add(id);swWrite(swExcludedKey(kind),[...excluded]);redraw()});
+      portrait.classList.toggle('checked',excluded.has(id));portrait.setAttribute('aria-pressed',String(excluded.has(id)));
+      return portrait;
+    }));
+    section.append(head,portraits);
+  }
+  const bar=swNode('div','sw-row');
+  bar.append(swButton('gold-btn sw-add','+ Adicionar time',()=>swOpenTeamPicker(tile,label,redraw)));
+  section.append(bar);
+  const header=panel.querySelector('.ddwrap');
+  if(header)header.after(section);else panel.prepend(section);
+  // Em cada deck: largura do máximo de monstros e botões de otimizar e remover.
+  panel.querySelectorAll('.deckbox').forEach(box=>{
+    const deck=group.decks[Number(box.dataset.deck)];if(!deck)return;
+    // Lugares vazios (cópias invisíveis de um cartão) dão ao quadro o tamanho do máximo.
+    const slots=Math.max(swTeamLimit(tile,group.label),deck.units.length),card=box.querySelector('.card');
+    for(let i=deck.units.length;card&&i<slots;i++){const empty=card.cloneNode(true);empty.classList.add('sw-empty');empty.removeAttribute('data-mob');empty.setAttribute('aria-hidden','true');box.append(empty)}
+    const actions=swNode('div','sw-deck-actions');
+    actions.append(swButton('gold-btn','Otimizar',()=>swOptimizeDeck(tile,group.label,deck.units.map(unit=>unit.m),deck.mine)));
+    if(deck.mine){
+      const share=swButton('mini-game-btn','🔗 Compartilhar',()=>swShareDeck(group.label,deck));
+      share.disabled=!Object.keys(swRead('montagens',{})[deck.mine.entry]||{}).length;
+      share.title=share.disabled?'Aplique as runas em algum monstro deste deck primeiro':'Gerar a foto do deck com as runas';
+      actions.append(share);
+    }
+    if(deck.mine)actions.append(swButton('mini-game-btn','Remover',()=>{
+      const all=swTeams(),{key,index}=deck.mine;
+      swWrite('times',{...all,[key]:(all[key]||[]).filter((_,i)=>i!==index)});
+      const saved={...swRead('montagens',{})};delete saved[deck.mine.entry];swWrite('montagens',saved);redraw();
+    }));
+    box.parentElement.append(actions);
+  });
+};
+// ===== v15: runas gravadas nos decks criados e foto para compartilhar =====
+function swEntry(key,team){return `${key}#${[...team].map(Number).sort((a,b)=>a-b).join('-')}`}
+function swRunesByIds(ids){const byId=new Map(allRunes.map(rune=>[String(rune.rune_id),rune]));return(ids||[]).map(id=>byId.get(String(id))).filter(Boolean).sort((a,b)=>Number(a.slot_no)-Number(b.slot_no))}
+// Chamada ao clicar em "Aplicar": grava a montagem no deck de onde o time veio.
+function swSaveDeckBuild(unit,build){
+  const active=swReturnActive(),id=Number(unit.unit_id);
+  if(!active?.mine||!active.ids.includes(id))return;
+  const saved=swRead('montagens',{}),entry=active.mine.entry;
+  const stats=Object.fromEntries(['hp','atk','def','spd','cr','cd','res','acc'].map(key=>[key,[Number(build.stats?.[key]||0),Number(build.stats?.additional?.[key]||0)]]));
+  swWrite('montagens',{...saved,[entry]:{...(saved[entry]||{}),[id]:{runes:build.runes.map(rune=>String(rune.rune_id)),stats}}});
+  window.swRebuildContents();
+  setTimeout(()=>notify(`Runas de ${unitNameById(id)} gravadas no deck`),60);
+}
+// "Remover de Antes" também apaga a montagem gravada no deck aberto.
+function swForgetDeckBuild(unitId){
+  const active=swReturnActive(),saved=swRead('montagens',{}),entry=active?.mine?.entry;
+  if(!entry||!saved[entry]?.[unitId])return;
+  const deck={...saved[entry]};delete deck[unitId];
+  swWrite('montagens',{...saved,[entry]:deck});window.swRebuildContents();
+}
+$('removeAppliedBuildBtn')?.addEventListener('click',()=>swForgetDeckBuild(Number(selectedMonsterId)),true);
+// Ao otimizar o deck de novo, as runas gravadas voltam como builds travadas.
+function swRestoreDeckBuilds(entry,ids){
+  const saved=swRead('montagens',{})[entry]||{};let restored=0;
+  for(const id of ids){
+    const unit=swUnit(id),runes=swRunesByIds(saved[id]?.runes);
+    if(!unit||runes.length!==6||appliedBuildsByMonster.has(id))continue;
+    const used=new Set([...appliedBuildsByMonster.keys()].filter(swIsLocked).flatMap(swAppliedRuneIds));
+    if(runes.some(rune=>used.has(String(rune.rune_id))))continue;
+    const wildcardFor=chooseWildcard(runes,unit,[]),stats=buildStats(runes,unit,wildcardFor);
+    appliedBuildsByMonster.set(id,{runes,stats,wildcardFor,quality:{complete:true,met:0,ratio:1,total:0},score:0});
+    appliedLockByMonster.set(id,true);restored++;
+  }
+  return restored;
+}
+// Imagem sem permissão de uso em canvas não carrega; aí o lugar fica só com o nome.
+function swLoadImage(url){
+  return new Promise(resolve=>{
+    if(!url){resolve(null);return}
+    const image=new Image();if(!url.startsWith('data:'))image.crossOrigin='anonymous';
+    const timer=setTimeout(()=>resolve(null),8000);
+    image.onload=()=>{clearTimeout(timer);resolve(image)};image.onerror=()=>{clearTimeout(timer);resolve(null)};
+    image.src=url;
+  });
+}
+async function swDeckImage(label,deck){
+  const saved=swRead('montagens',{})[deck.mine.entry]||{};
+  const units=deck.units.map(card=>swUnit(card.m)).filter(Boolean);
+  const WIDTH=1240,HEAD=70,ROW=262,canvas=document.createElement('canvas');
+  canvas.width=WIDTH;canvas.height=HEAD+units.length*ROW+34;
+  const ctx=canvas.getContext('2d');
+  const text=(value,x,y,{size=14,color='#e8d5a8',bold=false,align='left',max}={})=>{ctx.font=`${bold?'700 ':''}${size}px "Segoe UI",Arial,sans-serif`;ctx.fillStyle=color;ctx.textAlign=align;ctx.fillText(value,x,y,max)};
+  const box=(x,y,w,h,fill,stroke)=>{ctx.fillStyle=fill;ctx.fillRect(x,y,w,h);ctx.strokeStyle=stroke;ctx.lineWidth=2;ctx.strokeRect(x,y,w,h)};
+  const grade=value=>Number(value)>10?Number(value)-10:Number(value);
+  ctx.fillStyle='#140e09';ctx.fillRect(0,0,canvas.width,canvas.height);
+  box(10,10,WIDTH-20,48,'#4a3420','#a8772c');
+  text(`${label.replace(/^[^A-Za-zÀ-ÿ0-9]+/,'')} · ${deck.name}`,WIDTH/2,42,{size:24,color:'#ffd978',bold:true,align:'center'});
+  for(let i=0;i<units.length;i++){
+    const unit=units[i],y=HEAD+i*ROW,build=saved[Number(unit.unit_id)],runes=swRunesByIds(build?.runes);
+    box(10,y+4,WIDTH-20,ROW-10,'#1d140d','#5c3d1d');
+    const portrait=await swLoadImage(monsterImage(unit.unit_master_id));
+    box(24,y+18,76,76,'#2a1c10','#a8772c');
+    if(portrait)ctx.drawImage(portrait,24,y+18,76,76);
+    text(monsterName(unit.unit_master_id),24,y+116,{size:15,color:'#ffd978',bold:true,max:100});
+    text(`Nv. ${unit.unit_level||1}`,24,y+134,{size:12,color:'#bfae95'});
+    if(!runes.length){text('Sem runas gravadas neste deck.',300,y+ROW/2,{size:16,color:'#9f8057'});continue}
+    Object.entries(TARGET_META).forEach(([key,name],line)=>{
+      const [total,added]=build.stats?.[key]||[0,0],row=y+34+line*27,suffix=['cr','cd','res','acc'].includes(key)?'%':'';
+      text(name,136,row,{size:13,color:'#bfae95'});
+      text(`${total.toLocaleString('pt-BR')}${suffix}`,274,row,{size:13,bold:true,align:'right'});
+      if(added)text(`+${added.toLocaleString('pt-BR')}`,282,row,{size:11,color:'#7fd0ff'});
+    });
+    for(let slot=0;slot<runes.length;slot++){
+      const rune=runes[slot],x=336+slot*148,top=y+16;
+      box(x,top,142,ROW-34,'#2a1c10','#6b4a2a');
+      const icon=await swLoadImage(SET_ICONS[rune.set_id]);
+      if(icon){ctx.fillStyle='#b8862f';ctx.fillRect(x+7,top+7,28,28);ctx.drawImage(icon,x+9,top+9,24,24)}
+      text(`${rune.slot_no} · ${setName(rune.set_id)}`,x+40,top+19,{size:12,color:'#ffd978',bold:true,max:98});
+      text(`+${rune.upgrade_curr||0} · ${grade(rune.class)}★${Number(rune.class)>10?' antiga':''}`,x+40,top+34,{size:11,color:'#bfae95',max:98});
+      text(statText(rune.pri_eff),x+8,top+60,{size:14,color:'#7fe0c0',bold:true,max:128});
+      if(rune.prefix_eff?.[0])text(statText(rune.prefix_eff),x+8,top+82,{size:12,color:'#d9b3ff',max:128});
+      (rune.sec_eff||[]).forEach((pair,line)=>text(statText(pair),x+8,top+108+line*22,{size:12,max:128}));
+    }
+  }
+  text('SW Tune Lab · status como exibidos ao aplicar a build',WIDTH-14,canvas.height-12,{size:11,color:'#836a4e',align:'right'});
+  return new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(new Error('Não foi possível gerar a imagem')),'image/png'));
+}
+async function swShareDeck(label,deck){
+  notify('Gerando a foto do deck…');
+  let blob;try{blob=await swDeckImage(label,deck)}catch(error){console.error(error);notify('Não foi possível gerar a imagem');return}
+  const dialog=document.querySelector('#contentsModal .contents-dialog');
+  dialog.querySelectorAll('.sw-picker').forEach(node=>node.remove());
+  const url=URL.createObjectURL(blob),name=`deck-${deck.units.map(card=>card.n).join('-').replace(/[^A-Za-z0-9À-ÿ-]+/g,'_').slice(0,60)}.png`;
+  const layer=swNode('div','sw-picker'),box=swNode('div','sw-picker-box sw-share-box'),view=swNode('div','sw-share-view'),image=swNode('img'),actions=swNode('div','sw-picker-actions');
+  image.src=url;image.alt='Foto do deck com as runas';view.append(image);
+  const close=()=>{layer.remove();URL.revokeObjectURL(url)};
+  actions.append(swButton('mini-game-btn','Fechar',close),
+    swButton('mini-game-btn','Copiar imagem',async()=>{try{await navigator.clipboard.write([new ClipboardItem({'image/png':blob})]);notify('Imagem copiada. Cole no chat com Ctrl+V.')}catch(e){notify('O navegador não deixou copiar. Use “Baixar imagem”.')}}),
+    swButton('gold-btn','Baixar imagem',()=>{const link=swNode('a');link.href=url;link.download=name;document.body.append(link);link.click();link.remove()}));
+  const file=new File([blob],name,{type:'image/png'});
+  if(navigator.canShare?.({files:[file]}))actions.append(swButton('gold-btn','Enviar…',()=>navigator.share({files:[file]}).catch(()=>{})));
+  box.append(swNode('b','sw-picker-title','Compartilhar deck'),view,actions);layer.append(box);dialog.append(layer);
+}
 initContentsUI();
 
 function importFile(file){if(!file)return;const reader=new FileReader();reader.onload=async()=>{try{const parsed=JSON.parse(reader.result);loadData(parsed,false);await saveCachedAccountData(parsed);saveAccountSnapshot(parsed,'JSON importado');$('accountStatus').textContent+=` · carregamento automático ativo`}catch(err){console.error(err);notify('Erro no JSON: '+(err.message||'arquivo inválido'))}};reader.readAsText(file)}
@@ -1562,24 +2017,24 @@ $('importJsonBtn').addEventListener('click',()=>$('fileInput').click());$('fileI
 const portraitFallback=$('portraitImage').src;
 function monsterImageHTML(unit){const url=monsterImage(unit.unit_master_id);return url?`<img src="${url}" alt="" loading="lazy" draggable="false" referrerpolicy="no-referrer">`:''}
 function primaryMultiPicking(){return monsterPickerMode==='primary'&&$('multiRunToggle').checked}
-function renderMonsterPicker(){const _mg=$('monsterGrid'),_ms=_mg.scrollTop;const q=$('monsterSearch').value.trim().toLowerCase(),units=(currentData?.unit_list||[]).filter(unit=>monsterName(unit.unit_master_id).toLowerCase().includes(q)).sort((a,b)=>monsterName(a.unit_master_id).localeCompare(monsterName(b.unit_master_id))||Number(b.unit_level||0)-Number(a.unit_level||0));_mg.innerHTML=units.length?units.map(unit=>{const id=Number(unit.unit_id),excluded=monsterPickerMode==='exclude'&&tempExcludedMonsterIds.has(id),multi=primaryMultiPicking()&&tempMultiMonsterIds.has(id),single=(monsterPickerMode==='primary'&&!primaryMultiPicking()&&id===Number(selectedMonsterId))||(monsterPickerMode==='adm'&&id===Number(window.admUnitId)),awakened=unitAwakened(unit),second=unitSecondAwakened(unit),stars=Math.max(1,Number(unit.class)||1);return `<button class="monster-card ${excluded?'excluded':''} ${multi?'multi-selected':''} ${single?'selected':''}" data-unit="${id}" type="button" title="${monsterName(unit.unit_master_id)} · Nv. ${unit.unit_level||1}"><span class="monster-avatar">${monsterImageHTML(unit)}</span><span class="monster-grade-badge ${awakened?'awakened':''} ${second?'second-awakened':''}"><b>★</b><em>${stars}</em></span><span class="monster-element-badge">${elementIconHTML(unit)}</span><span class="monster-level-badge">${unit.unit_level||1}</span><span class="monster-selection-check">✓</span></button>`}).join(''):'<div class="result-empty">Nenhum monstro encontrado.</div>';_mg.scrollTop=_ms;if(monsterPickerMode==='exclude')$('monsterPickerInfo').textContent=tempExcludedMonsterIds.size?`${tempExcludedMonsterIds.size} monstro(s) excluído(s)`:'Nenhum monstro excluído.';else if(primaryMultiPicking())$('monsterPickerInfo').textContent=tempMultiMonsterIds.size?`${tempMultiMonsterIds.size} monstro(s) para runar`:'Selecione dois ou mais monstros.'}
+function renderMonsterPicker(){const _mg=$('monsterGrid'),_ms=_mg.scrollTop;const q=$('monsterSearch').value.trim().toLowerCase(),units=(currentData?.unit_list||[]).filter(unit=>monsterName(unit.unit_master_id).toLowerCase().includes(q)&&swPickerAllows(unit)).sort((a,b)=>monsterName(a.unit_master_id).localeCompare(monsterName(b.unit_master_id))||Number(b.unit_level||0)-Number(a.unit_level||0));const shown=swPickerOrder(units);_mg.innerHTML=shown.length?shown.map(unit=>{const id=Number(unit.unit_id),excluded=monsterPickerMode==='exclude'&&tempExcludedMonsterIds.has(id),multi=primaryMultiPicking()&&tempMultiMonsterIds.has(id),single=(monsterPickerMode==='primary'&&!primaryMultiPicking()&&id===Number(selectedMonsterId))||(monsterPickerMode==='adm'&&id===Number(window.admUnitId)),awakened=unitAwakened(unit),second=unitSecondAwakened(unit),stars=Math.max(1,Number(unit.class)||1);return `<button class="monster-card ${excluded?'excluded':''} ${multi?'multi-selected':''} ${single?'selected':''}" data-unit="${id}" type="button" title="${monsterName(unit.unit_master_id)} · Nv. ${unit.unit_level||1}"><span class="monster-avatar">${monsterImageHTML(unit)}</span><span class="monster-grade-badge ${awakened?'awakened':''} ${second?'second-awakened':''}"><b>${gameStars(1)}</b><em>${stars}</em></span><span class="monster-element-badge">${elementIconHTML(unit)}</span><span class="monster-level-badge">${unit.unit_level||1}</span><span class="monster-selection-check">✓</span></button>`}).join(''):'<div class="result-empty">Nenhum monstro encontrado.</div>';_mg.scrollTop=_ms;if(monsterPickerMode==='exclude')$('monsterPickerInfo').textContent=tempExcludedMonsterIds.size?`${tempExcludedMonsterIds.size} monstro(s) excluído(s)`:'Nenhum monstro excluído.';else if(primaryMultiPicking())$('monsterPickerInfo').textContent=tempMultiMonsterIds.size?`${tempMultiMonsterIds.size} monstro(s) para runar`:'Selecione dois ou mais monstros.'}
 function updateMonsterPickerLayout(){const multi=primaryMultiPicking(),filter=monsterPickerMode==='exclude',showFooter=multi||filter;$('monsterPickerFooter').classList.toggle('hidden',!showFooter);document.querySelector('.monster-dialog').classList.toggle('filter-mode',filter);document.querySelector('.monster-dialog').classList.toggle('multi-mode',multi);$('multiRunLabel').classList.toggle('hidden',filter||monsterPickerMode==='adm');$('resetMonsterPickerBtn').textContent='Resetar';renderMonsterPicker()}
-function openMonsterPicker(mode){if(!currentData){notify('Importe um JSON primeiro');return}monsterPickerMode=mode;$('monsterSearch').value='';$('monsterTitle').textContent=mode==='primary'?'Selecionar Monstro da Build':(mode==='adm'?'Monstro p/ Dano Adicional':'Excluir Runas Equipadas');if(mode==='exclude')tempExcludedMonsterIds=new Set(excludedMonsterIds);else{tempMultiMonsterIds=new Set(selectedMonsterIds.length?selectedMonsterIds:(selectedMonsterId?[selectedMonsterId]:[]));$('multiRunToggle').checked=multiMonsterMode}updateMonsterPickerLayout();openModal('monsterModal')}
+function openMonsterPicker(mode){if(!currentData){notify('Importe um JSON primeiro');return}monsterPickerMode=mode;$('monsterSearch').value='';$('monsterTitle').textContent=mode==='primary'?'Selecionar Monstro da Build':(mode==='adm'?'Monstro p/ Dano Adicional':'Excluir Runas Equipadas');if(mode==='exclude')tempExcludedMonsterIds=swPickerSelection();else{tempMultiMonsterIds=new Set(selectedMonsterIds.length?selectedMonsterIds:(selectedMonsterId?[selectedMonsterId]:[]));$('multiRunToggle').checked=multiMonsterMode}updateMonsterPickerLayout();openModal('monsterModal')}
 function selectMonster(id,close=true,preserveMulti=false){const _wx=scrollX,_wy=scrollY,previousId=selectedMonsterId,unit=(currentData?.unit_list||[]).find(item=>Number(item.unit_id)===Number(id));if(!unit)return;if(previousId&&Number(previousId)!==Number(id)){saveTargetsForMonster();saveSetsForMonster(previousId);saveMainForMonster(previousId)}selectedMonsterId=Number(id);loadTargetsForMonster(id);loadSetsForMonster(id);loadMainForMonster(id);if(!preserveMulti){selectedMonsterIds=[Number(id)];multiMonsterMode=false;renderMultiMonsterStrip()}clearBuilds('Monstro selecionado. Configure a busca e pressione “Início”.');const applied=appliedBuildsByMonster.get(Number(id));fillSlotGrid('.before-grid',beforeRunesForUnit(unit));updateMonsterUI(unit,applied?.stats||null);updateSimultaneousVisibility();if(close)closeModal('monsterModal');notify(`${monsterName(unit.unit_master_id)} selecionado`);updateAppliedRemoveButton();scrollTo(_wx,_wy)}
-function renderMultiMonsterStrip(){const strip=$('multiMonsterStrip'),_ss=strip.scrollLeft,units=orderedMonsterIds().map(id=>(currentData?.unit_list||[]).find(unit=>Number(unit.unit_id)===Number(id))).filter(Boolean);game.classList.toggle('multi-monster-mode',multiMonsterMode&&units.length>0);strip.innerHTML=units.map(unit=>`<button class="multi-monster-thumb ${Number(unit.unit_id)===Number(selectedMonsterId)?'active':''}" data-unit="${unit.unit_id}" type="button" title="${monsterName(unit.unit_master_id)}">${monsterImageHTML(unit)}<span class="multi-thumb-star ${unitAwakened(unit)?'awakened':''} ${unitSecondAwakened(unit)?'second-awakened':''}">★${Math.max(1,Number(unit.class)||1)}</span><span class="multi-thumb-element">${elementIconHTML(unit)}</span><span class="multi-thumb-level">${unit.unit_level||1}</span><span class="multi-thumb-remove" data-remove-monster="${unit.unit_id}" title="Remover">×</span></button>`).join('');strip.scrollLeft=_ss;updateSimultaneousVisibility()}
+function renderMultiMonsterStrip(){const strip=$('multiMonsterStrip'),_ss=strip.scrollLeft,units=orderedMonsterIds().map(id=>(currentData?.unit_list||[]).find(unit=>Number(unit.unit_id)===Number(id))).filter(Boolean);game.classList.toggle('multi-monster-mode',multiMonsterMode&&units.length>0);strip.innerHTML=units.map(unit=>`<button class="multi-monster-thumb ${Number(unit.unit_id)===Number(selectedMonsterId)?'active':''}" data-unit="${unit.unit_id}" type="button" title="${monsterName(unit.unit_master_id)}">${monsterImageHTML(unit)}<span class="multi-thumb-star ${unitAwakened(unit)?'awakened':''} ${unitSecondAwakened(unit)?'second-awakened':''}">${gameStars(1)}${Math.max(1,Number(unit.class)||1)}</span><span class="multi-thumb-element">${elementIconHTML(unit)}</span><span class="multi-thumb-level">${unit.unit_level||1}</span><span class="multi-thumb-remove" data-remove-monster="${unit.unit_id}" title="Remover">×</span></button>`).join('');strip.scrollLeft=_ss;updateSimultaneousVisibility()}
 $('multiMonsterStrip').addEventListener('click',event=>{const remove=event.target.closest('[data-remove-monster]');if(remove){event.stopPropagation();const id=Number(remove.dataset.removeMonster);selectedMonsterIds=selectedMonsterIds.filter(value=>value!==id);appliedBuildsByMonster.delete(id);appliedLockByMonster.delete(id);targetsByMonster.delete(id);setsByMonster.delete(id);mainByMonster.delete(id);if(Number(selectedMonsterId)===id)selectedMonsterId=selectedMonsterIds[0]||null;multiMonsterMode=selectedMonsterIds.length>0;renderMultiMonsterStrip();if(selectedMonsterId)selectMonster(selectedMonsterId,false,true);else{fillSlotGrid('.before-grid',[]);clearBuilds('Clique no retrato para selecionar o monstro.')}return}const thumb=event.target.closest('.multi-monster-thumb');if(!thumb)return;const uid=Number(thumb.dataset.unit);if(simultaneousPackages.length&&simultaneousPackages.every(p=>p.byMonster&&p.byMonster[uid])){activateResultMonster(uid)}else{selectMonster(uid,false,true)}renderMultiMonsterStrip()});
 $('portraitButton').addEventListener('click',()=>openMonsterPicker('primary'));$('excludeMonstersTrigger').addEventListener('click',()=>openMonsterPicker('exclude'));
 $('multiRunToggle').addEventListener('change',()=>{if($('multiRunToggle').checked&&!tempMultiMonsterIds.size&&selectedMonsterId)tempMultiMonsterIds.add(Number(selectedMonsterId));updateMonsterPickerLayout()});
 $('monsterSearch').addEventListener('input',()=>{renderMonsterPicker();$('monsterGrid').scrollTop=0});$('monsterClearSearch').addEventListener('click',()=>{$('monsterSearch').value='';renderMonsterPicker();$('monsterGrid').scrollTop=0});
 $('monsterGrid').addEventListener('click',event=>{const card=event.target.closest('.monster-card');if(!card)return;const id=Number(card.dataset.unit);if(monsterPickerMode==='adm'){window.admPickUnit(id);closeModal('monsterModal');return}if(monsterPickerMode==='exclude'){if(tempExcludedMonsterIds.has(id))tempExcludedMonsterIds.delete(id);else tempExcludedMonsterIds.add(id);renderMonsterPicker()}else if(primaryMultiPicking()){if(tempMultiMonsterIds.has(id))tempMultiMonsterIds.delete(id);else tempMultiMonsterIds.add(id);renderMonsterPicker()}else selectMonster(id)});
 $('resetMonsterPickerBtn').addEventListener('click',()=>{if(monsterPickerMode==='exclude')tempExcludedMonsterIds=new Set();else tempMultiMonsterIds=new Set();renderMonsterPicker()});
-$('saveMonsterPickerBtn').addEventListener('click',()=>{if(monsterPickerMode==='exclude'){excludedMonsterIds=new Set(tempExcludedMonsterIds);$('excludeMonstersValue').textContent=excludedMonsterIds.size?`${excludedMonsterIds.size} monstro(s) excluído(s)`:'Nenhum monstro excluído';closeModal('monsterModal');clearBuilds();notify('Filtro de monstros atualizado');return}selectedMonsterIds=[...tempMultiMonsterIds];multiMonsterMode=selectedMonsterIds.length>0;if(!selectedMonsterIds.includes(Number(selectedMonsterId)))selectedMonsterId=selectedMonsterIds[0]||null;renderMultiMonsterStrip();if(selectedMonsterId)selectMonster(selectedMonsterId,false,true);closeModal('monsterModal');notify(`${selectedMonsterIds.length} monstro(s) selecionado(s) · modo visual`)});
-function updateMonsterUI(unit,stats=null,preserveStatsMode=false){const base=baseStats(unit),url=monsterImage(unit.unit_master_id),image=$('portraitImage'),awakened=unitAwakened(unit),second=unitSecondAwakened(unit);previewStats=stats;if(!preserveStatsMode)statsCombined=false;if(url){image.onerror=()=>{image.onerror=null;image.src=portraitFallback};image.src=url}else image.src=portraitFallback;image.alt=`Retrato de ${monsterName(unit.unit_master_id)}`;$('monsterNameLabel').textContent=`Lv.${unit.unit_level||1} ${monsterName(unit.unit_master_id)}`;$('monsterStars').textContent='★'.repeat(Math.max(1,Number(unit.class)||1));$('monsterStars').classList.toggle('awakened',awakened&&!second);$('monsterStars').classList.toggle('second-awakened',second);$('activeElementIcon').innerHTML=elementIconHTML(unit);renderStatsDisplay(unit,base)}
+$('saveMonsterPickerBtn').addEventListener('click',()=>{if(monsterPickerMode==='exclude'&&swSaveContextExclusion())return;if(monsterPickerMode==='exclude'){excludedMonsterIds=new Set(tempExcludedMonsterIds);$('excludeMonstersValue').textContent=excludedMonsterIds.size?`${excludedMonsterIds.size} monstro(s) excluído(s)`:'Nenhum monstro excluído';closeModal('monsterModal');clearBuilds();notify('Filtro de monstros atualizado');return}selectedMonsterIds=[...tempMultiMonsterIds];multiMonsterMode=selectedMonsterIds.length>0;if(!selectedMonsterIds.includes(Number(selectedMonsterId)))selectedMonsterId=selectedMonsterIds[0]||null;renderMultiMonsterStrip();if(selectedMonsterId)selectMonster(selectedMonsterId,false,true);closeModal('monsterModal');notify(`${selectedMonsterIds.length} monstro(s) selecionado(s) · modo visual`)});
+function updateMonsterUI(unit,stats=null,preserveStatsMode=false){const base=baseStats(unit),url=monsterImage(unit.unit_master_id),image=$('portraitImage'),awakened=unitAwakened(unit),second=unitSecondAwakened(unit);refreshGearControls(unit);previewStats=stats;if(!preserveStatsMode)statsCombined=false;if(url){image.onerror=()=>{image.onerror=null;image.src=portraitFallback};image.src=url}else image.src=portraitFallback;image.alt=`Retrato de ${monsterName(unit.unit_master_id)}`;$('monsterNameLabel').textContent=`Lv.${unit.unit_level||1} ${monsterName(unit.unit_master_id)}`;$('monsterStars').innerHTML=gameStars(Math.max(1,Number(unit.class)||1));$('monsterStars').classList.toggle('awakened',awakened&&!second);$('monsterStars').classList.toggle('second-awakened',second);$('activeElementIcon').innerHTML=elementIconHTML(unit);renderStatsDisplay(unit,base)}
 function renderStatsDisplay(unit=currentUnit(),base=unit?baseStats(unit):null){if(!base)return;const keys=['hp','atk','def','spd','cr','cd','res','acc'],percentage=new Set(['cr','cd','res','acc']),values=document.querySelectorAll('.stats .value'),bonuses=document.querySelectorAll('.stats .rune-bonus');keys.forEach((key,index)=>{const suffix=percentage.has(key)?'%':'',addition=Number(previewStats?.additional?.[key]||0),shown=statsCombined&&previewStats?Number(previewStats[key]||0):Number(base[key]||0);values[index].textContent=Math.round(shown).toLocaleString('pt-BR')+suffix;bonuses[index].textContent=!statsCombined&&previewStats&&Math.round(addition)!==0?`${addition>=0?'+':''}${Math.round(addition).toLocaleString('pt-BR')}${suffix}`:''});$('statsPanel').classList.toggle('combined',statsCombined&&!!previewStats)}
 
 function completedSetIds(runes){const counts={};(runes||[]).forEach(rune=>counts[rune.set_id]=(counts[rune.set_id]||0)+1);let wild=Number(counts[25]||0),completed=[];for(const id of SET_ORDER){if(id===25)continue;const pieces=Number(SET_INFO[id]?.pieces||0);if(!pieces)continue;const full=Math.floor(Number(counts[id]||0)/pieces);for(let index=0;index<full;index++)completed.push(id);counts[id]=Number(counts[id]||0)-full*pieces}if(wild===1){const candidates=intangibleCandidates(counts);if(candidates.length===1){const candidate=candidates[0];completed.push(candidate);counts[candidate]=0}}return completed}
 function renderCompletedSets(selector,runes){const target=selector==='.before-grid'?$('beforeCompletedSets'):$('afterCompletedSets');if(!target)return;target.innerHTML=completedSetIds(runes).map(id=>iconHTML(id,'completed-set-icon')).join('')}
-function fillSlotGrid(selector,runes){hideInlineRuneInspector();if(selector==='.before-grid')visibleBeforeRunes=[...(runes||[])];else if(selector==='.after-grid')visibleAfterRunes=[...(runes||[])];const bySlot={};(runes||[]).forEach(rune=>bySlot[Number(rune.slot_no)]=rune);const visualOrder=[6,1,2,5,4,3];document.querySelectorAll(`${selector} .rune-slot`).forEach((cell,index)=>{const slotNumber=visualOrder[index],rune=bySlot[slotNumber];if(rune){const equipped=rune.location==='equipped'&&rune.unitMasterId,monsterUrl=equipped?monsterImage(rune.unitMasterId):'';cell.innerHTML=`${iconHTML(Number(rune.set_id),'mini-rune-set-icon')}<span class="mini-rune-grade ${Number(rune.upgrade_curr)>=15?'maxed':''}">★${Number(rune.class)||1}</span><span class="mini-rune-upgrade">+${Number(rune.upgrade_curr)||0}</span>${monsterUrl?`<img class="mini-equipped-monster" src="${monsterUrl}" alt="Equipado" draggable="false" referrerpolicy="no-referrer">`:''}`;}else cell.innerHTML=' ';cell.classList.toggle('has-rune',!!rune);const _crli=rune?contentRuneLockInfo.get(String(rune.rune_id)):null;cell.classList.toggle('res-locked',!!_crli);cell.dataset.slot=String(slotNumber);cell.dataset.runeId=rune?String(rune.rune_id):'';cell.title=rune?`Slot ${slotNumber} · ${setName(rune.set_id)} · +${rune.upgrade_curr||0}${rune.location==='equipped'?' · equipada':''}${_crli?` · 📌 Reservada: ${[..._crli].join(' · ')}`:''}`:`Slot ${slotNumber}`});renderCompletedSets(selector,runes)}
+function fillSlotGrid(selector,runes){hideInlineRuneInspector();if(selector==='.before-grid')visibleBeforeRunes=[...(runes||[])];else if(selector==='.after-grid')visibleAfterRunes=[...(runes||[])];const bySlot={};(runes||[]).forEach(rune=>bySlot[Number(rune.slot_no)]=rune);const visualOrder=[6,1,2,5,4,3];document.querySelectorAll(`${selector} .rune-slot`).forEach((cell,index)=>{const slotNumber=visualOrder[index],rune=bySlot[slotNumber];if(rune){const equipped=rune.location==='equipped'&&rune.unitMasterId,monsterUrl=equipped?monsterImage(rune.unitMasterId):'';cell.innerHTML=`${iconHTML(Number(rune.set_id),'mini-rune-set-icon')}<span class="mini-rune-grade ${Number(rune.upgrade_curr)>=15?'maxed':''}">${gameStars(1,Number(rune.upgrade_curr)>=15)}${Number(rune.class)||1}</span><span class="mini-rune-upgrade">+${Number(rune.upgrade_curr)||0}</span>${monsterUrl?`<img class="mini-equipped-monster" src="${monsterUrl}" alt="Equipado" draggable="false" referrerpolicy="no-referrer">`:''}`;}else cell.innerHTML=' ';cell.classList.toggle('has-rune',!!rune);const _crli=rune?contentRuneLockInfo.get(String(rune.rune_id)):null;cell.classList.toggle('res-locked',!!_crli);cell.dataset.slot=String(slotNumber);cell.dataset.runeId=rune?String(rune.rune_id):'';cell.title=rune?`Slot ${slotNumber} · ${setName(rune.set_id)} · +${rune.upgrade_curr||0}${rune.location==='equipped'?' · equipada':''}${_crli?` · 📌 Reservada: ${[..._crli].join(' · ')}`:''}`:`Slot ${slotNumber}`});renderCompletedSets(selector,runes)}
 function readMetricInputs(){const nextTargets={},nextMax={},nextFocus={};document.querySelectorAll('[data-target-min]').forEach(input=>{const value=Number(input.value);if(input.value!==''&&value>0)nextTargets[input.dataset.targetMin]=value});document.querySelectorAll('[data-target-max]').forEach(input=>{const value=Number(input.value);if(input.value!==''&&value>0)nextMax[input.dataset.targetMax]=value});document.querySelectorAll('[data-focus]').forEach(input=>{const value=Number(input.value);if(value>0)nextFocus[input.dataset.focus]=value});return{targets:nextTargets,maxTargets:nextMax,focusWeights:nextFocus,metricMode:$('noBaseStats').checked?'hybrid':'total'}}
 function renderTargetMonsterTabs(){}
 function metricPlaceholder(key,noBase){if(noBase)return'0';const unit=currentUnit(),base=unit?baseStats(unit):null;return base?String(Math.round(base[key]||0)):'0'}
@@ -1603,10 +2058,10 @@ function getDepthConfig(forcedDepth){
   };
   return configs[depth] || configs.leve;
 }
-function updateDepthTooltip(){
+function updateDepthTooltip(){const seconds={turbo:10,leve:30,equilibrado:60,completa:120};
   const cfg=getDepthConfig();
   const el=document.getElementById('searchDepth');
-  if(el) el.title=cfg.label+' - '+cfg.capDesc;
+  if(el) el.title=cfg.label+' - Busca por até '+(seconds[el.value]||30)+' segundos';
 }
 
 // ===== v4: painel de VEL na importação + pré-filtro lossless de VEL =====
@@ -1632,35 +2087,198 @@ function spdPreflight(runes,target,measuredBase,baseSpd,bonusPossible,slot2Polic
       runes.forEach((rune,index)=>{const slot=Number(rune.slot_no),s=spd[index];if(slot===2?Number(rune.pri_eff?.[0])===8&&reach(measuredBase+s+side+bonus):reach(measuredBase+pri2+s+(side-max[slot])+bonus))result.keep.add(index)})}
     else{const best2=Math.max(pri2,alt2);runes.forEach((rune,index)=>{const slot=Number(rune.slot_no),s=spd[index];if(reach(measuredBase+s+(slot===2?side:side-max[slot]+best2)+bonus))result.keep.add(index)})}}
   result.dropped=runes.length-result.keep.size;return result}
-function poolForOptimizer(){const checks=[...document.querySelectorAll('.slot-check')],reserved=reservedRuneIdsForOthers(selectedMonsterId),currentApplied=new Set((appliedBuildsByMonster.get(Number(selectedMonsterId))?.runes||[]).map(rune=>String(rune.rune_id))),includeEquipped=$('includeEquippedRunes').checked,ignoreContentResv=$('rsvIgnoreRta')?.checked;return allRunes.filter(rune=>{const id=String(rune.rune_id),ownApplied=currentApplied.has(id),sourceAllowed=ownApplied||rune.location==='inventory'||includeEquipped,ownerAllowed=ownApplied||!(rune.location==='equipped'&&excludedMonsterIds.has(Number(rune.unitId)));return sourceAllowed&&ownerAllowed&&!reserved.has(id)&&(ignoreContentResv||ownApplied||!contentReservedRunes.has(id))&&[1,2,3,4,5,6].includes(Number(rune.slot_no))}).filter(rune=>{const index=[2,4,6].indexOf(Number(rune.slot_no));if(index<0||!checks[index].checked)return true;const required=mainSelections[rune.slot_no];return!required.length||required.includes(Number(rune.pri_eff?.[0]))})}
+function poolForOptimizer(){recomputeContentReserves();const checks=[...document.querySelectorAll('.slot-check')],reserved=reservedRuneIdsForOthers(selectedMonsterId),currentApplied=new Set((appliedBuildsByMonster.get(Number(selectedMonsterId))?.runes||[]).map(rune=>String(rune.rune_id))),includeEquipped=$('includeEquippedRunes').checked,ignoreContentResv=$('rsvIgnoreRta')?.checked;return allRunes.filter(rune=>{const id=String(rune.rune_id),ownApplied=currentApplied.has(id),sourceAllowed=ownApplied||rune.location==='inventory'||includeEquipped,ownerAllowed=ownApplied||!(rune.location==='equipped'&&excludedMonsterIds.has(Number(rune.unitId)));return sourceAllowed&&ownerAllowed&&!reserved.has(id)&&(ignoreContentResv||ownApplied||!contentReservedRunes.has(id))&&[1,2,3,4,5,6].includes(Number(rune.slot_no))}).filter(rune=>{const index=[2,4,6].indexOf(Number(rune.slot_no));if(index<0||!checks[index].checked)return true;const required=mainSelections[rune.slot_no];return!required.length||required.includes(Number(rune.pri_eff?.[0]))})}
 function updateProgress(value,text){$('optimizerProgress').classList.add('show');$('optimizerProgressBar').style.width=Math.max(0,Math.min(100,value))+'%';$('resultStatus').textContent=text}
+// ===== v8: busca exata com podas (substitui o beam search) =====
+// Roda num Web Worker: não pode usar nada de fora desta função.
+function swtlSearchCore(input,report){
+  const {base,gear,setInfo,rules,mins,maxs,objective,maxResults,timeMs}=input;
+  const DIMS=11,WILD=25,KEYS=['hp','atk','def','spd','cr','cd','res','acc'];
+  const KEY_DIMS={hp:[0,1],atk:[2,3],def:[4,5],spd:[6],cr:[7],cd:[8],res:[9],acc:[10]};
+  const BONUS=[['hpPct',0],['atkPct',2],['defPct',4],['spdPct',11],['cr',7],['cd',8],['res',9],['acc',10]];
+  const ROLL=[8,300,8,20,8,20,6,6,7,8,8];
+  const started=Date.now(),deadline=started+timeMs;
+  // v: [HP%, HP, ATQ%, ATQ, DEF%, DEF, VEL, TC, DC, RES, PREC, VEL% do Swift]
+  function stats(v,out){
+    out.hp=Math.ceil(base.hp*(1+(v[0]+gear.pct.hp)/100)+v[1]+gear.flat.hp-1e-9);
+    out.atk=Math.ceil(base.atk*(1+(v[2]+gear.pct.atk)/100)+v[3]+gear.flat.atk-1e-9);
+    out.def=Math.ceil(base.def*(1+(v[4]+gear.pct.def)/100)+v[5]+gear.flat.def-1e-9);
+    out.spd=Math.ceil(base.spd+v[6]+base.spd*v[11]/100-1e-9);
+    out.cr=Math.ceil(base.cr+v[7]-1e-9);out.cd=Math.ceil(base.cd+v[8]-1e-9);
+    out.res=Math.ceil(base.res+v[9]-1e-9);out.acc=Math.ceil(base.acc+v[10]-1e-9);
+    return out;
+  }
+  const score=objective.key?(s)=>s[objective.key]:(s)=>KEYS.reduce((sum,key)=>sum+s[key]*objective.weights[key],0);
+  const need={};for(const rule of rules)need[rule.id]=rule.pieces;
+  const needWild=Boolean(need[WILD]);
+  const needed=Object.entries(need).filter(([id])=>Number(id)!==WILD).map(([id,pieces])=>[Number(id),pieces]);
+  function addBonus(v,id,times){const info=setInfo[id];if(!info||times<=0)return;for(const [field,dim] of BONUS)if(info[field])v[dim]+=info[field]*times}
+
+  const scoreKeys=objective.key?[objective.key]:KEYS;
+  const relevant=new Set();
+  for(const key of [...scoreKeys,...mins.map(m=>m[0]),...maxs.map(m=>m[0])])KEY_DIMS[key].forEach(d=>relevant.add(d));
+  const dims=[...relevant],exact=new Set();
+  for(const [key] of maxs)KEY_DIMS[key].forEach(d=>exact.add(d)); // com máximo, "maior" não é melhor
+
+  const hasWild=input.slots.some(list=>list.some(c=>c.set===WILD));
+  const groupOf=(set)=>{
+    // A intangível depende de quais sets ficaram incompletos: com ela, cada set é um grupo.
+    if(hasWild||need[set])return set;
+    const info=setInfo[set]||{};
+    return BONUS.some(([field,dim])=>info[field]&&relevant.has(dim===11?6:dim))?set:'*';
+  };
+
+  const typical=[60,1500,60,100,60,100,40,50,60,20,20,0];
+  const reference=score(stats(typical,{}));
+  const weight=ROLL.map((roll,i)=>{if(!relevant.has(i))return 0;const bumped=typical.slice();bumped[i]+=roll;const gain=(score(stats(bumped,{}))-reference)/(Math.abs(reference)||1);const wanted=mins.some(([key])=>KEY_DIMS[key].includes(i));return Math.max(gain,0)+(wanted?0.05:0)});
+
+  const slots=input.slots.map((list)=>{
+    const total=(c)=>dims.reduce((sum,d)=>sum+(exact.has(d)?0:c.v[d]/ROLL[d]),0);
+    const sorted=list.slice().sort((a,b)=>total(b)-total(a)||a.i-b.i),kept={};
+    const survivors=sorted.filter((c)=>{
+      const key=groupOf(c.set),group=kept[key]||(kept[key]=[]);
+      if(group.some(o=>dims.every(d=>exact.has(d)?o.v[d]===c.v[d]:o.v[d]>=c.v[d])))return false;
+      group.push(c);return true;
+    });
+    for(const c of survivors)c.rank=dims.reduce((sum,d)=>sum+(c.v[d]/ROLL[d])*weight[d],0)+(need[c.set]?0.02:0);
+    return survivors.sort((a,b)=>b.rank-a.rank);
+  });
+
+  // Teto dos bônus de set: os pedidos mais a melhor combinação com as peças que sobram.
+  const optimistic=new Array(DIMS+1).fill(0);
+  const used=needed.reduce((sum,[,pieces])=>sum+pieces,0),free=Math.min(6,6-used+1);
+  for(const [field,dim] of BONUS){
+    let fixed=0;for(const [id,pieces] of needed){const info=setInfo[id];if(info?.[field])fixed+=info[field]*Math.floor(pieces/info.pieces)}
+    const best=new Array(Math.max(free,0)+1).fill(0);
+    for(let c=1;c<=free;c++){best[c]=best[c-1];for(const info of Object.values(setInfo))if(info[field]&&info.pieces<=c)best[c]=Math.max(best[c],best[c-info.pieces]+info[field])}
+    optimistic[dim]=fixed+(best[Math.max(free,0)]||0);
+  }
+
+  const results=[],seen=new Set();
+  let tested=0,timedOut=false,lastReport=started;
+  const worst=()=>results.length<maxResults?-Infinity:results[results.length-1].score;
+  const meetsMins=(s)=>mins.every(([key,value])=>s[key]>=value);
+  const meetsMaxs=(s)=>maxs.every(([key,value])=>s[key]<=value);
+
+  function search(order){
+    const restMax=[new Array(DIMS+1).fill(0)],restMin=[new Array(DIMS+1).fill(0)];
+    for(let k=order.length-1;k>=0;k--){
+      const max=restMax[0].slice(),min=restMin[0].slice();
+      for(let d=0;d<DIMS;d++){let hi=0,lo=Infinity;for(const c of order[k]){if(c.v[d]>hi)hi=c.v[d];if(c.v[d]<lo)lo=c.v[d]}max[d]+=hi;min[d]+=lo}
+      restMax.unshift(max);restMin.unshift(min);
+    }
+    const sum=new Array(DIMS+1).fill(0),work=new Array(DIMS+1).fill(0),bound={},counts={},picked=[];
+    function leaf(){
+      tested++;
+      const wild=counts[WILD]||0;
+      let extra=0;
+      if(wild===1){const open=Object.keys(counts).map(Number).filter(id=>id!==WILD&&setInfo[id]&&counts[id]%setInfo[id].pieces===setInfo[id].pieces-1);if(open.length===1)extra=open[0]}
+      if(needWild&&!wild)return;
+      for(const [id,pieces] of needed)if((counts[id]||0)+(extra===id?1:0)<pieces)return;
+      for(let d=0;d<=DIMS;d++)work[d]=sum[d];
+      for(const key in counts){const id=Number(key),info=setInfo[id];if(info&&!info.wildcard)addBonus(work,id,Math.floor((counts[id]+(extra===id?1:0))/info.pieces))}
+      const s=stats(work,{});
+      if(!meetsMins(s)||!meetsMaxs(s))return;
+      const value=score(s);
+      if(value<=worst())return;
+      const ids=picked.map(c=>c.i).sort((a,b)=>a-b),key=ids.join(',');
+      if(seen.has(key))return;
+      seen.add(key);
+      let at=results.length;while(at>0&&results[at-1].score<value)at--;
+      results.splice(at,0,{score:value,ids});
+      if(results.length>maxResults)results.pop();
+    }
+    let steps=0;
+    function visit(depth){
+      for(const c of order[depth]){
+        if(timedOut)return;
+        if((++steps&1023)===0){const now=Date.now();if(now>deadline){timedOut=true;return}if(report&&now-lastReport>500){lastReport=now;report({elapsed:now-started,found:results.length,tested})}}
+        if(c.set===WILD&&counts[WILD])continue;
+        counts[c.set]=(counts[c.set]||0)+1;
+        const left=5-depth;
+        let deficit=0;for(const [id,pieces] of needed)deficit+=Math.max(pieces-(counts[id]||0),0);
+        let slotsNeeded=deficit-(counts[WILD]?1:0);
+        if(needWild&&!counts[WILD])slotsNeeded=Math.max(deficit,1);
+        if(slotsNeeded<=left){
+          picked.push(c);for(let d=0;d<DIMS;d++)sum[d]+=c.v[d];
+          if(left===0)leaf();
+          else{
+            for(let d=0;d<=DIMS;d++)work[d]=sum[d]+restMax[depth+1][d]+optimistic[d];
+            stats(work,bound);
+            if(meetsMins(bound)&&score(bound)>worst()){
+              if(!maxs.length)visit(depth+1);
+              else{for(let d=0;d<=DIMS;d++)work[d]=sum[d]+restMin[depth+1][d];if(meetsMaxs(stats(work,bound)))visit(depth+1)}
+            }
+          }
+          for(let d=0;d<DIMS;d++)sum[d]-=c.v[d];picked.pop();
+        }
+        if(!--counts[c.set])delete counts[c.set];
+      }
+    }
+    visit(0);
+  }
+
+  // Mantém as melhores de cada slot, garantindo espaço para cada set pedido e para a intangível.
+  function limit(list,cap){
+    if(list.length<=cap)return list;
+    const chosen=new Set(list.slice(0,cap));
+    for(const set of [...needed.map(n=>n[0]),WILD])list.filter(c=>c.set===set).slice(0,Math.ceil(cap/2)).forEach(c=>chosen.add(c));
+    return list.filter(c=>chosen.has(c));
+  }
+  let complete=false;
+  if(slots.some(list=>!list.length))complete=true;
+  else for(let cap=12;!complete&&!timedOut;cap*=2){
+    const limited=slots.map(list=>limit(list,cap));
+    complete=limited.every((list,i)=>list.length===slots[i].length);
+    search(limited.sort((a,b)=>a.length-b.length));
+  }
+  return{results,complete:complete&&!timedOut,tested};
+}
+function swtlSearchInWorker(input,onProgress){
+  return new Promise((resolve,reject)=>{
+    const source=swtlSearchCore.toString()+'\nonmessage=e=>postMessage({type:"done",...swtlSearchCore(e.data,p=>postMessage({type:"progress",...p}))});';
+    const url=URL.createObjectURL(new Blob([source],{type:'text/javascript'})),worker=new Worker(url);
+    URL.revokeObjectURL(url);
+    worker.onmessage=event=>{const message=event.data;if(message.type==='progress'){onProgress(message);return}worker.terminate();resolve(message)};
+    worker.onerror=error=>{worker.terminate();reject(new Error(error.message||'Falha no worker de busca'))};
+    worker.postMessage(input);
+  });
+}
 async function findBuilds(){
-  const cfg = getDepthConfig();
-  const unit=currentUnit();
+  const cfg=getDepthConfig(),unit=currentUnit();
   if(!unit)return{error:'Clique no retrato e selecione um monstro.'};
   if(!allRunes.length)return{error:'Importe um JSON primeiro.'};
-  const pool=poolForOptimizer(),rules=setRules(),required=[...new Set(rules.map(rule=>rule.id))],targetKeys=[...new Set([...Object.keys(targets),...Object.keys(maxTargets)])],metricKeys=['hp','atk','def','spd','cr','cd','res','acc'],mainBySlot={},extremeByMetric={},relevance=new Map(),metricValues=new Map();
-  for(const rune of pool){const key=String(rune.rune_id),stats=buildStats([rune],unit);relevance.set(key,runeRelevance(rune,unit));metricValues.set(key,measuredStats(stats))}
-  const poolBySlot={1:[],2:[],3:[],4:[],5:[],6:[]},poolBySlotSet={1:{},2:{},3:{},4:{},5:{},6:{}};
-  for(const r of pool){const s=Number(r.slot_no);poolBySlot[s].push(r);const sid=Number(r.set_id);if(!poolBySlotSet[s][sid])poolBySlotSet[s][sid]=[];poolBySlotSet[s][sid].push(r);}
-  const effectSets={hp:[1,21],atk:[8,19],def:[2,20],spd:[3],cr:[4],cd:[5],res:[7,23],acc:[6,22]};
-  for(const metric of metricKeys)extremeByMetric[metric]={};
-  for(let slot=1;slot<=6;slot++){
-    const slotRunes=poolBySlot[slot]||[],general=slotRunes.slice().sort((a,b)=>(relevance.get(String(b.rune_id))||0)-(relevance.get(String(a.rune_id))||0)),mainKeep=new Map(general.slice(0,cfg.mainGeneral).map(rune=>[String(rune.rune_id),rune]));
-    for(const key of targetKeys)slotRunes.slice().sort((a,b)=>Number(metricValues.get(String(b.rune_id))?.[key]||0)-Number(metricValues.get(String(a.rune_id))?.[key]||0)).slice(0,cfg.mainTarget).forEach(rune=>mainKeep.set(String(rune.rune_id),rune));
-    for(const setId of required)(poolBySlotSet[slot][setId]||[]).slice(0,cfg.mainRequired).forEach(rune=>mainKeep.set(String(rune.rune_id),rune));
-    mainBySlot[slot]=[...mainKeep.values()];if(!mainBySlot[slot].length)return{error:`Nao existem runas candidatas para o slot ${slot}.`};
-    for(const metric of metricKeys){const metricRanked=slotRunes.slice().sort((a,b)=>Number(metricValues.get(String(b.rune_id))?.[metric]||0)-Number(metricValues.get(String(a.rune_id))?.[metric]||0)),keep=new Map(metricRanked.slice(0,cfg.metricGeneral).map(rune=>[String(rune.rune_id),rune]));general.slice(0,cfg.metricGeneralKeep).forEach(rune=>keep.set(String(rune.rune_id),rune));for(const setId of required)(poolBySlotSet[slot][setId]||[]).slice(0,cfg.metricRequired).forEach(rune=>keep.set(String(rune.rune_id),rune));for(const setId of effectSets[metric]||[])(poolBySlotSet[slot][setId]||[]).slice(0,cfg.metricSet).forEach(rune=>keep.set(String(rune.rune_id),rune));extremeByMetric[metric][slot]=[...keep.values()]}
+  const pool=poolForOptimizer(),rules=setRules(),base=baseStats(unit);
+  const seconds=({turbo:10,leve:30,equilibrado:60,completa:120})[$('searchDepth')?.value]||30;
+  const slots=[[],[],[],[],[],[]];
+  pool.forEach((rune,i)=>{
+    const raw={flat:{hp:0,atk:0,def:0},pct:{hp:0,atk:0,def:0},spd:0,cr:0,cd:0,res:0,acc:0};
+    addPair(raw,rune.pri_eff,'main',Number(rune.class||6)%10);addPair(raw,rune.prefix_eff,'prefix');(rune.sec_eff||[]).forEach(pair=>addPair(raw,pair,'sub',Number(rune.class)));
+    slots[Number(rune.slot_no)-1].push({i,set:Number(rune.set_id),v:[raw.pct.hp,raw.flat.hp,raw.pct.atk,raw.flat.atk,raw.pct.def,raw.flat.def,raw.spd,raw.cr,raw.cd,raw.res,raw.acc,0]});
+  });
+  const missing=slots.findIndex(list=>!list.length);
+  if(missing>=0)return{error:`Nao existem runas candidatas para o slot ${missing+1}.`};
+  // No modo "não incluir stats base", HP, ATQ, DEF e VEL são comparados sem o base.
+  const toTotal=(config)=>Object.entries(config||{}).filter(([,value])=>Number(value)>0).map(([key,value])=>[key,Number(value)+(metricMode==='hybrid'&&['hp','atk','def','spd'].includes(key)?base[key]:0)]);
+  const sortKey=$('resultSort')?.value||'score';
+  const boost=key=>1+(Number(focusWeights?.[key]||0)/50);
+  const objective=sortKey!=='score'?{key:sortKey}:{weights:Object.fromEntries(Object.entries({spd:28,cr:8,cd:5,acc:3,res:3,atk:.7,def:.55,hp:.055}).map(([key,w])=>[key,w*boost(key)]))};
+  updateProgress(3,`${pool.length} runas candidatas · busca exata (até ${seconds}s)`);
+  const found=await swtlSearchInWorker({slots,base,gear:gearBonus(unit),setInfo:SET_INFO,rules,mins:toTotal(targets),maxs:toTotal(maxTargets),objective,maxResults:250,timeMs:seconds*1000},
+    p=>updateProgress(Math.min(95,3+p.elapsed/(seconds*10)),`Procurando · ${p.found} builds · ${Math.round(p.elapsed/1000)}s`));
+  // Se o monstro foi trocado durante a busca, o resultado não vale para o novo.
+  if(Number(selectedMonsterId)!==Number(unit.unit_id))return{error:`Você trocou de monstro durante a busca. Pressione “Início” de novo.`};
+  const out=[];
+  for(const item of found.results){
+    const runes=item.ids.map(i=>pool[i]).sort((a,b)=>Number(a.slot_no)-Number(b.slot_no));
+    const wildcardFor=chooseWildcard(runes,unit,rules),stats=buildStats(runes,unit,wildcardFor),quality=qualityFor(stats);
+    if(!quality.complete)continue;
+    const score=1e8+quality.met*1e6+quality.ratio*1e5+genericScore(stats)+runes.reduce((sum,rune)=>sum+Number(rune.upgrade_curr||0),0);
+    out.push({runes,stats,quality,wildcardFor,score});
   }
-  function metricSetBonus(counts,metric){const base=baseStats(unit),info={hp:[[1,15],[21,8]],atk:[[8,35],[19,8]],def:[[2,15],[20,8]],spd:[[3,25]],cr:[[4,12]],cd:[[5,40]],res:[[7,20],[23,10]],acc:[[6,20],[22,10]]},pairs=info[metric]||[];let bonus=0;for(const [setId,value] of pairs){const sets=Math.floor(Number(counts[setId]||0)/Number(SET_INFO[setId]?.pieces||99));if(!sets)continue;if(metric==='hp')bonus+=base.hp*value*sets/100;else if(metric==='atk')bonus+=base.atk*value*sets/100;else if(metric==='def')bonus+=base.def*value*sets/100;else if(metric==='spd')bonus+=base.spd*value*sets/100;else bonus+=value*sets}return bonus}
-  function trimBeamDiverse(states,limit){if(states.length<=limit)return states.sort((a,b)=>b.score-a.score);if(!rules.length)return states.sort((a,b)=>b.score-a.score).slice(0,limit);const groups=new Map();for(const state of states){const signature=rules.map(rule=>Math.min(Number(state.counts[rule.id]||0),rule.pieces)).join('/')+'|'+Math.min(Number(state.counts[25]||0),1);if(!groups.has(signature))groups.set(signature,[]);groups.get(signature).push(state)}for(const group of groups.values())group.sort((a,b)=>b.score-a.score);const perGroup=Math.max(1,Math.floor(limit/groups.size)),selected=[],selectedSet=new Set();for(const group of groups.values())for(const state of group.slice(0,perGroup)){selected.push(state);selectedSet.add(state)}if(selected.length<limit){const remaining=states.filter(state=>!selectedSet.has(state)).sort((a,b)=>b.score-a.score);selected.push(...remaining.slice(0,limit-selected.length))}return selected.sort((a,b)=>b.score-a.score).slice(0,limit)}
-  async function runBeam(slotMap,limit,metric=null,progressBase=0){let beam=[{runes:[],counts:{},relevance:0,metricValue:0,score:0}];for(let slot=1;slot<=6;slot++){const next=[];for(const state of beam)for(const rune of slotMap[slot]){if(Number(rune.set_id)===25&&(state.counts[25]||0)>=1)continue;const counts={...state.counts,[rune.set_id]:(state.counts[rune.set_id]||0)+1},rel=state.relevance+(relevance.get(String(rune.rune_id))||0),metricValue=metric?state.metricValue+Number(metricValues.get(String(rune.rune_id))?.[metric]||0):0,ruleProgress=rules.reduce((sum,rule)=>sum+Math.min(counts[rule.id]||0,rule.pieces)*1e9,0),score=metric?ruleProgress+rel*10+(metricValue+metricSetBonus(counts,metric))*1000:ruleProgress+rel;next.push({runes:[...state.runes,rune],counts,relevance:rel,metricValue,score})}beam=trimBeamDiverse(next,limit);updateProgress(Math.min(92,progressBase+slot),`${cfg.label} ${metric?`Maior ${TARGET_META[metric]}`:'Busca geral'} - slot ${slot}/6 - ${beam.length}`);await new Promise(resolve=>setTimeout(resolve,0));if(!beam.length)break}return beam}
-  const stateMap=new Map();function retain(states){for(const state of states){const key=state.runes.map(rune=>String(rune.rune_id)).sort().join('-');const previous=stateMap.get(key);if(!previous||state.score>previous.score)stateMap.set(key,state)}}
-  updateProgress(5,`${pool.length} runas candidatas - ${cfg.label} - beam ${cfg.beamGeneral}/${cfg.beamSpd}/${cfg.beamOther} - iniciando`);
-  retain(await runBeam(mainBySlot,cfg.beamGeneral,null,7));let offset=15;for(const metric of metricKeys){retain(await runBeam(extremeByMetric[metric],metric==='spd'?cfg.beamSpd:cfg.beamOther,metric,offset));offset+=9}
-  const finals=[];for(const state of stateMap.values()){if(!meetsSetRules(state.counts,rules))continue;const wildcardFor=chooseWildcard(state.runes,unit,rules),stats=buildStats(state.runes,unit,wildcardFor),quality=qualityFor(stats);if(!quality.complete)continue;const score=1e8+quality.met*1e6+quality.ratio*1e5+genericScore(stats)+state.runes.reduce((sum,rune)=>sum+Number(rune.upgrade_curr||0),0);finals.push({runes:state.runes,stats,quality,wildcardFor,score})}
-  const allowedRuneIds=new Set(pool.map(rune=>String(rune.rune_id)));for(const previous of buildHistory){if(!previous.runes.every(rune=>allowedRuneIds.has(String(rune.rune_id))))continue;const counts={};previous.runes.forEach(rune=>counts[rune.set_id]=(counts[rune.set_id]||0)+1);if(!meetsSetRules(counts,rules))continue;const wildcardFor=chooseWildcard(previous.runes,unit,rules),stats=buildStats(previous.runes,unit,wildcardFor),quality=qualityFor(stats);if(!quality.complete)continue;const score=1e8+quality.met*1e6+quality.ratio*1e5+genericScore(stats)+previous.runes.reduce((sum,rune)=>sum+Number(rune.upgrade_curr||0),0);finals.push({runes:previous.runes,stats,quality,wildcardFor,score})}
-  finals.sort((a,b)=>b.score-a.score);const unique=new Set(),out=[];for(const build of finals){const key=buildRuneKey(build);if(unique.has(key))continue;unique.add(key);out.push(build)}return{results:out.slice(0,250),totalCandidates:pool.length,depth:cfg.label};}
+  out.sort((a,b)=>b.score-a.score);
+  return{results:out,totalCandidates:pool.length,depth:cfg.label,complete:found.complete};
+}
 function saveResultSortForMonster(id=activeResultMonsterId){if(!id||!simultaneousPackages.length)return;resultSortByMonster.set(Number(id),{first:$('resultSort').value||'score',second:$('resultSort2').value||'score'})}
 function loadResultSortForMonster(id){if(!id||!simultaneousPackages.length)return;const config=resultSortByMonster.get(Number(id))||{first:'score',second:'score'};$('resultSort').value=config.first;$('resultSort2').value=config.second}
 function resultSortLabel(id){const config=resultSortByMonster.get(Number(id))||{first:'score',second:'score'},labels={score:'Melhor',spd:'VEL',hp:'HP',atk:'ATQ',def:'DEF',cr:'Taxa Crít.',cd:'Dano Crít.',res:'RES',acc:'Precisão'};return `${labels[config.first]} / ${labels[config.second]}`}
@@ -1676,12 +2294,12 @@ function selectBuild(index){if(!builds[index])return;selectedBuildIndex=index;do
 function activateResultMonster(id){if(!simultaneousPackages.length)return;saveResultSortForMonster(activeResultMonsterId);activeResultMonsterId=Number(id);selectedMonsterId=Number(id);loadTargetsForMonster(id);loadSetsForMonster(id);loadMainForMonster(id);loadResultSortForMonster(id);builds=[];selectedBuildIndex=Math.max(0,Math.min(selectedBuildIndex,builds.length-1));const unit=currentUnit(),applied=appliedBuildsByMonster.get(activeResultMonsterId);fillSlotGrid('.before-grid',beforeRunesForUnit(unit));renderMultiMonsterStrip();renderResultNumbers()}
 $('resultMonsterTabs').addEventListener('click',event=>{const tab=event.target.closest('[data-result-monster]');if(tab)activateResultMonster(Number(tab.dataset.resultMonster))});
 $('resultNumbers').addEventListener('click',event=>{const button=event.target.closest('.result-number');if(button)selectBuild(Number(button.dataset.build))});['resultSort','resultSort2'].forEach(id=>$(id).addEventListener('change',()=>{if(builds.length){saveResultSortForMonster(activeResultMonsterId);const selected=builds[selectedBuildIndex];sortBuilds();selectedBuildIndex=Math.max(0,builds.indexOf(selected));renderResultNumbers()}}));
-async function findGlobalPackages(){const ids=orderedMonsterIds().filter(id=>(currentData?.unit_list||[]).some(unit=>Number(unit.unit_id)===Number(id)));if(ids.length<2)return{error:'Selecione pelo menos dois monstros.'};saveTargetsForMonster();saveSetsForMonster();const originalId=selectedMonsterId,originalConfig=cloneTargetConfig({targets,maxTargets,metricMode}),originalSets=[...selectedSets],originalMain=cloneMainSelections(mainSelections),originalCollectionEnabled=$('collectionCheck').checked,candidates={};for(let index=0;index<ids.length;index++){const id=Number(ids[index]),config=cloneTargetConfig(targetsByMonster.get(id));selectedMonsterId=id;targets=config.targets;maxTargets=config.maxTargets;metricMode=config.metricMode;selectedSets=[...(setsByMonster.get(id)||[])];mainSelections=cloneMainSelections(mainByMonster.get(id));document.querySelectorAll('.slot-check').forEach((check,index)=>check.checked=mainSelections[[2,4,6][index]].length>0);$('collectionCheck').checked=selectedSets.length>0;updateProgress(Math.round(index/ids.length*70),`Calculando ${index+1}/${ids.length}: ${monsterName(currentUnit()?.unit_master_id)}`);const data=await findBuilds();if(data.error||!data.results?.length){selectedMonsterId=originalId;targets=originalConfig.targets;maxTargets=originalConfig.maxTargets;metricMode=originalConfig.metricMode;selectedSets=[...originalSets];mainSelections=cloneMainSelections(originalMain);loadMainForMonster(originalId);$('collectionCheck').checked=originalCollectionEnabled;updateCollectionTrigger();return{error:`${monsterName(currentUnit()?.unit_master_id||id)}: ${data.error||'nenhuma build atende às metas.'}`}}candidates[id]=data.results.slice(0,2000);updateProgress(Math.round((index+1)/ids.length*70),`Calculado ${index+1}/${ids.length}`)}selectedMonsterId=originalId;targets=originalConfig.targets;maxTargets=originalConfig.maxTargets;metricMode=originalConfig.metricMode;selectedSets=[...originalSets];mainSelections=cloneMainSelections(originalMain);loadMainForMonster(originalId);$('collectionCheck').checked=originalCollectionEnabled;updateCollectionTrigger();const packages=[],used=new Set(),chosen={},PACKAGE_LIMIT=10000,deadline=Date.now()+18000;let visited=0,timedOut=false;function combine(index,score){if(packages.length>=PACKAGE_LIMIT)return;if(Date.now()>deadline){timedOut=true;return}if(index>=ids.length){if(turnOrderValid(chosen,false))packages.push({byMonster:{...chosen},score});return}const id=Number(ids[index]);for(const build of candidates[id]){const runeIds=build.runes.map(rune=>String(rune.rune_id));if(runeIds.some(runeId=>used.has(runeId)))continue;runeIds.forEach(runeId=>used.add(runeId));chosen[id]=build;combine(index+1,score+Number(build.score||0));delete chosen[id];runeIds.forEach(runeId=>used.delete(runeId));visited++;if(packages.length>=PACKAGE_LIMIT||timedOut)return}}combine(0,0);packages.sort((a,b)=>b.score-a.score);if(!packages.length)return{error:timedOut?'A busca global excedeu o tempo sem encontrar uma solução. Reduza os filtros.':'Não existe uma combinação global sem repetir runas.'};updateProgress(97,`${packages.length} soluções globais sem runas repetidas`);await new Promise(resolve=>setTimeout(resolve,0));return{packages,ids,timedOut}}
+async function findGlobalPackages(){const ids=orderedMonsterIds().filter(id=>(currentData?.unit_list||[]).some(unit=>Number(unit.unit_id)===Number(id))&&!swIsLocked(id));if(ids.length<2)return{error:'Selecione pelo menos dois monstros.'};saveTargetsForMonster();saveSetsForMonster();const originalId=selectedMonsterId,originalConfig=cloneTargetConfig({targets,maxTargets,metricMode}),originalSets=[...selectedSets],originalMain=cloneMainSelections(mainSelections),originalCollectionEnabled=$('collectionCheck').checked,candidates={};for(let index=0;index<ids.length;index++){const id=Number(ids[index]),config=cloneTargetConfig(targetsByMonster.get(id));selectedMonsterId=id;targets=config.targets;maxTargets=config.maxTargets;metricMode=config.metricMode;selectedSets=[...(setsByMonster.get(id)||[])];mainSelections=cloneMainSelections(mainByMonster.get(id));document.querySelectorAll('.slot-check').forEach((check,index)=>check.checked=mainSelections[[2,4,6][index]].length>0);$('collectionCheck').checked=selectedSets.length>0;updateProgress(Math.round(index/ids.length*70),`Calculando ${index+1}/${ids.length}: ${monsterName(currentUnit()?.unit_master_id)}`);const data=await findBuilds();if(data.error||!data.results?.length){selectedMonsterId=originalId;targets=originalConfig.targets;maxTargets=originalConfig.maxTargets;metricMode=originalConfig.metricMode;selectedSets=[...originalSets];mainSelections=cloneMainSelections(originalMain);loadMainForMonster(originalId);$('collectionCheck').checked=originalCollectionEnabled;updateCollectionTrigger();return{error:`${monsterName(currentUnit()?.unit_master_id||id)}: ${data.error||'nenhuma build atende às metas.'}`}}candidates[id]=data.results.slice(0,2000);updateProgress(Math.round((index+1)/ids.length*70),`Calculado ${index+1}/${ids.length}`)}selectedMonsterId=originalId;targets=originalConfig.targets;maxTargets=originalConfig.maxTargets;metricMode=originalConfig.metricMode;selectedSets=[...originalSets];mainSelections=cloneMainSelections(originalMain);loadMainForMonster(originalId);$('collectionCheck').checked=originalCollectionEnabled;updateCollectionTrigger();const packages=[],used=new Set(),chosen={},PACKAGE_LIMIT=10000,deadline=Date.now()+18000;let visited=0,timedOut=false;function combine(index,score){if(packages.length>=PACKAGE_LIMIT)return;if(Date.now()>deadline){timedOut=true;return}if(index>=ids.length){if(turnOrderValid(chosen,false))packages.push({byMonster:{...chosen},score});return}const id=Number(ids[index]);for(const build of candidates[id]){const runeIds=build.runes.map(rune=>String(rune.rune_id));if(runeIds.some(runeId=>used.has(runeId)))continue;runeIds.forEach(runeId=>used.add(runeId));chosen[id]=build;combine(index+1,score+Number(build.score||0));delete chosen[id];runeIds.forEach(runeId=>used.delete(runeId));visited++;if(packages.length>=PACKAGE_LIMIT||timedOut)return}}combine(0,0);packages.sort((a,b)=>b.score-a.score);if(!packages.length)return{error:timedOut?'A busca global excedeu o tempo sem encontrar uma solução. Reduza os filtros.':'Não existe uma combinação global sem repetir runas.'};updateProgress(97,`${packages.length} soluções globais sem runas repetidas`);await new Promise(resolve=>setTimeout(resolve,0));return{packages,ids,timedOut}}
 // ===== v4: "Runar simultaneamente" EXATO via HiGHS MILP (com fallback à heurística) =====
 let multiWorker=null;
 function stopMultiWorker(){if(multiWorker){multiWorker.terminate();multiWorker=null}}
-async function findGlobalPackagesMILP(){
-  const ids=orderedMonsterIds().filter(id=>(currentData?.unit_list||[]).some(unit=>Number(unit.unit_id)===Number(id)));
+async function findGlobalPackagesMILP(){recomputeContentReserves();
+  const ids=orderedMonsterIds().filter(id=>(currentData?.unit_list||[]).some(unit=>Number(unit.unit_id)===Number(id))&&!swIsLocked(id));
   if(ids.length<2)return{fallback:true};
   let jsSource='',wasmBase64='';
   try{jsSource=$('highsJsSource')?.textContent||'';wasmBase64=$('highsWasmSource')?.textContent?.trim()||''}catch(e){}
@@ -1693,7 +2311,7 @@ async function findGlobalPackagesMILP(){
   const appliedSelected=new Set();
   for(const [mid,build] of appliedBuildsByMonster)if(selected.has(Number(mid)))(build?.runes||[]).forEach(rune=>appliedSelected.add(String(rune.rune_id)));
   const slimRunes=allRunes.filter(rune=>{const id=String(rune.rune_id),own=appliedSelected.has(id),source=own||rune.location==='inventory'||includeEquipped,owner=own||!(rune.location==='equipped'&&excludedMonsterIds.has(Number(rune.unitId)));return source&&owner&&!reserved.has(id)&&(ignoreContentResv||own||!contentReservedRunes.has(id))&&[1,2,3,4,5,6].includes(Number(rune.slot_no))})
-    .map(rune=>({rune_id:String(rune.rune_id),slot_no:Number(rune.slot_no),set_id:Number(rune.set_id),pri_eff:rune.pri_eff||[0,0],prefix_eff:rune.prefix_eff||[0,0],sec_eff:rune.sec_eff||[],upgrade_curr:Number(rune.upgrade_curr||0)}));
+    .map(rune=>({rune_id:String(rune.rune_id),slot_no:Number(rune.slot_no),set_id:Number(rune.set_id),pri_eff:rune.pri_eff||[0,0],prefix_eff:rune.prefix_eff||[0,0],sec_eff:simulatedSubs(rune),upgrade_curr:Number(rune.upgrade_curr||0)}));
   const monsters=[],contexts=[];
   for(const id of ids){
     const unit=(currentData.unit_list||[]).find(item=>Number(item.unit_id)===Number(id));
@@ -1702,8 +2320,8 @@ async function findGlobalPackagesMILP(){
     const totals={};(setsByMonster.get(Number(id))||[]).forEach(setId=>totals[setId]=(totals[setId]||0)+setCost(setId));
     const rules=Object.entries(totals).map(([setId,pieces])=>({id:Number(setId),pieces}));
     monsters.push({id:Number(id),base:baseStats(unit),rules,
-      minimum:Object.fromEntries(Object.entries(config.targets||{}).filter(([,value])=>Number(value)>0)),
-      maximum:Object.fromEntries(Object.entries(config.maxTargets||{}).filter(([,value])=>Number(value)>0)),
+      minimum:minusGear(config.targets,unit),
+      maximum:maxMinusGear(config.maxTargets,unit),
       metricMode:config.metricMode||'hybrid',focusWeights:config.focusWeights||{},main:cloneMainSelections(mainByMonster.get(Number(id)))});
     contexts.push({unit,config,rules});
   }
@@ -1721,7 +2339,7 @@ async function findGlobalPackagesMILP(){
         if(message.type==='multi_done'){clearTimeout(timeout);done(message);return}
         if(message.type==='error'){clearTimeout(timeout);console.warn('MILP simultâneo:',message.message);done({fallback:true})}};
       multiWorker.onerror=error=>{clearTimeout(timeout);console.warn(error);done({fallback:true})};
-      multiWorker.postMessage({type:'solve_multi',wasmBase64,runes:slimRunes,monsters,turnOrder:{enabled:turnOrderConfig.enabled,pairs,towerPct:Number(turnOrderConfig.towerPct||0),leaderPct:Number(turnOrderConfig.leaderPct||0)},milpSec,maxPackages:8,mainMax:$('mainMax')?.checked,grindMax:$('grindMax')?.checked});
+      multiWorker.postMessage({type:'solve_multi',wasmBase64,runes:slimRunes,monsters,turnOrder:{enabled:turnOrderConfig.enabled,pairs,towerPct:Number(turnOrderConfig.towerPct||0),leaderPct:Number(turnOrderConfig.leaderPct||0)},milpSec,maxPackages:8,mainMax:$('mainMax')?.checked,grindMax:false});
     }catch(error){console.warn(error);done({fallback:true})}
   });
   if(!result||result.fallback)return{fallback:true};
@@ -1757,20 +2375,20 @@ async function findGlobalPackagesSmart(){
 }
 
 
-async function runOptimizer(){if($('startBtn').disabled)return;$('startBtn').disabled=true;clearBuilds();$('resultEmpty').textContent='Calculando combinações...';updateProgress(1,'Calculando combinações...');try{if($('simultaneousRunToggle').checked&&selectedMonsterIds.length>1){const global=await findGlobalPackagesSmart();if(global.error){$('resultEmpty').textContent=global.error;$('resultStatus').textContent='Ajuste os parâmetros.';notify(global.error);return}simultaneousPackages=global.packages;activeResultMonsterId=Number(selectedMonsterId)||Number(global.ids[0]);if(!resultSortByMonster.has(activeResultMonsterId))resultSortByMonster.set(activeResultMonsterId,{first:$('resultSort').value||'score',second:$('resultSort2').value||'score'});loadResultSortForMonster(activeResultMonsterId);builds=simultaneousPackages.map(item=>item.byMonster[activeResultMonsterId]);selectedBuildIndex=0;updateProgress(100,global.usedMilp?'Busca global concluída · modo EXATO (HiGHS)'+(global.proven?' e provada':''):'Busca global concluída');renderResultNumbers();return}const data=await findBuilds();if(data.error){$('resultEmpty').textContent=data.error;$('resultStatus').textContent='Ajuste os parâmetros.';notify(data.error);return}const manualResults=turnOrderConfig.enabled&&selectedMonsterIds.length>1&&!$('simultaneousRunToggle').checked?data.results.filter(build=>candidatePassesManualTurnOrder(selectedMonsterId,build)):data.results;builds=manualResults;lastBuildMeta=data;if(!builds.length){$('resultEmpty').textContent='Nenhuma combinação atende a todas as metas e filtros.';$('resultStatus').textContent='Nenhum resultado.';return}updateProgress(100,'Busca concluída');selectedBuildIndex=0;renderResultNumbers()}catch(error){console.error(error);$('resultEmpty').textContent='Erro no cálculo. Verifique o JSON.';notify('Erro no cálculo')}finally{$('startBtn').disabled=false;setTimeout(()=>$('optimizerProgress').classList.remove('show'),700)}}
+async function runOptimizer(){if($('startBtn').disabled||!swPrepareRun())return;$('startBtn').disabled=true;clearBuilds();$('resultEmpty').textContent='Calculando combinações...';updateProgress(1,'Calculando combinações...');try{if($('simultaneousRunToggle').checked&&selectedMonsterIds.filter(id=>!swIsLocked(id)).length>1){const global=await findGlobalPackagesSmart();if(global.error){$('resultEmpty').textContent=global.error;$('resultStatus').textContent='Ajuste os parâmetros.';notify(global.error);return}simultaneousPackages=global.packages;activeResultMonsterId=Number(selectedMonsterId)||Number(global.ids[0]);if(!resultSortByMonster.has(activeResultMonsterId))resultSortByMonster.set(activeResultMonsterId,{first:$('resultSort').value||'score',second:$('resultSort2').value||'score'});loadResultSortForMonster(activeResultMonsterId);builds=simultaneousPackages.map(item=>item.byMonster[activeResultMonsterId]);selectedBuildIndex=0;updateProgress(100,global.usedMilp?'Busca global concluída · modo EXATO (HiGHS)'+(global.proven?' e provada':''):'Busca global concluída');renderResultNumbers();return}const data=await findBuilds();if(data.error){$('resultEmpty').textContent=data.error;$('resultStatus').textContent='Ajuste os parâmetros.';notify(data.error);return}const manualResults=turnOrderConfig.enabled&&selectedMonsterIds.length>1&&!$('simultaneousRunToggle').checked?data.results.filter(build=>candidatePassesManualTurnOrder(selectedMonsterId,build)):data.results;builds=manualResults;lastBuildMeta=data;if(!builds.length){$('resultEmpty').textContent='Nenhuma combinação atende a todas as metas e filtros.';$('resultStatus').textContent='Nenhum resultado.';return}updateProgress(100,data.complete?'Busca concluída (completa)':'Busca parcial: o tempo acabou');notify(data.complete?'Busca completa':'Busca parcial: aumente a profundidade ou restrinja os filtros');selectedBuildIndex=0;renderResultNumbers()}catch(error){console.error(error);$('resultEmpty').textContent='Erro no cálculo. Verifique o JSON.';notify('Erro no cálculo')}finally{$('startBtn').disabled=false;setTimeout(()=>$('optimizerProgress').classList.remove('show'),700)}}
 $('startBtn').addEventListener('click',runOptimizer);
 
 
 
 function hideInlineRuneInspector(){runeComparisonEntries={before:null,after:null};$('runeInlineInspector')?.classList.add('hidden');if($('runeInlineContent'))$('runeInlineContent').innerHTML=''}
-function renderInlineRuneComparison(){const renderCard=(entry,side)=>{if(!entry)return`<article class="rune-compare-placeholder ${side}">${side==='before'?'Clique em uma runa de Antes':'Clique em uma runa de Após'}</article>`;const rune=entry.rune,prefix=rune.prefix_eff&&rune.prefix_eff[0]?statText(rune.prefix_eff):'',subs=(rune.sec_eff||[]).filter(pair=>pair&&pair[0]).map(pair=>`<span>${statText(pair)}</span>`).join('');return `<article class="rune-compare-card ${side}"><header>${iconHTML(Number(rune.set_id))}<div><small>${entry.area}</small><b>+${rune.upgrade_curr||0} ${setName(rune.set_id)} · ★${rune.class||1}</b></div></header><div class="rune-compare-main"><strong>Slot ${rune.slot_no}</strong><span>${statText(rune.pri_eff)}</span></div><div class="rune-compare-subs">${prefix?`<span>Prefixo: ${prefix}</span>`:''}${subs||'<span>Sem subatributos</span>'}</div></article>`};$('runeInlineContent').innerHTML=renderCard(runeComparisonEntries.before,'before')+renderCard(runeComparisonEntries.after,'after');$('runeInlineInspector').classList.remove('hidden')}
+function renderInlineRuneComparison(){const renderCard=(entry,side)=>{if(!entry)return`<article class="rune-compare-placeholder ${side}">${side==='before'?'Clique em uma runa de Antes':'Clique em uma runa de Após'}</article>`;const rune=entry.rune,prefix=rune.prefix_eff&&rune.prefix_eff[0]?statText(rune.prefix_eff):'',subs=(rune.sec_eff||[]).filter(pair=>pair&&pair[0]).map(pair=>`<span>${statText(pair)}</span>`).join('');return `<article class="rune-compare-card ${side}"><header>${iconHTML(Number(rune.set_id))}<div><small>${entry.area}</small><b>+${rune.upgrade_curr||0} ${setName(rune.set_id)} · ${gameStars(1,Number(rune.upgrade_curr)>=15)}${rune.class||1}</b></div></header><div class="rune-compare-main"><strong>Slot ${rune.slot_no}</strong><span>${statText(rune.pri_eff)}</span></div><div class="rune-compare-subs">${prefix?`<span>Prefixo: ${prefix}</span>`:''}${subs||'<span>Sem subatributos</span>'}</div></article>`};$('runeInlineContent').innerHTML=renderCard(runeComparisonEntries.before,'before')+renderCard(runeComparisonEntries.after,'after');$('runeInlineInspector').classList.remove('hidden')}
 function openInlineRuneInspector(rune,area){if(!rune)return;if(area==='Antes')runeComparisonEntries.before={rune,area};else runeComparisonEntries.after={rune,area};renderInlineRuneComparison()}
 $('runeInlineClose').addEventListener('click',hideInlineRuneInspector);
 ['.before-grid','.after-grid'].forEach(selector=>document.querySelector(selector).addEventListener('click',event=>{const cell=event.target.closest('.rune-slot');if(!cell||!cell.dataset.runeId)return;const list=selector==='.before-grid'?visibleBeforeRunes:visibleAfterRunes,rune=list.find(item=>String(item.rune_id)===String(cell.dataset.runeId));openInlineRuneInspector(rune,selector==='.before-grid'?'Antes':'Após')}));
 function openRuneDetail(rune){if(!rune)return;const dialog=document.querySelector('.build-dialog');dialog.classList.add('rune-detail-dialog');$('buildTitle').textContent=`Runa ${setName(rune.set_id)} · Slot ${rune.slot_no}`;$('buildBody').innerHTML=`<div class="single-rune-detail"><div class="single-rune-head">${iconHTML(Number(rune.set_id))}<div><h3>+${rune.upgrade_curr||0} ${setName(rune.set_id)}</h3><p>Slot ${rune.slot_no} · ${rankLabel(rune)}</p></div></div><div class="single-rune-main">${statText(rune.pri_eff)}</div><div class="single-rune-subs">${(rune.prefix_eff&&rune.prefix_eff[0]?`<div class="single-rune-sub">Prefixo<br><b>${statText(rune.prefix_eff)}</b></div>`:'')}${(rune.sec_eff||[]).filter(pair=>pair&&pair[0]).map(pair=>`<div class="single-rune-sub">${statText(pair)}</div>`).join('')}</div><div class="single-rune-effect">${SET_INFO[rune.set_id]?.pieces||1}-Set · ${SET_EFFECTS[rune.set_id]||'Efeito do conjunto'}</div></div>`;openModal('buildModal')}
 
-function applySelectedBuild(){const build=builds[selectedBuildIndex],unit=currentUnit();if(!build||!unit){notify('Selecione uma build primeiro');return}const runeIds=new Set(build.runes.map(rune=>String(rune.rune_id))),conflictingOwners=[];for(const [ownerId,ownerBuild] of appliedBuildsByMonster)if(Number(ownerId)!==Number(unit.unit_id)&&(ownerBuild?.runes||[]).some(rune=>runeIds.has(String(rune.rune_id))))conflictingOwners.push(Number(ownerId));const blockedOwners=conflictingOwners.filter(ownerId=>appliedLockByMonster.get(ownerId)!==false);if(blockedOwners.length&&!$('includeAppliedLockedRunes').checked){notify('A solução usa runas bloqueadas em outro monstro. Ative “Incluir runas bloqueadas” ou abra o cadeado.');return}for(const ownerId of conflictingOwners){appliedBuildsByMonster.delete(ownerId);appliedLockByMonster.delete(ownerId)}if(turnOrderConfig.enabled&&!candidatePassesManualTurnOrder(unit.unit_id,build)){notify('A build não respeita a ordem de turno configurada.');return}appliedBuildsByMonster.set(Number(unit.unit_id),build);appliedLockByMonster.set(Number(unit.unit_id),true);activePreviewBuild=null;fillSlotGrid('.before-grid',build.runes);fillSlotGrid('.after-grid',[]);updateMonsterUI(unit,build.stats,true);if(simultaneousPackages.length){const reserved=reservedRuneIdsForOthers(null);simultaneousPackages=simultaneousPackages.filter(item=>Object.entries(item.byMonster).every(([id,candidate])=>Number(id)===Number(unit.unit_id)||candidate.runes.every(rune=>!reserved.has(String(rune.rune_id)))))}renderMultiMonsterStrip();closeModal('buildModal');notify(`Build #${selectedBuildIndex+1} aplicada em ${monsterName(unit.unit_master_id)}`);updateAppliedRemoveButton()}$('applyBtn').addEventListener('click',applySelectedBuild);
-$('beforeLockButton').addEventListener('click',()=>{const unit=currentUnit();if(!unit||!appliedBuildsByMonster.has(Number(unit.unit_id)))return;const id=Number(unit.unit_id),locked=appliedLockByMonster.get(id)!==false;appliedLockByMonster.set(id,!locked);updateBeforeLockButton();clearBuilds(!locked?'Runas bloqueadas para outros monstros.':'Runas desbloqueadas e disponíveis para outros monstros.');notify(!locked?'Cadeado fechado':'Cadeado aberto')});$('includeEquippedRunes').addEventListener('change',()=>clearBuilds());$('includeAppliedLockedRunes').addEventListener('change',()=>clearBuilds());
+function applySelectedBuild(){const build=builds[selectedBuildIndex],unit=currentUnit();if(!build||!unit){notify('Selecione uma build primeiro');return}const runeIds=new Set(build.runes.map(rune=>String(rune.rune_id))),conflictingOwners=[];for(const [ownerId,ownerBuild] of appliedBuildsByMonster)if(Number(ownerId)!==Number(unit.unit_id)&&(ownerBuild?.runes||[]).some(rune=>runeIds.has(String(rune.rune_id))))conflictingOwners.push(Number(ownerId));const blockedOwners=conflictingOwners.filter(ownerId=>appliedLockByMonster.get(ownerId)!==false);if(blockedOwners.length){notify(`Esta build usa runas travadas em ${blockedOwners.map(unitNameById).join(', ')}. Busque de novo ou abra o cadeado.`);return}for(const ownerId of conflictingOwners){appliedBuildsByMonster.delete(ownerId);appliedLockByMonster.delete(ownerId)}if(turnOrderConfig.enabled&&!candidatePassesManualTurnOrder(unit.unit_id,build)){notify('A build não respeita a ordem de turno configurada.');return}appliedBuildsByMonster.set(Number(unit.unit_id),build);appliedLockByMonster.set(Number(unit.unit_id),true);swSaveDeckBuild(unit,build);activePreviewBuild=null;fillSlotGrid('.before-grid',build.runes);fillSlotGrid('.after-grid',[]);updateMonsterUI(unit,build.stats,true);if(simultaneousPackages.length){const reserved=reservedRuneIdsForOthers(null);simultaneousPackages=simultaneousPackages.filter(item=>Object.entries(item.byMonster).every(([id,candidate])=>Number(id)===Number(unit.unit_id)||candidate.runes.every(rune=>!reserved.has(String(rune.rune_id)))))}renderMultiMonsterStrip();closeModal('buildModal');notify(`Build #${selectedBuildIndex+1} aplicada em ${monsterName(unit.unit_master_id)}`);updateAppliedRemoveButton()}$('applyBtn').addEventListener('click',applySelectedBuild);
+$('beforeLockButton').addEventListener('click',()=>{const unit=currentUnit();if(!unit||!appliedBuildsByMonster.has(Number(unit.unit_id)))return;const id=Number(unit.unit_id),locked=appliedLockByMonster.get(id)!==false;appliedLockByMonster.set(id,!locked);updateBeforeLockButton();clearBuilds(!locked?'Runas bloqueadas para outros monstros.':'Runas desbloqueadas e disponíveis para outros monstros.');notify(!locked?'Cadeado fechado':'Cadeado aberto')});$('includeEquippedRunes').addEventListener('change',()=>clearBuilds());
 $('removeAppliedBuildBtn').addEventListener('click',()=>{const unit=currentUnit();if(!unit||!appliedBuildsByMonster.has(Number(unit.unit_id)))return;appliedBuildsByMonster.delete(Number(unit.unit_id));appliedLockByMonster.delete(Number(unit.unit_id));clearBuilds('Runas aplicadas removidas.');fillSlotGrid('.before-grid',beforeRunesForUnit(unit));updateMonsterUI(unit,null);renderMultiMonsterStrip();updateAppliedRemoveButton();notify('As runas voltaram a ficar disponíveis.')});
 function catalogFilter(){const q=$('catalogSearch').value.trim().toLowerCase(),loc=$('catalogLocation').value,set=$('catalogSet').value,slot=$('catalogSlot').value,min=Number($('catalogLevel').value);filteredRunes=allRunes.filter(r=>{const unit=currentData?.unit_list?.find(u=>Number(u.unit_id)===Number(r.unitId)),hay=[setName(r.set_id),statText(r.pri_eff),statText(r.prefix_eff),...(r.sec_eff||[]).map(statText),unit?monsterName(unit.unit_master_id):''].join(' ').toLowerCase();return(!q||hay.includes(q))&&(loc==='all'||r.location===loc)&&(set==='all'||String(r.set_id)===set)&&(slot==='all'||String(r.slot_no)===slot)&&Number(r.upgrade_curr||0)>=min});const val=(r,key)=>key==='set'?setName(r.set_id):Number(r[key==='slot'?'slot_no':'upgrade_curr']||0);filteredRunes.sort((a,b)=>{const av=val(a,catalogSort.key),bv=val(b,catalogSort.key),cmp=typeof av==='string'?av.localeCompare(bv):av-bv;return cmp*catalogSort.dir});renderCatalogData()}
 function renderCatalog(){catalogFilter()}
@@ -2554,7 +3172,7 @@ function showRuneModalWindow(rune){
         <div class="rta-rune-modal-grade-row">
           ${badge}
         </div>
-        <div class="rta-rune-modal-top-main"><span class="rta-rune-modal-stars">${'★'.repeat(grade)}</span><span class="rta-rune-modal-title">+${upgrade} ${rtaEsc(setName(setId))} (${slot})</span></div>
+        <div class="rta-rune-modal-top-main"><span class="rta-rune-modal-stars">${gameStars(grade,Number(upgrade)>=15)}</span><span class="rta-rune-modal-title">+${upgrade} ${rtaEsc(setName(setId))} (${slot})</span></div>
       </div>
       <div class="rta-rune-modal-body-row">
         <div class="rta-rune-modal-icon-wrap">
@@ -2821,7 +3439,7 @@ function rtaRenderViewer(){updateRtaUnitLockBtn();if(typeof closeRuneModal === "
       const image = portrait.querySelector('img');
       if(image){image.onload=()=>{const fallback=portrait.querySelector('.rta-portrait-fallback');if(fallback)fallback.style.display='none'};image.onerror=()=>{image.remove()}}
     }
-  }$('rtaMonsterName').textContent=`Lv.${unit.unit_level||1} ${monsterName(unit.unit_master_id)}`;$('rtaElement').innerHTML=elementIconHTML(unit);$('rtaPoolPosition').textContent=`Favorito ${Number(unit.rta_favorite_order||rtaViewerIndex+1)} de ${rtaViewerUnits.length} · grupo ${Number(unit.rta_favorite_group||1)}`;$('rtaStars').textContent='★'.repeat(Math.max(1,Number(unit.class)||1));$('rtaStars').className=`rta-stars ${second?'second-awakened':awakened?'awakened':''}`;
+  }$('rtaMonsterName').textContent=`Lv.${unit.unit_level||1} ${monsterName(unit.unit_master_id)}`;$('rtaElement').innerHTML=elementIconHTML(unit);$('rtaPoolPosition').textContent=`Favorito ${Number(unit.rta_favorite_order||rtaViewerIndex+1)} de ${rtaViewerUnits.length} · grupo ${Number(unit.rta_favorite_group||1)}`;$('rtaStars').innerHTML=gameStars(Math.max(1,Number(unit.class)||1));$('rtaStars').className=`rta-stars ${second?'second-awakened':awakened?'awakened':''}`;
   const skills=unit.skills||[],skillsBox=$('rtaMonsterSkills');
   if(skillsBox){
     if(skills.length){
@@ -2870,7 +3488,7 @@ function rtaRenderViewer(){updateRtaUnitLockBtn();if(typeof closeRuneModal === "
   // Click em qualquer stat alterna entre Base+Runas / Total
   const definitions=[['hp','HP'],['atk','ATQ'],['def','DEF'],['spd','VEL'],['cr','Taxa Crít.'],['cd','Dano Crít.'],['res','RES'],['acc','Precisão']],pct=new Set(['cr','cd','res','acc']);$('rtaStats').innerHTML=definitions.map(([key,label])=>{const shown=rtaViewerBaseMode?stats.base[key]:stats.total[key],suffix=pct.has(key)?'%':'',totalBonus=Number(stats.runeBonus[key]||0)+Number(stats.artifactBonus[key]||0)+Number(stats.relicBonus[key]||0),runeVal=Number(stats.runeBonus[key]||0),artVal=Number(stats.artifactBonus[key]||0),relVal=Number(stats.relicBonus[key]||0),modeLabel=rtaViewerBaseMode?'Base + Runas':'Total (Base + Runas + Artefatos + Relíquias)',title=`MODO ATUAL: ${modeLabel}\nClique para alternar.\n\nTOTAL: ${totalBonus>=0?'+':''}${totalBonus}${suffix}\nRunas: ${runeVal>=0?'+':''}${runeVal}${suffix} · Artefatos: ${artVal>=0?'+':''}${artVal}${suffix} · Relíquias: ${relVal>=0?'+':''}${relVal}${suffix}`;return `<div class="rta-stat rta-stat-clickable" data-stat-key="${key}"><span class="rta-stat-label">${label}</span><span class="rta-stat-value">${Number(shown).toLocaleString('pt-BR')}${suffix}</span><span class="rta-stat-bonus">${rtaViewerBaseMode&&totalBonus?`${totalBonus>=0?'+':''}${Number(totalBonus).toLocaleString('pt-BR')}${suffix}`:''}</span></div>`}).join('');
   $('rtaStatsModeHint').textContent=rtaViewerBaseMode?'Base + Runas (clique em qualquer status para ver Total)':'TOTAL (Base + Runas + Artefatos + Relíquias) — clique em qualquer status para voltar';
-  const bySlot=new Map((unit.runes||[]).map(rune=>[Number(rune.slot_no),rune])),visual=[6,1,2,5,4,3];$('rtaRuneGrid').innerHTML=visual.map(slot=>{const rune=bySlot.get(slot);return rune?`<button class="rta-rune-cell" data-rune-id="${rtaEsc(rune.rune_id)}" type="button" title="Slot ${slot} · ${rtaEsc(setName(rune.set_id))} · ${rtaEsc(statText(rune.pri_eff))}">${iconHTML(Number(rune.set_id),'')}<span class="rta-rune-slot">S${slot}</span><span class="rta-rune-grade">★${Number(rune.class)>10?Number(rune.class)-10:(Number(rune.class)||1)}</span><span class="rta-rune-up">+${Number(rune.upgrade_curr)||0}</span><span class="rta-rune-set">${rtaEsc(setName(rune.set_id))}</span></button>`:`<div class="rta-rune-cell"><span class="rta-rune-slot">S${slot}</span></div>`}).join('');$('rtaCompletedSets').innerHTML=completedSetIds(unit.runes||[]).map(id=>iconHTML(id,'')).join('');rtaRenderEquipmentSide(unit);rtaRenderPool(true);const activeButton=$('rtaPoolList').querySelector('.rta-pool-unit.active');activeButton?.scrollIntoView({block:'nearest'})}
+  const bySlot=new Map((unit.runes||[]).map(rune=>[Number(rune.slot_no),rune])),visual=[6,1,2,5,4,3];$('rtaRuneGrid').innerHTML=visual.map(slot=>{const rune=bySlot.get(slot);return rune?`<button class="rta-rune-cell" data-rune-id="${rtaEsc(rune.rune_id)}" type="button" title="Slot ${slot} · ${rtaEsc(setName(rune.set_id))} · ${rtaEsc(statText(rune.pri_eff))}">${iconHTML(Number(rune.set_id),'')}<span class="rta-rune-slot">S${slot}</span><span class="rta-rune-grade">${gameStars(1,Number(rune.upgrade_curr)>=15)}${Number(rune.class)>10?Number(rune.class)-10:(Number(rune.class)||1)}</span><span class="rta-rune-up">+${Number(rune.upgrade_curr)||0}</span><span class="rta-rune-set">${rtaEsc(setName(rune.set_id))}</span></button>`:`<div class="rta-rune-cell"><span class="rta-rune-slot">S${slot}</span></div>`}).join('');$('rtaCompletedSets').innerHTML=completedSetIds(unit.runes||[]).map(id=>iconHTML(id,'')).join('');rtaRenderEquipmentSide(unit);rtaRenderPool(true);const activeButton=$('rtaPoolList').querySelector('.rta-pool-unit.active');activeButton?.scrollIntoView({block:'nearest'})}
 function openRtaBuilds(){rtaViewerUnits=rtaMaterializePool();if(!rtaViewerUnits.length){notify('Importe o JSON RTA de favoritos ou um JSON completo com favorite_unit_list');return}const incomplete=rtaViewerUnits.filter(unit=>(unit.runes||[]).length!==6||(unit.artifacts||[]).length!==2);if(incomplete.length)notify(`${incomplete.length} favorito(s) com build RTA incompleta`);rtaViewerIndex=0;rtaViewerBaseMode=true;rtaViewerSearch='';rtaGearTab='overview';rtaPoolSort='rta';$('rtaPoolSearch').value='';const sortSel=$('rtaPoolSort');if(sortSel)sortSel.value='rta';rtaRenderViewer();openModal('rtaBuildsModal')}
 /* Builds RTA removido da toolbar (Conteudos cobre) */$('rtaPrevBtn').addEventListener('click',()=>rtaSelectIndex(rtaViewerIndex-1));$('rtaNextBtn').addEventListener('click',()=>rtaSelectIndex(rtaViewerIndex+1));$('rtaStats').addEventListener('click',()=>{rtaViewerBaseMode=!rtaViewerBaseMode;updateRtaStatsDisplayOnly()});$('rtaArtifactSummary').addEventListener('click',()=>{const panel=$('rtaSideEquipment');panel.classList.add('flash');setTimeout(()=>panel.classList.remove('flash'),450)});$('rtaPoolSearch').addEventListener('input',event=>{rtaViewerSearch=event.target.value;rtaRenderPool(false)});$('rtaPoolSort').addEventListener('change',event=>{rtaPoolSort=event.target.value;rtaRenderPool()});$('rtaPoolList').addEventListener('click',event=>{const button=event.target.closest('[data-rta-index]');if(button)rtaSelectIndex(Number(button.dataset.rtaIndex))});$('rtaRuneGrid').addEventListener('click',event=>{const button=event.target.closest('[data-rune-id]');if(button){document.querySelectorAll('.rta-rune-cell').forEach(cell=>cell.classList.toggle('selected',cell===button));try{rtaShowRune(button.dataset.runeId)}catch(e){console.warn('rtaShowRune erro:',e.message)}openRuneModal(button.dataset.runeId)}});addEventListener('keydown',event=>{if(!$('rtaBuildsModal').classList.contains('open')||event.target.matches('input,select,textarea'))return;if(event.key==='ArrowLeft'){event.preventDefault();rtaSelectIndex(rtaViewerIndex-1)}else if(event.key==='ArrowRight'){event.preventDefault();rtaSelectIndex(rtaViewerIndex+1)}});
 
@@ -3484,7 +4102,7 @@ window.SW_LEADER_ICON_BY_MASTER={"14034":"leader_skill_HP_Guild.png","20512":"le
     addDeck(group,label||`Preset #${d.deck_seq||group.decks.length+1}`,units);
   }
   const TYPE_ROUTE={
-    1:['arena','⚔️ Arena · Ataque'],2:['guild','⚔️ GvG · Ataque'],22:['guild','⚔️ Cerco · Ataque'],3:['pom','🌋 Assalto ao Portal · Raid'],
+    1:['arena','⚔️ Arena · Ataque'],2:['guild','⚔️ GvG · Ataque'],22:['guild','⚔️ Siege · Ataque'],3:['pom','🌋 Assalto ao Portal · Raid'],
     4:['guild','🐺 Subjugação · Água'],7:['guild','🐺 Subjugação · Fogo'],8:['guild','🐺 Subjugação · Vento'],5:['guild','🌀 Labirinto'],9:['guild','🌀 Labirinto'],10:['guild','🌀 Labirinto'],11:['guild','🌀 Labirinto · Chefe'],26:['guild','🌀 Labirinto'],
     6:['toa','🗼 Torre da Ascensão'],15:['toa','💡 Torre de Luz'],17:['toa','🌤️ Torre Celestial'],24:['cairos','⛰️ Cairos'],19:['pom','🦁 Besta/Rift'],20:['pom','🏰 Raid'],23:['chaos','🕯️ Templo do Caos'],25:['dim','🧚 Dimensão'],27:['dim','🔮 Assalto da Dimensão']
   };
@@ -3514,6 +4132,7 @@ window.SW_LEADER_ICON_BY_MASTER={"14034":"leader_skill_HP_Guild.png","20512":"le
     return TYPE_ROUTE[type]||['other',`Tipo ${type||'?'} · Presets`];
   }
   function applyImportedJsonToSite(D){
+    window.swUltimaConta=D;
     const tiles=cloneTiles(), by=tileById(tiles), indexes=buildIndexes(D||{});
     window.SW_RUNE_D={}; window.SW_REL_D=window.SW_REL_D||{};
     // Conta: todos os monstros sempre aparecem a partir do JSON importado.
@@ -3534,15 +4153,16 @@ window.SW_LEADER_ICON_BY_MASTER={"14034":"leader_skill_HP_Guild.png","20512":"le
     // Arena defesas.
     if(D.defense_deck_info)addDeckObject(ensureGroup(by.arena,'🛡️ Arena · Defesa Normal'),D,indexes,D.defense_deck_info,'Arena · Defesa Normal');
     if(D.server_arena_defense_deck_info)addDeckObject(ensureGroup(by.arena,'🛡️ Arena · Defesa Especial'),D,indexes,D.server_arena_defense_deck_info,'Arena · Defesa Especial');
-    // Cerco defesas.
-    const ge=D.guildsiege_defense_deck_equip_list||{};(D.guildsiege_defense_deck_unit_list||[]).forEach((dk,i)=>addDeckObject(ensureGroup(by.guild,'🛡️ Cerco · Defesas'),D,indexes,{unit_id_list:dk.unit_id_list||[],equip:(ge[String(dk.deck_id)]||{}).equip||[]},`Cerco · Defesa #${i+1}`));
+    // Siege defesas.
+    const ge=D.guildsiege_defense_deck_equip_list||{};(D.guildsiege_defense_deck_unit_list||[]).forEach((dk,i)=>addDeckObject(ensureGroup(by.guild,'🛡️ Siege · Defesas'),D,indexes,{unit_id_list:dk.unit_id_list||[],equip:(ge[String(dk.deck_id)]||{}).equip||[]},`Siege · Defesa #${i+1}`));
     // Raid deck atual.
     if(D.raid_deck&&Array.isArray(D.raid_deck.unit_id_list))addDeckObject(ensureGroup(by.pom,'🏰 Raid · deck atual'),D,indexes,D.raid_deck,'Raid · deck carregado no jogo');
     // Presets genéricos por deck_type vindos do JSON.
     (D.deck_list||[]).forEach(d=>{const route=routeForDeck(d),tile=by[route[0]]||by.other,g=ensureGroup(tile,route[1]);addDeckObject(g,D,indexes,d,`${route[1].replace(/^[^A-Za-zÀ-ÿ0-9#]+/,'')} #${d.deck_seq||g.decks.length+1}`)});
+    try{window.swInjectTeams&&window.swInjectTeams((tile,label)=>{if(by[tile])ensureGroup(by[tile],label).keep=true},(tile,label,team,mine,equip)=>{if(!by[tile])return;const g=ensureGroup(by[tile],label),antes=g.decks.length;addDeckObject(g,D,indexes,{unit_id_list:team,equip},`Meu time #${mine.index+1}`);if(g.decks.length>antes)g.decks[g.decks.length-1].mine=mine})}catch(e){console.warn('times:',e)}
     // Remove grupos vazios, mas deixa um aviso onde não houver dados.
     for(const t of tiles){
-      t.groups=t.groups.filter(g=>g.decks.length);
+      t.groups=t.groups.filter(g=>g.decks.length||g.keep);
       if(!t.groups.length)t.groups=[{label:`${t.name} · sem dados neste JSON`,decks:[]}];
       const decks=t.groups.reduce((n,g)=>n+g.decks.length,0), units=t.groups.reduce((n,g)=>n+g.decks.reduce((m,d)=>m+(d.units||[]).length,0),0);
       t.sub=decks?`${decks} decks · ${units} slots de monstros`:'sem dados no JSON';
@@ -3552,6 +4172,8 @@ window.SW_LEADER_ICON_BY_MASTER={"14034":"leader_skill_HP_Guild.png","20512":"le
     try{renderRail();renderPanel()}catch(e){console.warn('render dinâmico:',e)}
   }
   window.swTunelabApplyImportedJsonToSite=applyImportedJsonToSite;
+  // Remonta os decks mantendo a aba e o grupo abertos.
+  window.swRebuildContents=()=>{const data=window.swUltimaConta;if(!data)return;const tile=sel,groups={...grpSel};applyImportedJsonToSite(data);sel=tile;grpSel=groups;renderRail();renderPanel()};
   window.swTunelabResetSiteData=setEmptySiteData;
   window.addEventListener('sw-tunelab-json-loaded',event=>{try{applyImportedJsonToSite(event.detail||window.swTunelabCurrentData)}catch(e){console.error('conteúdos via evento:',e)}});
   setEmptySiteData();
@@ -3981,4 +4603,14 @@ $('summonCloseBtn').addEventListener('click',()=>$('summonFrame').classList.remo
 })();
 </script>
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a46535847dbf7a2f',t:'MTc5MTI5NTQwMQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a46535847dbf7a2f',t:'MTc5MTI5NTQwMQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>
+/* v11: depois de desenhar o painel de Conteúdos, acrescenta times e exclusões. */
+(function(){
+  if(typeof renderPanel!=='function')return;
+  var draw=renderPanel;
+  renderPanel=function(){
+    draw.apply(this,arguments);
+    try{var tile=DATA.tiles.find(function(x){return x.id===sel});var group=tile.groups[Math.min(grpSel[sel]||0,tile.groups.length-1)];window.swDecoratePanel&&window.swDecoratePanel(sel,group,panel)}catch(e){console.warn('times:',e)}
+  };
+})();
+</script></body></html>
