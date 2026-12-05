@@ -2098,10 +2098,30 @@ async function swSyncForget(){
   await swSyncStore('readwrite',store=>store.delete('pasta')).catch(()=>{});
   swSyncLabel();notify('Importação automática desligada');
 }
+// ===== v18: no celular, a conta vem da cópia que o plugin do SWEX sobe para o GitHub =====
+const SW_CLOUD_URL='https://raw.githubusercontent.com/Furlaneto1995/SW-TuneLab/nuvem/conta.json';
+async function swCloudLoad(){
+  const button=$('swexSyncBtn');if(button.disabled)return;
+  button.disabled=true;button.textContent='☁️ Baixando…';
+  try{
+    const response=await fetch(`${SW_CLOUD_URL}?t=${Date.now()}`,{cache:'no-store'});
+    if(!response.ok)throw new Error(response.status===404?'Ainda não há conta na nuvem':`A nuvem respondeu ${response.status}`);
+    const data=await response.json();
+    if(!Array.isArray(data.unit_list))throw new Error('O arquivo da nuvem não é uma conta');
+    loadData(data,false);
+    await saveCachedAccountData(data);saveAccountSnapshot(data,'Nuvem');
+    const when=data.enviado_em?` · enviada em ${new Date(data.enviado_em).toLocaleString('pt-BR')}`:'';
+    setTimeout(()=>notify(`Conta carregada da nuvem${when}`),80);
+  }catch(error){console.warn('nuvem:',error);notify(error.message==='Failed to fetch'?'Sem conexão com a nuvem':error.message)}
+  finally{button.disabled=false;button.textContent='☁️ Carregar JSON da nuvem'}
+}
 async function swSyncStart(){
   const button=$('swexSyncBtn');if(!button)return;
-  // Celular e navegadores sem acesso a pastas ficam só com "Importar JSON".
-  if(!window.showDirectoryPicker){button.hidden=true;return}
+  // Celular (e navegador sem acesso a pastas): carrega da nuvem em vez de ler a pasta.
+  if(/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||!window.showDirectoryPicker){
+    button.textContent='☁️ Carregar JSON da nuvem';button.title='Baixa a última conta enviada pelo SWEX do computador';
+    button.addEventListener('click',swCloudLoad);$('swexSyncOff').hidden=true;return;
+  }
   button.addEventListener('click',swSyncClick);$('swexSyncOff')?.addEventListener('click',swSyncForget);
   const saved=await swSyncStore('readonly',store=>store.get('pasta')).catch(()=>null);
   if(saved?.dir)Object.assign(swSync,{dir:saved.dir,account:saved.account||'',stamp:saved.stamp||0});
