@@ -5049,4 +5049,55 @@ html.mobile-layout .collection-dialog .picker-footer{padding:5px 6px!important;g
 html.mobile-layout .collection-dialog .picker-footer .picker-info{font-size:11px;flex:1 1 100%}
 html.mobile-layout .collection-dialog .picker-footer button{height:36px}
 html.mobile-layout .collection-dialog .collection-monster-tabs:not(.hidden){flex:none;padding:2px 4px}
+
+/* ===== v20: textos cortados, sobrepostos e janelas fora do centro ===== */
+/* Computador e celular */
+.capacity-top-row .capacity-all-runes-note{display:block!important;align-content:center;text-align:center}
+.bar-fill{display:block}
+.catalog-rune-icon{vertical-align:middle}
+.account-status{white-space:normal!important;overflow:visible!important;height:auto!important}
+
+/* Só computador */
+html:not(.mobile-layout) #countersModal .ctr-dialog{left:50%!important;top:50%!important;translate:-50% -50%;max-height:96vh}
+html:not(.mobile-layout) .catalog-toolbar{display:flex;flex-wrap:wrap}
+html:not(.mobile-layout) .catalog-toolbar select{flex:1 1 170px;width:auto}
+html:not(.mobile-layout) .catalog-toolbar input{flex:2 1 260px;width:auto}
+html:not(.mobile-layout) .catalog-toolbar button{flex:0 0 auto}
+html:not(.mobile-layout) .catalog-toolbar select:last-of-type{flex:0 0 190px}
+html:not(.mobile-layout) .catalog-toolbar select:last-of-type+button{margin-left:auto}
+html:not(.mobile-layout) .turn-order-dialog{display:flex;flex-direction:column;top:36px;height:598px}
+html:not(.mobile-layout) .turn-order-body{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
+html:not(.mobile-layout) .turn-order-body>*{flex:0 0 auto}
+html:not(.mobile-layout) .turn-order-body>.turn-order-list{flex:1 1 0;height:auto;min-height:0}
+
+/* Só celular */
+html.mobile-layout .panel:has(.ctr-open-btn) .ddwrap{margin-right:106px}
+html.mobile-layout .sw-share-box{height:auto!important;max-height:94%}
+html.mobile-layout .sw-share-view{flex:0 1 auto}
+html.mobile-layout .sw-share-box button{min-width:0;padding-left:6px!important;padding-right:6px!important;font-size:13px!important;line-height:1.15}
+html.mobile-layout .monster-tools .multi-run-toggle{justify-content:center}
+html.mobile-layout .multi-run-toggle input{flex:0 0 16px;width:16px!important;height:16px;margin:0}
+html.mobile-layout .multi-run-toggle span{flex:0 0 auto}
+html.mobile-layout .chart-pane{grid-template-columns:1fr!important;grid-auto-rows:max-content;height:auto!important;max-height:none!important;overflow:visible!important}
+html.mobile-layout .chart-card{height:auto!important;max-height:none!important;overflow:visible!important}
+html.mobile-layout .result-number-grid{grid-auto-rows:46px}
+html.mobile-layout .result-number{height:46px}
+html.mobile-layout .acct-hist-info b,html.mobile-layout .acct-hist-info span{white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
+html.mobile-layout .adm-t th,html.mobile-layout .adm-t td{padding-left:3px;padding-right:3px}
+html.mobile-layout .adm-t th:first-child,html.mobile-layout .adm-t td.n{width:34px}
+html.mobile-layout .adm-t th:nth-child(2),html.mobile-layout .adm-t td:nth-child(2){width:20%}
+html.mobile-layout .adm-t th:nth-child(3),html.mobile-layout .adm-t td:nth-child(3){width:30%}
+html.mobile-layout .adm-t th:nth-child(4),html.mobile-layout .adm-t td:nth-child(4){width:19%}
+html.mobile-layout .adm-t th:nth-child(5),html.mobile-layout .adm-t td:nth-child(5){width:17%}
+html.mobile-layout .capacity-config,html.mobile-layout .capacity-config>*,html.mobile-layout .capacity-config>*>div:has(.capacity-metrics),html.mobile-layout .capacity-metrics{height:auto!important;max-height:none!important;overflow:visible!important}
+html.mobile-layout .capacity-sort-bar{grid-template-columns:repeat(8,minmax(0,1fr))!important;padding:0 6px!important}
+html.mobile-layout .capacity-sort-spacer{grid-column:1/-1}
+html.mobile-layout #admName{white-space:normal!important;overflow:visible!important}
+html.mobile-layout #propertyModal .property-slot-tabs{grid-template-columns:repeat(3,minmax(0,1fr))!important;padding-left:8px!important;padding-right:8px!important;gap:6px}
+html.mobile-layout #propertyModal .property-slot-card{display:flex!important;flex-direction:column;justify-content:center;align-items:center;height:auto!important;min-height:64px;gap:3px}
+html.mobile-layout #propertyModal .property-slot-card strong{display:block;height:auto!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.15;font-size:11px!important}
+html.mobile-layout #propertyModal .property-slot-card span{position:static!important;line-height:1.15}
+html.mobile-layout .capacity-results:has(.cap-table-wrap){height:auto!important;max-height:none!important;flex:none!important;grid-auto-rows:max-content}
+html.mobile-layout .cap-table-wrap{height:auto!important;max-height:70vh!important;overflow:auto!important}
+html.mobile-layout .capacity-sort-bar .capacity-sort-btn{height:26px;font-size:8px;padding:0;white-space:normal;line-height:1.05}
 </style></body></html>
