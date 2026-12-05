@@ -1259,6 +1259,8 @@ body{touch-action:manipulation}
 .sw-share-box{width:96%!important;height:94%!important}
 .sw-share-view{flex:1;overflow:auto;background:#0d0906;border:1px solid #5c3d1d;border-radius:6px}
 .sw-share-view img{display:block;width:100%;height:auto}
+/* ===== v17 ===== */
+.detail-dialog .account-actions button[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -1319,7 +1321,7 @@ body{touch-action:manipulation}
     </select>
   </div>
 
-  <div class="account-block"><h3 class="detail-subtitle">Dados da Conta</h3><div class="account-actions"><button class="mini-game-btn" id="importJsonBtn" type="button">Importar JSON</button><button class="mini-game-btn" id="historyBtn" type="button" title="Snapshots salvos da conta (histórico automático)">💾 Histórico</button><button class="mini-game-btn" id="contentsBtn" type="button" title="Conteúdos do jogo (RTA/Arena/Siege/Raid/presets) e cadeados de runas">🎮 Conteúdos</button><button class="mini-game-btn" id="catalogBtn" type="button">Catálogo</button><button class="mini-game-btn" id="clearDataBtn" type="button">Limpar dados</button><button class="mini-game-btn" id="openSummonBtn" type="button" title="Abrir o simulador de evocação">🔮 Evocação</button><button class="mini-game-btn" id="openAddmgBtn" type="button" title="Otimizar artefatos para dano adicional">⚔️ Dano Adicional</button></div><div class="account-status" id="accountStatus">Nenhum JSON importado.</div></div>
+  <div class="account-block"><h3 class="detail-subtitle">Dados da Conta</h3><div class="account-actions"><button class="mini-game-btn" id="importJsonBtn" type="button">Importar JSON</button><button class="mini-game-btn" id="historyBtn" type="button" title="Snapshots salvos da conta (histórico automático)">💾 Histórico</button><button class="mini-game-btn" id="contentsBtn" type="button" title="Conteúdos do jogo (RTA/Arena/Siege/Raid/presets) e cadeados de runas">🎮 Conteúdos</button><button class="mini-game-btn" id="catalogBtn" type="button">Catálogo</button><button class="mini-game-btn" id="clearDataBtn" type="button">Limpar dados</button><button class="mini-game-btn" id="openSummonBtn" type="button" title="Abrir o simulador de evocação">🔮 Evocação</button><button class="mini-game-btn" id="openAddmgBtn" type="button" title="Otimizar artefatos para dano adicional">⚔️ Dano Adicional</button><button class="mini-game-btn" id="swexSyncBtn" type="button">🔄 Ligar pasta do SWEX</button><button class="mini-game-btn" id="swexSyncOff" type="button" hidden>Desligar automático</button></div><div class="account-status" id="accountStatus">Nenhum JSON importado.</div></div>
   <div class="detail-divider" style="margin-top:8px"></div><button class="gold-btn detail-ok" id="detailOk" type="button">OK</button>
 </div></div></section>
 <input class="hidden" id="fileInput" type="file" accept=".json,application/json">
@@ -1445,7 +1447,7 @@ let currentData=null,allRunes=[],filteredRunes=[],selectedMonsterId=null,selecte
 const stage=$('stage'),game=$('game');
 let mobileZoom=1;
 function isMobileView(){return innerWidth<900||innerHeight<420}
-function fit(){const mob=isMobileView();document.documentElement.classList.toggle('mobile-layout',mob);let scale=Math.min(innerWidth/BASE_W,innerHeight/BASE_H);if(mob)scale=Math.max(innerWidth/BASE_W,0.25)*mobileZoom;stage.style.width=BASE_W*scale+'px';stage.style.height=BASE_H*scale+'px';game.style.transform=`scale(${scale})`;const zl=document.getElementById('mobileZoomLabel');if(zl)zl.textContent=Math.round(mobileZoom*100)+'%'}addEventListener('resize',fit);fit();
+function fit(){const mob=isMobileView();document.documentElement.classList.toggle('mobile-layout',mob);if(mob){stage.style.width='';stage.style.height='';game.style.transform='';document.documentElement.style.setProperty('--sw-mob',String(Math.min(1,(innerWidth-34)/560)));return}let scale=Math.min(innerWidth/BASE_W,innerHeight/BASE_H);if(mob)scale=Math.max(innerWidth/BASE_W,0.25)*mobileZoom;stage.style.width=BASE_W*scale+'px';stage.style.height=BASE_H*scale+'px';game.style.transform=`scale(${scale})`;const zl=document.getElementById('mobileZoomLabel');if(zl)zl.textContent=Math.round(mobileZoom*100)+'%'}addEventListener('resize',fit);fit();
 try{const zc=document.getElementById('mobileZoomCtl');if(zc){zc.querySelector('[data-z="+"]').onclick=()=>{mobileZoom=Math.min(3,mobileZoom+0.5);fit()};zc.querySelector('[data-z="-"]').onclick=()=>{mobileZoom=Math.max(1,mobileZoom-0.5);fit()}}const lt=document.getElementById('mobileLandTip');if(lt){const xb=lt.querySelector('button');if(xb)xb.onclick=()=>lt.remove()}}catch(e){}
 let toastTimer;(function(){const native=Element.prototype.scrollIntoView;Element.prototype.scrollIntoView=function(opts){try{const o=opts||{};if(String(o.block||'start')==='nearest'&&o.behavior!=='smooth'&&o.behavior!=='instant'){let n=this.parentElement;while(n&&n!==document.body){const cs=getComputedStyle(n);if((/(auto|scroll|overlay)/.test(cs.overflowY)||/(auto|scroll|overlay)/.test(cs.overflowX))&&(n.scrollHeight>n.clientHeight+1||n.scrollWidth>n.clientWidth+1))break;n=n.parentElement}if(n&&n!==document.body){const r=this.getBoundingClientRect(),c=n.getBoundingClientRect();if(r.top<c.top)n.scrollTop+=r.top-c.top;else if(r.bottom>c.bottom)n.scrollTop+=r.bottom-c.bottom;if(r.left<c.left)n.scrollLeft+=r.left-c.left;else if(r.right>c.right)n.scrollLeft+=r.right-c.right;return}}}catch(e){}return native.call(this,opts||{})}})();
 function notify(text){const el=$('toast');el.textContent=text;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2100)}
@@ -1793,6 +1795,7 @@ function swOptimizeDeck(tile,label,unitIds,mine){
   turnOrderConfig.order=[...ids];
   selectedMonsterIds=[...ids];multiMonsterMode=true;swContext=kind?{kind,ids}:null;
   selectMonster(ids[0],false,true);renderMultiMonsterStrip();
+  if(mine)window.swRebuildContents();
   const together=$('simultaneousRunToggle');
   if(ids.length>1){together.checked=true;together.dispatchEvent(new Event('change'))}
   recomputeContentReserves();swUpdateExcludeLabel();
@@ -1910,13 +1913,24 @@ window.swDecoratePanel=function(tile,group,panel){
 // ===== v15: runas gravadas nos decks criados e foto para compartilhar =====
 function swEntry(key,team){return `${key}#${[...team].map(Number).sort((a,b)=>a-b).join('-')}`}
 function swRunesByIds(ids){const byId=new Map(allRunes.map(rune=>[String(rune.rune_id),rune]));return(ids||[]).map(id=>byId.get(String(id))).filter(Boolean).sort((a,b)=>Number(a.slot_no)-Number(b.slot_no))}
-// Chamada ao clicar em "Aplicar": grava a montagem no deck de onde o time veio.
-function swSaveDeckBuild(unit,build){
-  const active=swReturnActive(),id=Number(unit.unit_id);
-  if(!active?.mine||!active.ids.includes(id))return;
-  const saved=swRead('montagens',{}),entry=active.mine.entry;
+// Decks que recebem a montagem: o que foi aberto por "Otimizar" ou, se os monstros foram
+// escolhidos na tela principal, os times criados com exatamente esses monstros.
+function swTargetEntries(unitId){
+  const active=swReturnActive();
+  if(active?.mine)return active.ids.includes(unitId)?[active.mine.entry]:[];
+  const selected=selectedMonsterIds.map(Number).sort((a,b)=>a-b).join('-');
+  return Object.entries(swTeams()).flatMap(([key,teams])=>teams.map(team=>swEntry(key,team))).filter(entry=>entry.endsWith(`#${selected}`)&&selectedMonsterIds.map(Number).includes(unitId));
+}
+function swStoreBuild(entry,unitId,build){
+  const saved=swRead('montagens',{});
   const stats=Object.fromEntries(['hp','atk','def','spd','cr','cd','res','acc'].map(key=>[key,[Number(build.stats?.[key]||0),Number(build.stats?.additional?.[key]||0)]]));
-  swWrite('montagens',{...saved,[entry]:{...(saved[entry]||{}),[id]:{runes:build.runes.map(rune=>String(rune.rune_id)),stats}}});
+  swWrite('montagens',{...saved,[entry]:{...(saved[entry]||{}),[unitId]:{runes:build.runes.map(rune=>String(rune.rune_id)),stats}}});
+}
+// Chamada ao clicar em "Aplicar".
+function swSaveDeckBuild(unit,build){
+  const id=Number(unit.unit_id),entries=swTargetEntries(id);
+  if(!entries.length)return;
+  entries.forEach(entry=>swStoreBuild(entry,id,build));
   window.swRebuildContents();
   setTimeout(()=>notify(`Runas de ${unitNameById(id)} gravadas no deck`),60);
 }
@@ -1930,6 +1944,10 @@ function swForgetDeckBuild(unitId){
 $('removeAppliedBuildBtn')?.addEventListener('click',()=>swForgetDeckBuild(Number(selectedMonsterId)),true);
 // Ao otimizar o deck de novo, as runas gravadas voltam como builds travadas.
 function swRestoreDeckBuilds(entry,ids){
+  // Builds já aplicadas e travadas antes de abrir o deck também são gravadas nele.
+  for(const id of ids){
+    if(swIsLocked(id)&&!swRead('montagens',{})[entry]?.[id])swStoreBuild(entry,id,appliedBuildsByMonster.get(id));
+  }
   const saved=swRead('montagens',{})[entry]||{};let restored=0;
   for(const id of ids){
     const unit=swUnit(id),runes=swRunesByIds(saved[id]?.runes);
@@ -2010,6 +2028,89 @@ async function swShareDeck(label,deck){
   if(navigator.canShare?.({files:[file]}))actions.append(swButton('gold-btn','Enviar…',()=>navigator.share({files:[file]}).catch(()=>{})));
   box.append(swNode('b','sw-picker-title','Compartilhar deck'),view,actions);layer.append(box);dialog.append(layer);
 }
+// ===== v17: importação automática do JSON que o SWEX grava na pasta =====
+// Só leitura e só neste computador: o arquivo não é enviado para lugar nenhum.
+const SW_SYNC_FILE=/^([^-]+)-(\d{5,})\.json$/i;
+const swSync={dir:null,account:'',stamp:0,pending:false,busy:false};
+function swSyncStore(mode,run){
+  return new Promise((resolve,reject)=>{
+    const open=indexedDB.open('sw-tunelab-sync',1);
+    open.onupgradeneeded=()=>open.result.createObjectStore('config');
+    open.onerror=()=>reject(open.error);
+    open.onsuccess=()=>{const db=open.result,tx=db.transaction('config',mode),request=run(tx.objectStore('config'));tx.oncomplete=()=>{db.close();resolve(request?.result)};tx.onerror=()=>{db.close();reject(tx.error)}};
+  });
+}
+const swSyncSave=()=>swSyncStore('readwrite',store=>store.put({dir:swSync.dir,account:swSync.account,stamp:swSync.stamp},'pasta')).catch(error=>console.warn('sync:',error));
+function swSyncLabel(text){
+  const button=$('swexSyncBtn'),off=$('swexSyncOff');if(!button)return;
+  button.textContent=text||(swSync.dir?'🔄 Atualizar do SWEX':'🔄 Ligar pasta do SWEX');
+  button.title=swSync.dir?`Lendo "${swSync.account||'conta'}" da pasta ${swSync.dir.name}`:'Escolha a pasta onde o SWEX grava o JSON; depois ele é importado sozinho';
+  if(off)off.hidden=!swSync.dir;
+}
+// Arquivo de perfil mais novo da conta: "Nome-123456.json" ou "Nome.json".
+async function swSyncFind(){
+  const wanted=swSync.account.toLowerCase();let best=null;
+  for await(const entry of swSync.dir.values()){
+    if(entry.kind!=='file')continue;
+    const match=entry.name.match(SW_SYNC_FILE),plain=entry.name.toLowerCase()===`${wanted}.json`;
+    if(!plain&&!match)continue;
+    if(wanted&&!plain&&match[1].toLowerCase()!==wanted)continue;
+    const file=await entry.getFile();
+    if(!best||file.lastModified>best.lastModified)best=file;
+  }
+  return best;
+}
+// manual: pedido pelo usuário; início: primeira leitura ao abrir a página.
+async function swSyncRun({manual=false,start=false}={}){
+  if(!swSync.dir||swSync.busy)return;
+  swSync.busy=true;
+  try{
+    if(await swSync.dir.queryPermission({mode:'read'})!=='granted'){
+      if(!manual||await swSync.dir.requestPermission({mode:'read'})!=='granted'){swSyncLabel('🔓 Liberar pasta do SWEX');if(start)notify('Para importar sozinho, toque em Opções Detalhadas → Liberar pasta do SWEX');return}
+    }
+    const file=await swSyncFind();
+    if(!file){swSyncLabel();if(manual)notify('Não achei o JSON da conta nessa pasta');return}
+    const changed=file.lastModified!==swSync.stamp,loaded=Boolean(currentData);
+    if(!manual&&loaded&&!changed&&!swSync.pending)return;
+    // Não troca a conta no meio do trabalho: builds aplicadas ou busca em andamento.
+    if(!manual&&loaded&&(appliedBuildsByMonster.size||$('startBtn').disabled)){
+      if(!swSync.pending){swSync.pending=true;swSyncLabel('🔄 JSON novo: importar');notify('O SWEX gravou um JSON novo. Importe em Opções Detalhadas quando terminar.')}
+      return;
+    }
+    let data;try{data=JSON.parse((await file.text()).replace(/^﻿/,''))}catch(error){return} // ainda sendo gravado
+    if(!Array.isArray(data.unit_list)){if(manual)notify('Esse arquivo não é o perfil da conta');return}
+    loadData(data,false);
+    swSync.account=swSync.account||data.wizard_info?.wizard_name||'';
+    if(changed){await saveCachedAccountData(data);saveAccountSnapshot(data,'SWEX automático')}
+    swSync.stamp=file.lastModified;swSync.pending=false;await swSyncSave();swSyncLabel();
+    setTimeout(()=>notify(`Conta atualizada pelo SWEX · ${new Date(file.lastModified).toLocaleString('pt-BR')}`),80);
+  }catch(error){console.warn('sync:',error);if(manual)notify('Não consegui ler a pasta. Ligue-a de novo.')}
+  finally{swSync.busy=false}
+}
+async function swSyncClick(){
+  if(swSync.dir){await swSyncRun({manual:true});return}
+  try{swSync.dir=await window.showDirectoryPicker({id:'swex',mode:'read'})}catch(error){return} // cancelado
+  swSync.account=currentData?.wizard_info?.wizard_name||'';swSync.stamp=0;
+  await swSyncSave();swSyncLabel();await swSyncRun({manual:true});
+}
+async function swSyncForget(){
+  swSync.dir=null;swSync.account='';swSync.stamp=0;swSync.pending=false;
+  await swSyncStore('readwrite',store=>store.delete('pasta')).catch(()=>{});
+  swSyncLabel();notify('Importação automática desligada');
+}
+async function swSyncStart(){
+  const button=$('swexSyncBtn');if(!button)return;
+  // Celular e navegadores sem acesso a pastas ficam só com "Importar JSON".
+  if(!window.showDirectoryPicker){button.hidden=true;return}
+  button.addEventListener('click',swSyncClick);$('swexSyncOff')?.addEventListener('click',swSyncForget);
+  const saved=await swSyncStore('readonly',store=>store.get('pasta')).catch(()=>null);
+  if(saved?.dir)Object.assign(swSync,{dir:saved.dir,account:saved.account||'',stamp:saved.stamp||0});
+  swSyncLabel();
+  await swSyncRun({start:true});
+  const check=()=>{if(document.visibilityState==='visible')swSyncRun()};
+  addEventListener('focus',check);document.addEventListener('visibilitychange',check);setInterval(check,20000);
+}
+setTimeout(swSyncStart,900);
 initContentsUI();
 
 function importFile(file){if(!file)return;const reader=new FileReader();reader.onload=async()=>{try{const parsed=JSON.parse(reader.result);loadData(parsed,false);await saveCachedAccountData(parsed);saveAccountSnapshot(parsed,'JSON importado');$('accountStatus').textContent+=` · carregamento automático ativo`}catch(err){console.error(err);notify('Erro no JSON: '+(err.message||'arquivo inválido'))}};reader.readAsText(file)}
@@ -4613,4 +4714,178 @@ $('summonCloseBtn').addEventListener('click',()=>$('summonFrame').classList.remo
     try{var tile=DATA.tiles.find(function(x){return x.id===sel});var group=tile.groups[Math.min(grpSel[sel]||0,tile.groups.length-1)];window.swDecoratePanel&&window.swDecoratePanel(sel,group,panel)}catch(e){console.warn('times:',e)}
   };
 })();
-</script></body></html>
+</script><style>
+/* ===== v16: layout próprio para celular (o computador não muda) ===== */
+html.mobile-layout, html.mobile-layout body{display:block!important;height:auto!important;min-height:100%!important;padding:0!important;margin:0!important;overflow-x:hidden!important;overflow-y:auto!important;background:#140e09!important}
+html.mobile-layout #mobileZoomCtl, html.mobile-layout #mobileLandTip{display:none!important}
+/* sem filtro: ele prenderia a barra fixa ao fim da página */
+html.mobile-layout #stage{filter:none!important;box-shadow:none!important;width:100%!important;height:auto!important;margin:0!important;overflow:visible!important;position:static!important}
+html.mobile-layout #game{position:static!important;width:100%!important;height:auto!important;transform:none!important;display:flex!important;flex-direction:column!important;overflow:visible!important;box-shadow:none!important;border:0!important;padding-bottom:84px!important}
+
+/* --- monstro, atributos e comparação --- */
+html.mobile-layout .left-panel{position:static!important;width:100%!important;height:auto!important;order:2;display:flex!important;flex-direction:column!important;gap:8px;padding:8px 12px!important;box-sizing:border-box;border:0!important}
+html.mobile-layout .left-panel>*{position:static!important;left:auto!important;top:auto!important;right:auto!important;bottom:auto!important;transform:none!important;margin:0!important}
+html.mobile-layout .left-panel>.hidden{display:none!important}
+html.mobile-layout .portrait-button{width:72px!important;height:72px!important;align-self:center;position:relative!important}
+html.mobile-layout .portrait-button img{width:100%!important;height:100%!important}
+html.mobile-layout .multi-monster-mode .portrait-button{display:none!important}
+html.mobile-layout .multi-monster-strip:not(.hidden){display:flex!important;gap:8px;width:100%!important;height:auto!important;overflow-x:auto;justify-content:center;padding:2px 0}
+html.mobile-layout .multi-monster-thumb{width:64px!important;height:64px!important;flex:none}
+html.mobile-layout .monster-summary{width:100%!important;height:auto!important;display:flex!important;flex-direction:column;align-items:center;gap:2px}
+html.mobile-layout .monster-summary>*{position:static!important}
+html.mobile-layout .monster-name{font-size:17px!important}
+html.mobile-layout .stars{height:22px!important;font-size:20px!important}
+html.mobile-layout .stats{width:100%!important;height:auto!important;display:grid!important;grid-template-columns:1fr 1fr;gap:4px 8px;padding:8px!important;box-sizing:border-box;background:#1d140d;border:1px solid #5c3d1d;border-radius:10px}
+html.mobile-layout .stats .gap{display:none!important}
+html.mobile-layout .stats .stat{display:flex!important;align-items:baseline;justify-content:flex-start;gap:4px;height:auto!important;font-size:13px!important;line-height:1.5;margin:0!important;white-space:nowrap;min-width:0}
+html.mobile-layout .stats .stat>span:first-child{flex:1;width:auto!important;font-size:12px!important;text-align:left}
+html.mobile-layout .stats .stat .value{width:auto!important;font-size:13px!important;margin:0!important}
+html.mobile-layout .stats .stat .rune-bonus{position:static!important;width:auto!important;min-width:48px;font-size:12px!important;margin:0!important;text-align:left}
+
+html.mobile-layout .compare{width:100%!important;height:auto!important;padding:8px!important;box-sizing:border-box;border-radius:10px}
+html.mobile-layout .compare>*{position:static!important;transform:none!important}
+html.mobile-layout .compare-labels{display:grid!important;grid-template-columns:1fr 24px 1fr;width:100%!important;height:auto!important;align-items:center;margin-bottom:6px!important}
+html.mobile-layout .compare-labels>span{position:static!important;display:flex;align-items:center;gap:6px;width:auto!important}
+html.mobile-layout .compare-labels>span:last-child{grid-column:3}
+html.mobile-layout .before-lock{position:static!important}
+html.mobile-layout .before-lock.hidden{display:none!important}
+html.mobile-layout .slot-groups{display:grid!important;grid-template-columns:1fr 24px 1fr;align-items:center;width:100%!important;height:auto!important}
+html.mobile-layout .slot-groups>*{position:static!important}
+html.mobile-layout .rune-grid{display:grid!important;grid-template-columns:repeat(3,1fr)!important;grid-template-rows:auto!important;gap:4px!important;width:100%!important;height:auto!important}
+html.mobile-layout .rune-grid .rune-slot{width:100%!important;height:auto!important;aspect-ratio:1/1;position:relative!important}
+html.mobile-layout .swap-arrow{text-align:center;width:auto!important}
+html.mobile-layout .remove-applied-btn{width:100%!important;height:34px!important;margin-top:8px!important}
+html.mobile-layout .remove-applied-btn.hidden{display:none!important}
+
+html.mobile-layout .left-panel::before, html.mobile-layout .left-panel::after, html.mobile-layout #game::before, html.mobile-layout #game::after{display:none!important}
+
+/* --- configuração --- */
+html.mobile-layout .main-panel{display:contents!important}
+html.mobile-layout .main-panel>*{position:static!important;left:auto!important;top:auto!important;right:auto!important;bottom:auto!important;width:auto!important;transform:none!important}
+html.mobile-layout .main-panel .topbar{order:1;position:sticky!important;top:0!important;z-index:40;height:48px!important;display:flex!important;align-items:center;justify-content:center}
+html.mobile-layout .main-panel .topbar .title{position:static!important;font-size:15px!important;width:auto!important}
+html.mobile-layout .main-panel .topbar .sw-back{position:absolute!important;right:8px!important}
+html.mobile-layout .main-panel .topbar .sw-back[hidden]{display:none!important}
+html.mobile-layout .main-panel>.filters{order:3;height:auto!important;margin:0 12px!important}
+html.mobile-layout .main-panel>.section-title.main-property{order:4}
+html.mobile-layout .main-panel>.property-rows{order:5;height:auto!important;margin:0 12px!important}
+html.mobile-layout .main-panel>.gear-sim{order:6}
+html.mobile-layout .main-panel>.section-title.desired{order:7}
+html.mobile-layout .main-panel>.results{order:8;height:auto!important;min-height:130px;margin:0 12px 8px!important;overflow:visible!important}
+html.mobile-layout .main-panel>.section-title{height:auto!important;min-height:30px;margin:8px 12px!important;font-size:12px!important;text-align:center;padding:4px 18px}
+html.mobile-layout .filters>*, html.mobile-layout .property-rows>*{position:static!important;width:100%!important}
+html.mobile-layout .filter-row, html.mobile-layout .property-rows .filter-row, html.mobile-layout .filter-row.collection{display:grid!important;grid-template-columns:90px 1fr!important;align-items:center;height:auto!important;gap:8px;margin:0 0 8px!important;padding:0!important}
+html.mobile-layout .filter-row .collection-meta{position:static!important}
+html.mobile-layout .custom-trigger{width:100%!important;min-width:0!important;height:42px!important;font-size:14px!important}
+html.mobile-layout .gear-sim{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important;margin:0 12px!important;height:auto!important}
+html.mobile-layout .gear-sim select{height:40px!important;font-size:13px!important}
+html.mobile-layout .result-content{position:static!important;height:auto!important;display:flex;flex-direction:column}
+html.mobile-layout .result-toolbar{position:static!important;height:auto!important;display:flex;flex-wrap:wrap;gap:6px;padding:6px!important}
+html.mobile-layout .result-toolbar>*{position:static!important}
+html.mobile-layout .result-toolbar .hidden{display:none!important}
+html.mobile-layout .result-status{flex:1 1 100%;height:auto!important;min-height:30px;white-space:normal!important;text-align:left}
+html.mobile-layout .result-empty{position:static!important;height:auto!important;min-height:96px;width:100%!important;padding:12px!important}
+html.mobile-layout .result-empty.hidden{display:none!important}
+html.mobile-layout .optimizer-progress{position:static!important;width:auto!important;margin:0 8px 8px!important}
+
+/* --- barra fixa de ações --- */
+html.mobile-layout body::after{content:"";position:fixed;left:0;right:0;bottom:0;height:72px;background:#1b130c;border-top:1px solid #6b4a2a;z-index:55}
+html.mobile-layout .main-panel>.details-button, html.mobile-layout .main-panel>.start-btn, html.mobile-layout #applyBtn{position:fixed!important;bottom:10px!important;top:auto!important;height:52px!important;z-index:60;margin:0!important;font-size:15px!important;display:flex;align-items:center;justify-content:center}
+html.mobile-layout .main-panel>.details-button{left:8px!important;width:64px!important;border:2px solid #9d6b27;border-radius:10px;background:#2a1c10!important}
+html.mobile-layout .details-button .details-text{display:none!important}
+html.mobile-layout .details-button .gear{font-size:24px;margin:0!important}
+html.mobile-layout .main-panel>.start-btn{left:80px!important;width:calc(50% - 46px)!important;right:auto!important}
+html.mobile-layout #applyBtn{right:8px!important;left:auto!important;width:calc(50% - 46px)!important;transform:none!important}
+html.mobile-layout .toast{position:fixed!important;left:16px!important;right:16px!important;width:auto!important;bottom:80px!important;top:auto!important;transform:none!important;white-space:normal!important;text-align:center;z-index:400;pointer-events:none}
+
+/* --- resultados --- */
+html.mobile-layout .main-panel>.full-results-view{display:none!important}
+html.mobile-layout .main-panel.results-active>.full-results-view{display:block!important;order:3;height:auto!important;margin:0 12px 8px!important;overflow:visible!important}
+html.mobile-layout .main-panel.results-active>.filters, html.mobile-layout .main-panel.results-active>.property-rows, html.mobile-layout .main-panel.results-active>.gear-sim, html.mobile-layout .main-panel.results-active>.section-title, html.mobile-layout .main-panel.results-active>.results{display:none!important}
+html.mobile-layout .full-results-toolbar{position:static!important;display:grid!important;grid-template-columns:1fr 1fr;gap:8px;height:auto!important;padding:8px!important}
+html.mobile-layout .full-results-toolbar label{display:flex;flex-direction:column;gap:2px}
+html.mobile-layout .full-results-toolbar select{width:100%!important;height:38px}
+html.mobile-layout .full-results-toolbar #fullResultStatus{align-self:center}
+html.mobile-layout .full-results-toolbar #closeResultsBtn{height:38px}
+html.mobile-layout .result-number-grid{position:static!important;display:grid!important;grid-template-columns:repeat(auto-fill,minmax(54px,1fr))!important;gap:6px;height:auto!important;max-height:46vh;overflow-y:auto;padding:6px!important}
+html.mobile-layout .result-number{width:100%!important;min-height:52px}
+html.mobile-layout .rune-inline-inspector:not(.hidden){position:fixed!important;left:8px!important;right:8px!important;top:auto!important;bottom:72px!important;width:auto!important;height:auto!important;max-height:55vh;overflow:auto;z-index:70;background:#1d140d}
+
+html.mobile-layout .rune-inline-inspector .rune-inline-content{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important;height:auto!important;padding:34px 8px 8px!important}
+html.mobile-layout .rune-inline-inspector .rune-compare-card, html.mobile-layout .rune-inline-inspector .rune-compare-placeholder{height:auto!important;min-width:0;padding:8px!important;font-size:12px!important}
+html.mobile-layout .rune-inline-inspector .rune-compare-card *{font-size:12px!important;white-space:normal!important}
+html.mobile-layout .rune-inline-inspector .rune-compare-card img{width:34px;height:34px}
+html.mobile-layout .rune-inline-inspector .rune-compare-main{display:flex!important;gap:6px;margin:6px 0}
+html.mobile-layout .rune-inline-inspector .rune-compare-subs{display:flex!important;flex-direction:column;gap:2px}
+html.mobile-layout .rune-inline-close{width:30px!important;height:30px!important}
+
+/* --- janelas --- */
+html.mobile-layout .modal-layer{position:fixed!important;inset:0!important;width:100%!important;height:100%!important}
+html.mobile-layout .modal-layer.open{display:flex!important;align-items:center!important;justify-content:center!important}
+html.mobile-layout .modal-layer .dialog{position:relative!important;left:auto!important;top:auto!important;right:auto!important;bottom:auto!important;transform:none!important;margin:0!important;width:calc(100vw - 12px)!important;max-width:560px!important;max-height:calc(100vh - 16px)!important;max-height:calc(100dvh - 16px)!important;box-sizing:border-box;overflow-y:auto!important;overflow-x:hidden!important}
+html.mobile-layout .dialog-close{width:40px!important;height:40px!important}
+html.mobile-layout .dialog-header{font-size:15px!important;padding-left:12px;padding-right:44px}
+
+html.mobile-layout .detail-dialog{height:auto!important;padding:12px!important}
+html.mobile-layout .detail-dialog .detail-check-row{height:42px!important}
+html.mobile-layout .detail-dialog .account-actions{grid-template-columns:1fr 1fr!important}
+html.mobile-layout .detail-dialog .account-actions button{height:40px!important;font-size:13px!important}
+html.mobile-layout .detail-dialog .depth-select, html.mobile-layout .detail-dialog .monster-trigger{height:42px!important}
+html.mobile-layout .detail-dialog .detail-ok{height:44px!important}
+
+html.mobile-layout .metrics-dialog{height:auto!important}
+html.mobile-layout .metrics-body{position:static!important;height:auto!important;padding:8px!important}
+html.mobile-layout .metrics-dialog .metric-row{display:grid!important;grid-template-columns:1fr 1fr!important;grid-template-areas:"nome nome" "min max" "foco foco"!important;height:auto!important;gap:4px 8px!important;padding:8px 0!important;border-bottom:1px solid #4a3218}
+html.mobile-layout .metric-row>*:nth-child(1){grid-area:nome}
+html.mobile-layout .metric-row>*:nth-child(2){grid-area:min}
+html.mobile-layout .metric-row>*:nth-child(3){grid-area:max}
+html.mobile-layout .metric-row>*:nth-child(4){grid-area:foco}
+html.mobile-layout .metric-row input[type=number]{width:100%!important;height:36px!important;font-size:16px!important}
+html.mobile-layout .metrics-footer{position:sticky!important;bottom:0;display:flex!important;gap:8px;justify-content:center;background:#24180e;padding:8px!important}
+
+html.mobile-layout .collection-dialog, html.mobile-layout .unified-property-dialog, html.mobile-layout .monster-dialog{height:calc(100dvh - 16px)!important;display:flex!important;flex-direction:column;overflow:hidden!important}
+html.mobile-layout .rune-grid-modal{position:static!important;flex:1;min-height:0;height:auto!important;overflow-y:auto!important;grid-template-columns:repeat(3,1fr)!important;grid-auto-rows:min-content;align-content:start}
+html.mobile-layout .property-slot-tabs{position:static!important;display:grid!important;grid-template-columns:repeat(3,1fr);gap:4px;height:auto!important}
+html.mobile-layout .property-slot-card{width:auto!important;min-width:0;font-size:11px!important}
+html.mobile-layout .property-unified-grid{position:static!important;flex:1 1 0;min-height:0;height:auto!important;overflow-y:auto;overflow-x:hidden;grid-template-columns:1fr 1fr!important;grid-template-rows:none!important;grid-auto-flow:row!important;grid-auto-rows:48px!important;align-content:start;gap:6px!important;padding:10px!important}
+html.mobile-layout .unified-property-option{width:auto!important;min-width:0}
+html.mobile-layout .picker-footer, html.mobile-layout .property-slot-tabs, html.mobile-layout .dialog-header, html.mobile-layout .monster-tools{flex:none!important}
+html.mobile-layout .monster-tools{position:static!important;display:flex!important;flex-wrap:wrap;gap:8px;height:auto!important;padding:8px!important}
+html.mobile-layout .monster-tools #monsterSearch{flex:1 1 100%!important;width:100%!important;height:40px!important}
+html.mobile-layout .monster-tools>*{height:38px}
+html.mobile-layout .monster-tools .multi-run-toggle{flex:1}
+html.mobile-layout .picker-footer{position:static!important;height:auto!important;display:flex!important;flex-wrap:wrap;gap:8px;padding:8px!important}
+html.mobile-layout .picker-footer .picker-info{flex:1 1 100%}
+html.mobile-layout .picker-footer button{flex:1;height:44px;position:static!important;left:auto!important;top:auto!important;right:auto!important;bottom:auto!important;transform:none!important;width:auto!important;margin:0!important}
+html.mobile-layout .picker-footer .picker-info{position:static!important;width:auto!important}
+html.mobile-layout .monster-search-row{position:static!important;flex-wrap:wrap;height:auto!important}
+html.mobile-layout #monsterSearch{min-width:0;font-size:16px!important}
+html.mobile-layout #monsterGrid{position:static!important;flex:1;min-height:0;height:auto!important;grid-template-columns:repeat(auto-fill,minmax(64px,1fr))!important;grid-auto-rows:min-content;overflow-y:auto!important}
+html.mobile-layout #monsterGrid .monster-card{width:100%!important}
+html.mobile-layout .monster-picker-footer{position:static!important;height:auto!important}
+
+/* --- Conteúdos --- */
+html.mobile-layout .contents-dialog{width:100vw!important;max-width:100vw!important;height:100dvh!important;max-height:100dvh!important;border-radius:0!important;display:flex!important;flex-direction:column;overflow:hidden!important}
+html.mobile-layout .contents-body{height:auto!important;flex:1;min-height:0}
+html.mobile-layout .contents-body>div{flex-direction:column!important}
+html.mobile-layout .contents-body .rail{width:100%!important;flex:none!important;flex-direction:row!important;overflow-x:auto!important;overflow-y:hidden!important;border-right:0!important;border-bottom:1px solid #4a3218}
+html.mobile-layout .contents-body .tile{flex:none;white-space:nowrap}
+html.mobile-layout .contents-body .panel{overflow-y:auto!important;display:block!important;padding:8px!important;min-height:0}
+html.mobile-layout .contents-body .ddwrap{max-width:100%!important}
+html.mobile-layout .contents-body .panelwrap{flex-direction:column!important;flex-wrap:nowrap!important;height:auto!important;overflow:visible!important}
+html.mobile-layout .contents-body .dlist, html.mobile-layout .contents-body .dsel, html.mobile-layout .contents-body .gridwrap{width:100%!important;max-width:100%!important;max-height:none!important;overflow:visible!important;flex:none!important}
+html.mobile-layout .contents-body .gridwrap{display:flex;flex-wrap:wrap;justify-content:center}
+html.mobile-layout .contents-body .deckrow{flex-wrap:wrap;justify-content:flex-start;margin-bottom:8px}
+html.mobile-layout .sw-deck-actions{flex:0 1 auto;flex-wrap:wrap}
+html.mobile-layout .sw-deck-actions button{height:36px!important;font-size:12px!important}
+html.mobile-layout .contents-body .moblist{display:flex;flex-wrap:wrap;justify-content:center}
+html.mobile-layout .contents-body .mobpanel{width:558px!important;max-width:none!important;zoom:var(--sw-mob,.62)}
+html.mobile-layout .sw-teams{max-height:none!important;overflow:visible!important}
+html.mobile-layout .sw-grid{max-height:164px}
+html.mobile-layout .sw-portrait{width:48px;height:48px}
+html.mobile-layout .sw-add{height:40px}
+html.mobile-layout .sw-picker-box{width:calc(100% - 12px)!important;height:calc(100% - 12px)!important}
+html.mobile-layout .sw-picker-actions{flex-wrap:wrap}
+html.mobile-layout .sw-picker-actions button{height:40px;flex:1}
+html.mobile-layout .sw-picker-search{font-size:16px;height:40px}
+</style></body></html>
