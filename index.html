@@ -1995,7 +1995,8 @@ async function swDeckImage(label,deck){
       const [total,added]=build.stats?.[key]||[0,0],row=y+34+line*27,suffix=['cr','cd','res','acc'].includes(key)?'%':'';
       text(name,136,row,{size:13,color:'#bfae95'});
       text(`${total.toLocaleString('pt-BR')}${suffix}`,274,row,{size:13,bold:true,align:'right'});
-      if(added)text(`+${added.toLocaleString('pt-BR')}`,282,row,{size:11,color:'#7fd0ff'});
+      // Taxa, dano, RES e precisão mostram só o total.
+      if(added&&!suffix)text(`+${added.toLocaleString('pt-BR')}`,282,row,{size:11,color:'#7fd0ff'});
     });
     for(let slot=0;slot<runes.length;slot++){
       const rune=runes[slot],x=336+slot*148,top=y+16;
