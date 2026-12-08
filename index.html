@@ -1991,12 +1991,14 @@ async function swDeckImage(label,deck){
     text(monsterName(unit.unit_master_id),24,y+116,{size:15,color:'#ffd978',bold:true,max:100});
     text(`Nv. ${unit.unit_level||1}`,24,y+134,{size:12,color:'#bfae95'});
     if(!runes.length){text('Sem runas gravadas neste deck.',300,y+ROW/2,{size:16,color:'#9f8057'});continue}
+    // Branco: base do monstro. Azul: só runas e sets (sem artefatos e relíquia).
+    const base=baseStats(unit),gear=gearTotals(unit);
     Object.entries(TARGET_META).forEach(([key,name],line)=>{
       const [total,added]=build.stats?.[key]||[0,0],row=y+34+line*27,suffix=['cr','cd','res','acc'].includes(key)?'%':'';
+      const runed=total?added-(gear[key]||0):0;
       text(name,136,row,{size:13,color:'#bfae95'});
-      text(`${total.toLocaleString('pt-BR')}${suffix}`,274,row,{size:13,bold:true,align:'right'});
-      // Taxa, dano, RES e precisão mostram só o total.
-      if(added&&!suffix)text(`+${added.toLocaleString('pt-BR')}`,282,row,{size:11,color:'#7fd0ff'});
+      text(`${base[key].toLocaleString('pt-BR')}${suffix}`,274,row,{size:13,bold:true,align:'right'});
+      if(runed)text(`+${runed.toLocaleString('pt-BR')}${suffix}`,282,row,{size:11,color:'#7fd0ff'});
     });
     for(let slot=0;slot<runes.length;slot++){
       const rune=runes[slot],x=336+slot*148,top=y+16;
@@ -2010,7 +2012,7 @@ async function swDeckImage(label,deck){
       (rune.sec_eff||[]).forEach((pair,line)=>text(statText(pair),x+8,top+108+line*22,{size:12,max:128}));
     }
   }
-  text('SW Tune Lab · status como exibidos ao aplicar a build',WIDTH-14,canvas.height-12,{size:11,color:'#836a4e',align:'right'});
+  text('SW Tune Lab · branco: base do monstro · azul: runas e sets',WIDTH-14,canvas.height-12,{size:11,color:'#836a4e',align:'right'});
   return new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(new Error('Não foi possível gerar a imagem')),'image/png'));
 }
 async function swShareDeck(label,deck){
